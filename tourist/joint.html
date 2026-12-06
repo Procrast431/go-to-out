@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>칭다오·옌타이 5박 6일 연계 플래너 | 트래블 레시피</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="고속열차로 칭다오와 옌타이를 엮는 5박 6일 알찬 연계 여행 일정표. 라오산 등산, 맥주박물관 탐방, 펑라이각 신화와 와이너리 시음까지 완벽한 동선 가이드.">
+  <meta name="keywords" content="칭다오 옌타이 연계, 5박 6일 중국여행, 산둥성 고속열차, 칭다오 옌타이 일정, 라오산 태청궁, 펑라이각, 중국 기차여행">
+  <meta name="author" content="Antigravity Travel Recipe">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="칭다오·옌타이 5박 6일 연계 플래너 | 트래블 레시피">
+  <meta property="og:description" content="산, 맥주, 해안선에서 고속열차를 타고 와인, 바다, 펑라이 신화까지 이어지는 산둥 반도 연계 대장정 일정.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Background -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <!-- Header Section -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html" class="back-to-home" title="포털 홈으로 돌아가기" aria-label="포털 홈으로 돌아가기">
+          <svg viewBox="0 0 24 24" class="back-icon" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24">
+            <use href="#icon-compass"></use>
+          </svg>
+          <span class="logo-text">TRAVEL RECIPE</span>
+        </div>
+      </div>
+      
+      <div class="header-title-badge">
+        <span class="badge-title">5박 6일 연계 플랜</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Hero Banner -->
+    <section class="hero-section">
+      <div class="hero-card">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle">Qingdao - Yantai Railway Journey</span>
+          <h1 class="hero-title">칭다오·옌타이 연계 대장정</h1>
+          <p class="hero-desc">
+            칭다오에서 푸른 산, 청량한 맥주, 고풍스러운 구도심 해안선을 만끽하고, 고속열차를 타고 옌타이로 넘어가 고즈넉한 백사장, 향기로운 포도주, 펑라이 신화 속으로 마무리하는 하이브리드 일정표입니다.
+          </p>
+          <div class="city-meta-tags">
+            <span class="meta-tag"><span class="icon">🚆</span> 고속열차 연계 (1시간)</span>
+            <span class="meta-tag"><span class="icon">⛰️</span> 라오산 하이라이트</span>
+            <span class="meta-tag"><span class="icon">🏰</span> 펑라이각 해무 신화</span>
+            <span class="meta-tag"><span class="icon">🍷</span> 와인 & 맥주 콜라보</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Split Layout -->
+    <div class="layout-grid">
+      
+      <!-- Left Column: Navigation Cards -->
+      <aside class="sidebar-navigation">
+        <div class="section-header">
+          <h2 class="section-title">연계 일정 요약</h2>
+          <p class="section-subtitle">6-Day Journey Index</p>
+        </div>
+        
+        <!-- Day Cards Container -->
+        <div class="day-cards-grid" id="dayCardsContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+
+        <!-- City Quick Stats Card -->
+        <div class="stats-card">
+          <div class="stats-header">
+            <h3>대장정 요약 노트</h3>
+            <span class="stats-badge">추천 루트</span>
+          </div>
+          <p class="stats-summary" id="statsSummary">
+            칭다오와 옌타이를 철도로 편리하게 연결하여 산둥성의 모든 핵심 매력을 압축한 프리미엄 패키지 코스입니다.
+          </p>
+          <div class="stats-details">
+            <div class="stat-item">
+              <span class="stat-label">총 여행 기간</span>
+              <span class="stat-value">5박 6일</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">교통 수단</span>
+              <span class="stat-value">고속열차 & 택시</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Column: Timeline Detail View -->
+      <section class="timeline-section">
+        <div class="section-header timeline-header">
+          <div>
+            <h2 class="section-title" id="timelineTitle">Day 1. 도착, 가벼운 야경/야식</h2>
+            <p class="section-subtitle" id="timelineSubtitle">칭다오 도착 및 휴식</p>
+          </div>
+          <div class="timeline-indicator-tag" id="dayBadge">도착일 가벼운 시작</div>
+        </div>
+
+        <!-- Vertically Stacked Timeline -->
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Recommended Foods & Souvenirs -->
+    <section class="food-specialties-section">
+      <div class="section-intro">
+        <h2 class="section-title">대장정 추천 미식 & 기프트</h2>
+        <p class="section-subtitle">Local Flavors & Specialties</p>
+      </div>
+
+      <div class="food-grid" id="foodGridContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Travel Tips Section -->
+    <section class="tips-section">
+      <div class="tips-card">
+        <div class="tips-header">
+          <div class="tips-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+          </div>
+          <div>
+            <h2 class="tips-title">알아두면 유익한 연계 여행 꿀팁</h2>
+            <p class="tips-subtitle">Essential Travel Tips</p>
+          </div>
+        </div>
+        
+        <div class="tips-content-grid">
+          <div class="tip-card-item">
+            <div class="tip-num">01</div>
+            <div class="tip-details">
+              <h4>칭다오→옌타이 철도 이동</h4>
+              <p>칭다오에서 옌타이로 넘어갈 때는 고속열차(약 1시간 소요)를 이용하시는 것이 가장 빠르고 쾌적합니다. 12306 공식 앱이나 Trip.com을 통해 미리 예약해 두세요.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">02</div>
+            <div class="tip-details">
+              <h4>라오산 등반 일정 준비</h4>
+              <p>Day 3 라오산 일정은 이번 연계 대장정 일정의 하이라이트입니다. 체력 소모가 꽤 크므로 반드시 아침 일찍 편안한 운동화를 착용하고 출발하는 것이 꿀팁입니다.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">03</div>
+            <div class="tip-details">
+              <h4>펑라이각 관람 요령</h4>
+              <p>펑라이각 풍경구는 도보 이동이 꽤 길고 넓어 관람에 약 3시간~3시간 30분이 걸립니다. 전날 밤 공식 예매처에서 운영 시간과 날씨를 꼭 체크해 보세요.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">04</div>
+            <div class="tip-details">
+              <h4>선물 추천 리스트</h4>
+              <p>칭다오의 고소한 라오산 소포장 녹차와 옌타이 와이너리의 지하 대형 오크통 출신 장위 브랜디 미니어처, 바삭한 건어물 해산물 스낵 조합이 선물용으로 아주 강력 추천합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p class="copyright">콘텐츠는 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 라이선스를 따릅니다.</p>
+      <p class="footer-note">본 5박 6일 연계 플랜은 칭다오의 서구적 해안선 및 맥주 문화와 옌타이의 역사적 와인·신화 유적지를 철도로 연계한 스마트 하이브리드 투어 가이드입니다.</p>
+    </div>
+  </footer>
+
+  <!-- Extensible Core SVG Registry & Planner Debug Engine -->
+  <script src="js/core/svg-sprites.js"></script>
+  <script src="js/core/planner-engine.js"></script>
+  <!-- Dynamic JS Joint Application Script -->
+  <script src="js/joint.js"></script>
+</body>
+</html>

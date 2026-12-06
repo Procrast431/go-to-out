@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>푸저우·샤먼 3박 4일 트래블 레시피 | 푸저우 1숙소·샤먼 고속철 데이트립 플래너</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="인천(ICN)↔푸저우(FOC T2) 직항 기준 3박 4일 푸저우·샤먼 통합 플래너. 짐 분리 없는 푸저우 1숙소 고정(룽탕 vs 럭키 호텔 스위처), Day 1 푸저우 삼방칠항·푸다오·연태산·상하항, Day 2 샤먼 07:45~21:30 무짐 고속철 데이트립(팔시·사포웨이·구랑위 18시 룬두 야간페리·중산로), Day 3 느긋한 회복 & 빈하이 쾌선 F1 공항 직행까지 총망라.">
+  <meta name="keywords" content="푸저우 여행, 샤먼 여행, 푸저우 샤먼 3박 4일, 창러공항 T2, 빈하이 쾌선 F1, 룽탕 호텔, 럭키 호텔, 삼방칠항, 상하항, 연태산, 구랑위 페리, 룬두 부두, 팔시 야시장, 사차몐, 장무야, 궈볜후, 위완, 러우옌">
+  <meta name="author" content="Antigravity Travel Recipe">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="푸저우·샤먼 3박 4일 트래블 레시피 | 푸저우 1숙소·샤먼 고속철 데이트립 플래너">
+  <meta property="og:description" content="룽탕 호텔 vs 럭키 호텔 베이스 스위처, 푸저우·샤먼 인터렉티브 벡터 동선 지도, 구랑위 18:00 룬두 직결 페리 시뮬레이터, 민차이·민난 미식 도감 및 중국어 주문 사전을 제공합니다.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="city-fujian">
+
+  <!-- Ambient Glow Background -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <!-- Header Section -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html" class="back-to-home" title="포털 홈으로 돌아가기" aria-label="포털 홈으로 돌아가기">
+          <svg viewBox="0 0 24 24" class="back-icon" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24">
+            <use href="#icon-compass"></use>
+          </svg>
+          <span class="logo-text">TRAVEL RECIPE</span>
+        </div>
+      </div>
+
+      <div class="city-selector-container" role="tablist" aria-label="푸저우 숙소 베이스 선택">
+        <button class="city-btn active" id="btnBaseRongtang" data-base="rongtang" role="tab" aria-selected="true">
+          룽탕 호텔 베이스 · 난먼더우/삼방칠항 <span>RongTang · Downtown</span>
+        </button>
+        <button class="city-btn" id="btnBaseLucky" data-base="lucky" role="tab" aria-selected="false">
+          럭키 호텔 베이스 · 푸저우역 도보 5분 <span>Lucky · Station Hub</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Hero Banner -->
+    <section class="hero-section">
+      <div class="hero-card">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle" id="heroSubtitle">FUZHOU · XIAMEN / 福州 · 厦门 (ICN ↔ FOC T2 직항 · 3박 4일 · 짐 이동 0회)</span>
+          <h1 class="hero-title" id="heroTitle">푸저우·샤먼 3박 4일 통합 트래블 레시피</h1>
+          <p class="hero-desc" id="heroDesc">
+            인천↔푸저우 장러공항 T2(22:25 도착 / 15:00 출발) 직항 스케줄에 맞춰, 짐을 쪼개거나 숙소를 옮기지 않고 <strong>푸저우 한 호텔에서 3연박</strong>하는 무결점 동선입니다. Day 1은 푸저우 구도심·민강 야경, Day 2는 고속열차(07:45~21:30)로 가볍게 다녀오는 샤먼 11시간 완전 정복, Day 3는 느긋한 회복 후 빈하이 쾌선 F1으로 T2 공항까지 안전하게 연결합니다.
+          </p>
+          <div class="city-meta-tags" id="cityMetaTags">
+            <span class="meta-tag"><span class="icon">✈️</span> ICN↔FOC T2 직항 (22:25 / 15:00)</span>
+            <span class="meta-tag"><span class="icon">🧳</span> 푸저우 1숙소 3연박 (짐 이동 0회)</span>
+            <span class="meta-tag"><span class="icon">🚄</span> Day 2 샤먼 07:45~21:30 열차 왕복</span>
+            <span class="meta-tag"><span class="icon">⛴️</span> 구랑위 18시 룬두 직결 페리 숏컷</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Movement Fatigue & Flexible Buffer Matrix Table -->
+    <section class="fatigue-matrix-section">
+      <div class="fatigue-matrix-card">
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">전체 이동 피로도 & 국제선 버퍼 평가표</h2>
+            <p class="section-subtitle">Movement Fatigue, Train Naps & FOC Terminal 2 Buffer Matrix</p>
+          </div>
+          <span class="stats-badge stats-badge-accent" id="fatiguePlanBadge">룽탕 베이스 · 3연박 무짐 전략</span>
+        </div>
+
+        <div class="fatigue-table-wrapper">
+          <table class="fatigue-table">
+            <thead>
+              <tr>
+                <th>일차 / 구분</th>
+                <th>핵심 이동 형태 / 경로</th>
+                <th>피로도·버퍼 평가</th>
+                <th>지연·체력 시 조정 기준 (Buffer Rule)</th>
+              </tr>
+            </thead>
+            <tbody id="fatigueTableBody">
+              <!-- Dynamically rendered by js/fuzhou_xiamen.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Fujian (Fuzhou-Xiamen) Vector Route Map & Option Switcher -->
+    <section class="interactive-map-section">
+      <div class="map-card">
+
+        <!-- Dynamic Option Switcher -->
+        <div class="weather-switcher-wrapper" id="optionSwitcherContainer">
+          <div class="weather-switcher-title" id="optionSwitcherTitle">
+            <span>🧭</span>
+            <span id="optionSwitcherLabel">일차별 세부 루트 시뮬레이터 (클릭 시 지도 및 동선 설명 연동):</span>
+          </div>
+          <div class="weather-tab-group" id="optionTabGroup">
+            <!-- Dynamically populated per active day by js/fuzhou_xiamen.js -->
+          </div>
+        </div>
+
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">푸저우·샤먼 실시간 인터렉티브 동선 지도</h2>
+            <p class="section-subtitle">Interactive Fuzhou City, Binhai Express F1 & Xiamen HSR Route Map</p>
+          </div>
+          <div class="map-helper-note">
+            * 일차 카드, 피로도 표 행, 또는 지도 노드를 클릭(Enter/Space)하면 해당 구간의 실시간 동선이 활성화됩니다.
+          </div>
+        </div>
+
+        <!-- SVG Map Canvas Container -->
+        <div class="map-canvas-container">
+          <svg class="map-svg-element" id="fujianMapSvg" viewBox="0 0 840 440">
+            <!-- Dynamically rendered by js/fuzhou_xiamen.js -->
+          </svg>
+          <div class="map-node-tooltip" id="mapNodeTooltip" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="map-legend">
+          <div class="map-legend-item">
+            <span class="legend-dot donggang"></span>
+            <span><strong>숙소·공항·철도 허브</strong> (FOC T2 / 푸저우역·둥먼 / 샤먼역 / 숙소)</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot route"></span>
+            <span><strong>활성 일차 이동 경로선</strong> (고속철도·빈하이 쾌선 F1·구랑위 페리·도보)</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot-node"></span>
+            <span>주요 명소·미식 시장 거점 노드</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Content Split Layout: Day Selector & Timeline -->
+    <div class="layout-grid">
+
+      <!-- Left Column: Navigation Cards -->
+      <aside class="sidebar-navigation">
+        <div class="section-header">
+          <h2 class="section-title">일자별 일정 브리핑</h2>
+          <p class="section-subtitle">4-Day (3N) Planner Index</p>
+        </div>
+
+        <!-- Day Cards Container -->
+        <div class="day-cards-grid" id="dayCardsContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+
+        <!-- Quick Stats & Accommodation Summary Card -->
+        <div class="stats-card card-border-active">
+          <div class="stats-header">
+            <h3>숙소 & 교통 운영 노트</h3>
+            <span class="stats-badge stats-badge-accent" id="statsBadge">푸저우 3연박 · 도심 거점</span>
+          </div>
+          <p class="stats-summary" id="statsSummary">
+            룽탕 호텔(花园路17号, 난먼더우역 도보 5~8분)에서 3연박하며 삼방칠항·조식 골목을 도보로 즐깁니다. Day 2 샤먼 왕복 시 아침 1호선(12분)·밤 디디(약 18위안)를 활용하고, Day 3은 느긋하게 조식 후 둥먼역에서 빈하이 쾌선 F1을 타고 T2로 직행합니다.
+          </p>
+          <div class="stats-details">
+            <div class="stat-item">
+              <span class="stat-label">총 여행 기간</span>
+              <span class="stat-value" id="statDays">3박 (2.5일 알찬 동선)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">핵심 기조</span>
+              <span class="stat-value" id="statStyle">무짐 고속철 + D3 회복</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Column: Timeline Detail View -->
+      <section class="timeline-section">
+        <div class="section-header timeline-header">
+          <div>
+            <h2 class="section-title" id="timelineTitle">Day 0. 인천 출발 → FOC T2 야간 입국 & 1숙소 체크인</h2>
+            <p class="section-subtitle" id="timelineSubtitle">FOC T2(22:25) → 입국수속 → 디디(45~55분) → 푸저우 호텔 3연박 시작</p>
+          </div>
+          <div class="timeline-indicator-tag" id="dayBadge">야간 도착 · 직행 수면</div>
+        </div>
+
+        <!-- Vertically Stacked Timeline -->
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 4. Fuzhou (Min) & Xiamen (Minnan) Culinary Guide -->
+    <section class="food-specialties-section">
+      <div class="section-intro">
+        <h2 class="section-title">푸저우 민차이(闽菜) & 샤먼 민난(闽南) 미식 도감</h2>
+        <p class="section-subtitle">Broth-Focused Fuzhou Classics vs Bold Peanut-Satay & Seafood Xiamen Eats</p>
+      </div>
+
+      <div class="food-grid" id="foodGridContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 5. Key Experiences & Cultural Highlights -->
+    <section class="experiences-section">
+      <div class="section-intro">
+        <h2 class="section-title">놓칠 수 없는 핵심 경험 & 하이라이트</h2>
+        <p class="section-subtitle">Signature Fujian Experiences</p>
+      </div>
+
+      <div class="experience-deck" id="experienceContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 6. Hotel Comparison & 2026 Operational Caution Deck -->
+    <section class="fatigue-matrix-section">
+      <div class="yunnan-deck-grid" id="restaurantAndCautionContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 7. Practical Chinese Ordering Phrasebook & Bilingual Place Name Dictionary -->
+    <section class="fatigue-matrix-section">
+      <div class="fatigue-matrix-card">
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">실전 중국어 주문·교통 회화 & 여행지 검색 사전</h2>
+            <p class="section-subtitle">Ordering Phrasebook & Bilingual Place Directory (한글 · 간체 · 병음)</p>
+          </div>
+          <div class="dict-filter-bar" role="group" aria-label="장소 사전 권역 필터">
+            <button class="weather-btn active" data-dict-filter="all">전체 보기 (28)</button>
+            <button class="weather-btn" data-dict-filter="fuzhou">푸저우 명소</button>
+            <button class="weather-btn" data-dict-filter="xiamen">샤먼·구랑위</button>
+            <button class="weather-btn" data-dict-filter="food">대표 식당·미식</button>
+            <button class="weather-btn" data-dict-filter="transport">공항·역·숙소</button>
+          </div>
+        </div>
+
+        <!-- Ordering Phrase Cards -->
+        <div class="phrase-grid" id="phrasebookContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+
+        <!-- Place Name Table -->
+        <div class="fatigue-table-wrapper">
+          <table class="fatigue-table">
+            <thead>
+              <tr>
+                <th>일정·구분</th>
+                <th>한글 이름</th>
+                <th>중국어 간체 (지도·디디 검색명)</th>
+                <th>알파벳 병음 (Pinyin)</th>
+              </tr>
+            </thead>
+            <tbody id="placeDictTableBody">
+              <!-- Dynamically Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Pre-Departure Confirmation & Reservation Checklist -->
+    <section class="tips-section">
+      <div class="tips-card card-border-active">
+        <div class="tips-header">
+          <div class="tips-icon-wrapper tips-icon-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4"></path>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="tips-title">출발 전 최종 확인 & 예약 점검 체크리스트</h2>
+            <p class="tips-subtitle">Before You Go · 2026 FOC T2, HSR & Gulangyu Ferry Checklist</p>
+          </div>
+        </div>
+
+        <div class="tips-content-grid">
+          <div class="tip-card-item">
+            <div class="tip-num">01</div>
+            <div class="tip-details">
+              <h4>FOC T2 심야 도착(22:25) · 숙소 자정 체크인 사전 고지</h4>
+              <p>2026년 9월 개항한 <strong>푸저우 공항 제2터미널(T2)</strong>에서 모든 국제선(ICN↔FOC)을 이용합니다. 빈하이 쾌선 F1 막차(22:30) 이후 출국하므로 <strong>디디/택시(45~55분, 약 120~180위안)</strong>로 직행하세요. 호텔(룽탕/럭키) 예약 직후 Trip.com 메시지로 <strong>외국인 여권 소지 & 00:30 심야 체크인</strong>을 미리 알려 노쇼 취소를 방지하세요.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">02</div>
+            <div class="tip-details">
+              <h4>Day 2 고속철(07:45 / 21:30) · 역 선택 주의</h4>
+              <p>출발 1~2주 전 Trip.com 또는 12306에서 <strong>福州站(푸저우역) ↔ 厦门站(샤먼역)</strong> 직통 <strong>G/C 열차(약 1시간 40분)</strong>를 예매하세요. 3시간 이상 걸리는 구형 D 열차나 도심과 먼 샤먼북역(厦门北站) 대신 <strong>샤먼역(厦门站)</strong>을 골라야 팔시·사포웨이·중산로 접근이 빠릅니다. 막차는 ~22:11까지 있어 21:30 열차 백업도 안전합니다.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">03</div>
+            <div class="tip-details">
+              <h4>구랑위 페리(3~7일 전 예매) & 18:00 룬두 부두 숏컷</h4>
+              <p>주간 승선은 <strong>厦鼓码头(샤구/동두 크루즈센터) → 三丘田码头(산추톈 부두)</strong> 왕복권(35위안)을 여권 정보로 사전 예매하고 당일 실물 여권을 지참하세요. 복귀 시 <strong>동계(10~5월) 18:00 이후 / 하계(6~9월) 19:00 이후</strong> 선편은 중산로 바로 앞 <strong>轮渡码头(룬두 부두)</strong>에 내려 택시 없이 바로 저녁 식사로 이어집니다.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">04</div>
+            <div class="tip-details">
+              <h4>Day 3 느긋한 오전 회복 & 빈하이 쾌선 F1 → T2 직결</h4>
+              <p>15:00 ICN 국제선 탑승을 위해 <strong>12:25 공항 도착(2시간 35분 여유)</strong>을 목표로 합니다. 11:15 체크아웃 후 <strong>푸저우역(럭키)</strong> 또는 <strong>둥먼역(룽탕에서 디디 10분)</strong>에서 <strong>빈하이 쾌선(F1선)</strong>에 탑승(대역 쾌차 38분 / 일반 45분, 요금 17위안)해 <strong>机场站(공항역) B출구</strong>로 T2에 진입합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p class="copyright">콘텐츠는 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 라이선스를 따릅니다.</p>
+      <p class="footer-note">본 푸저우·샤먼 가이드는 ICN↔FOC T2 직항 3박 4일(푸저우 1숙소 3연박 + Day 2 샤먼 07:45~21:30 무짐 고속철 데이트립) 확정 동선을 기반으로 제작된 인터렉티브 플래너입니다.</p>
+    </div>
+  </footer>
+
+  <!-- Extensible Core SVG Registry & Planner Debug Engine -->
+  <script src="js/core/svg-sprites.js"></script>
+  <script src="js/core/planner-engine.js"></script>
+  <!-- Dynamic JS Fuzhou-Xiamen Application Script -->
+  <script src="js/fuzhou_xiamen.js"></script>
+</body>
+</html>

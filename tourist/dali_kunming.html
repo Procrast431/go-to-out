@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대리·쿤밍 3박 4일 트래블 레시피 | 얼하이·삼탑·서산용문·미식 플래너</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="윈난성 대리(다리) 고성과 숭성사 삼탑, 얼하이 용감고도 호안 산책부터 쿤밍 서산 용문·전지호 케이블카, 곤명노가·순청 허마 쇼핑, 취호·황공동가, 그리고 11월 야생버섯·치궈지·산라위 미식 도감까지 총망라한 3박 4일 스마트 플래너.">
+  <meta name="keywords" content="대리 여행, 다리 여행, 쿤밍 여행, 윈난성 3박 4일, 숭성사 삼탑, 얼하이 용감고도, 서산 용문, 전지호 케이블카, 곤명노가, 순청 허마셴성, 두난 꽃시장, 취호 황공동가, 치궈지, 산라위, 백족 삼도차">
+  <meta name="author" content="Antigravity Travel Recipe">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="대리·쿤밍 3박 4일 트래블 레시피 | 얼하이·삼탑·서산용문·미식 플래너">
+  <meta property="og:description" content="다리 1박·쿤밍 2박(1B 기본안)과 쿤밍 3박 집중(2안 보존본) 스위처, 인터렉티브 동선 지도, 피로도 버퍼 매트릭스, 장표 통합 미식·주문 가이드를 제공합니다.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="city-yunnan">
+
+  <!-- Ambient Glow Background -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <!-- Header Section -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html" class="back-to-home" title="포털 홈으로 돌아가기" aria-label="포털 홈으로 돌아가기">
+          <svg viewBox="0 0 24 24" class="back-icon" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24">
+            <use href="#icon-compass"></use>
+          </svg>
+          <span class="logo-text">TRAVEL RECIPE</span>
+        </div>
+      </div>
+      
+      <div class="city-selector-container" role="tablist" aria-label="대리·쿤밍 플랜 선택">
+        <button class="city-btn active" id="btnPlan1B" data-plan="plan1b" role="tab" aria-selected="true">
+          1B 기본안 · 다리 1박 + 쿤밍 2박 <span>Dali 1N · Kunming 2N</span>
+        </button>
+        <button class="city-btn" id="btnPlan2" data-plan="plan2" role="tab" aria-selected="false">
+          2안 보존본 · 쿤밍 3박 집중 (석림) <span>Kunming 3N · Stone Forest</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Hero Banner -->
+    <section class="hero-section">
+      <div class="hero-card">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle" id="heroSubtitle">DALI · KUNMING / 大理 · 昆明 (2026.11.12 목 ~ 11.15 일 · 3명)</span>
+          <h1 class="hero-title" id="heroTitle">대리·쿤밍 3박 4일 통합 트래블 레시피</h1>
+          <p class="hero-desc" id="heroDesc">
+            창산과 얼하이 호수가 품은 다리 고성·숭성사 삼탑의 백족 정취(1박)와 봄의 도시 쿤밍의 서산 용문·전지호 케이블카·곤명노가·순청 허마 쇼핑·취호 산책(2박)을 고속열차로 매끄럽게 이은 1B 최신 일정표 및 미식 발표 장표 통합본입니다.
+          </p>
+          <div class="city-meta-tags" id="cityMetaTags">
+            <span class="meta-tag"><span class="icon">🚄</span> 쿤밍역↔다리역 고속열차 (2h)</span>
+            <span class="meta-tag"><span class="icon">🏯</span> 숭성사 삼탑 & 얼하이 용감고도</span>
+            <span class="meta-tag"><span class="icon">🚠</span> 서산 용문 & 전지호 케이블카</span>
+            <span class="meta-tag"><span class="icon">🍲</span> 치궈지·산라위·11월 흑송로 미식</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Movement Fatigue & Flexible Buffer Matrix Table -->
+    <section class="fatigue-matrix-section">
+      <div class="fatigue-matrix-card">
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">전체 이동 피로도 & 지연·체력 버퍼 평가표</h2>
+            <p class="section-subtitle">Movement Fatigue & Buffer Management (PPT Slide 2 · 3 · 17 반영)</p>
+          </div>
+          <span class="stats-badge stats-badge-accent" id="fatiguePlanBadge">1B 기준 · 식사·휴식·송역 여유 최우선</span>
+        </div>
+
+        <div class="fatigue-table-wrapper">
+          <table class="fatigue-table">
+            <thead>
+              <tr>
+                <th>일차 / 구분</th>
+                <th>핵심 이동 형태 / 경로</th>
+                <th>피로도·버퍼 평가</th>
+                <th>지연·피로 시 조정 기준 (Buffer Rule)</th>
+              </tr>
+            </thead>
+            <tbody id="fatigueTableBody">
+              <!-- Dynamically rendered by js/dali_kunming.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Yunnan (Dali-Kunming) Vector Route Map & Option Switcher -->
+    <section class="interactive-map-section">
+      <div class="map-card">
+        
+        <!-- Dynamic Option Switcher (D2 Erhai/Tea, D3 Lakeside A/C/Dounan, D4 Alley) -->
+        <div class="weather-switcher-wrapper" id="optionSwitcherContainer">
+          <div class="weather-switcher-title" id="optionSwitcherTitle">
+            <span>🧭</span>
+            <span id="optionSwitcherLabel">일차별 세부 선택지 시뮬레이터 (클릭 시 지도 및 동선 설명 연동):</span>
+          </div>
+          <div class="weather-tab-group" id="optionTabGroup">
+            <!-- Dynamically populated per active day by js/dali_kunming.js -->
+          </div>
+        </div>
+
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">대리·쿤밍 실시간 인터렉티브 동선 지도</h2>
+            <p class="section-subtitle">Interactive Dali–Kunming High-Speed Rail & City Route Map</p>
+          </div>
+          <div class="map-helper-note">
+            * 일차 카드, 피로도 표 행, 또는 지도 노드를 클릭(Enter/Space)하면 해당 구간의 실시간 동선이 활성화됩니다.
+          </div>
+        </div>
+
+        <!-- SVG Map Canvas Container -->
+        <div class="map-canvas-container">
+          <svg class="map-svg-element" id="yunnanMapSvg" viewBox="0 0 840 440">
+            <!-- Dynamically rendered by js/dali_kunming.js -->
+          </svg>
+          <div class="map-node-tooltip" id="mapNodeTooltip" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="map-legend">
+          <div class="map-legend-item">
+            <span class="legend-dot donggang"></span>
+            <span><strong>숙소·교통 허브 거점</strong> (워란 고성점 / 쿤밍 리바이 / 쿤밍역·다리역)</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot route"></span>
+            <span><strong>활성 일차 이동 경로선</strong> (고속열차·디디·케이블카)</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot-node"></span>
+            <span>주요 관광·미식·쇼핑 거점 노드</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Content Split Layout: Day Selector & Timeline -->
+    <div class="layout-grid">
+      
+      <!-- Left Column: Navigation Cards -->
+      <aside class="sidebar-navigation">
+        <div class="section-header">
+          <h2 class="section-title">일자별 일정 브리핑</h2>
+          <p class="section-subtitle">4-Day Planner Index</p>
+        </div>
+        
+        <!-- Day Cards Container -->
+        <div class="day-cards-grid" id="dayCardsContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+
+        <!-- Quick Stats & Accommodation Summary Card -->
+        <div class="stats-card card-border-active">
+          <div class="stats-header">
+            <h3>숙소 & 운영 요약 노트</h3>
+            <span class="stats-badge stats-badge-accent" id="statsBadge">다리 1박 · 쿤밍 2박</span>
+          </div>
+          <p class="stats-summary" id="statsSummary">
+            다리 워란 고성점(玉局路42号 가정) 1박 후 19:30 열차로 복귀해 쿤밍 리바이 디자인호텔(官渡区永安路49号)에서 2박합니다. 주요 쇼핑(차·커피·꽃파이·허마)은 D3 저녁 순청에서 마칩니다.
+          </p>
+          <div class="stats-details">
+            <div class="stat-item">
+              <span class="stat-label">여행 일정</span>
+              <span class="stat-value" id="statDays">3박 4일 (11/12~15)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">핵심 기조</span>
+              <span class="stat-value" id="statStyle">핵심 집중 & 버퍼 보호</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Column: Timeline Detail View -->
+      <section class="timeline-section">
+        <div class="section-header timeline-header">
+          <div>
+            <h2 class="section-title" id="timelineTitle">Day 1. 공항에서 다리 고성으로, 남문 저녁과 산책</h2>
+            <p class="section-subtitle" id="timelineSubtitle">쿤밍공항 → 쿤밍역(15:52) → 다리역(17:54) → 고성 숙소</p>
+          </div>
+          <div class="timeline-indicator-tag" id="dayBadge">이동·휴식 중심</div>
+        </div>
+
+        <!-- Vertically Stacked Timeline -->
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 4. Foods, Tea, Coffee & Wild Mushroom Guide Section -->
+    <section class="food-specialties-section">
+      <div class="section-intro">
+        <h2 class="section-title">다리·쿤밍 미식 & 차·커피·야생버섯 도감</h2>
+        <p class="section-subtitle">Dali Bai Cuisine, Kunming Warm Broth, 11월 Wild Mushrooms & Souvenirs (Food PPT v3 통합)</p>
+      </div>
+
+      <div class="food-grid" id="foodGridContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 5. Key Experiences & Cultural Highlights -->
+    <section class="experiences-section">
+      <div class="section-intro">
+        <h2 class="section-title">놓칠 수 없는 핵심 포인트 & 선택 후보</h2>
+        <p class="section-subtitle">Signature Experiences & Optional Highlights</p>
+      </div>
+
+      <div class="experience-deck" id="experienceContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 6. Restaurant Schedule Mapping & 11월 Wild Mushroom / Quarantine Caution Deck -->
+    <section class="fatigue-matrix-section">
+      <div class="yunnan-deck-grid" id="restaurantAndCautionContainer">
+        <!-- Dynamically Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- 7. Practical Chinese Ordering Phrasebook & Bilingual Place Name Dictionary -->
+    <section class="fatigue-matrix-section">
+      <div class="fatigue-matrix-card">
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">실전 중국어 주문·교통 회화 & 여행지 검색 사전</h2>
+            <p class="section-subtitle">Ordering Phrasebook & Bilingual Place Directory (한글 · 간체 · 병음)</p>
+          </div>
+          <div class="dict-filter-bar" role="group" aria-label="장소 사전 권역 필터">
+            <button class="weather-btn active" data-dict-filter="all">전체 보기 (27)</button>
+            <button class="weather-btn" data-dict-filter="dali">다리·얼하이</button>
+            <button class="weather-btn" data-dict-filter="xishan">서산·전지호</button>
+            <button class="weather-btn" data-dict-filter="kunming">쿤밍 시내·쇼핑</button>
+            <button class="weather-btn" data-dict-filter="transport">공항·역·숙소</button>
+          </div>
+        </div>
+
+        <!-- Ordering Phrase Cards -->
+        <div class="phrase-grid" id="phrasebookContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+
+        <!-- Place Name Table -->
+        <div class="fatigue-table-wrapper">
+          <table class="fatigue-table">
+            <thead>
+              <tr>
+                <th>일정·구분</th>
+                <th>한글 이름</th>
+                <th>중국어 간체 (지도 검색명)</th>
+                <th>알파벳 병음 (Pinyin)</th>
+              </tr>
+            </thead>
+            <tbody id="placeDictTableBody">
+              <!-- Dynamically Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Pre-Departure Confirmation & Reservation Status Section -->
+    <section class="tips-section">
+      <div class="tips-card card-border-active">
+        <div class="tips-header">
+          <div class="tips-icon-wrapper tips-icon-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4"></path>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="tips-title">출발 전 최종 확인 & 예약 점검 체크리스트</h2>
+            <p class="tips-subtitle">Before You Go · Reservation & Transport Checklist (Slide 3 & 18)</p>
+          </div>
+        </div>
+        
+        <div class="tips-content-grid">
+          <div class="tip-card-item">
+            <div class="tip-num">01</div>
+            <div class="tip-details">
+              <h4>고속열차(D1 15:52 / D2 19:30) 및 쿤밍역 북광장 승하차</h4>
+              <p>D1 쿤밍역 15:52 다리행(D3948 참고, 17:54 도착)과 D2 다리 19:30 출발편 변경이 반영되었습니다. 공항에서 택시/디디로 이동 시 <strong>昆明站 北广场 进站口(쿤밍역 북광장)</strong>로 지정하며(쿤밍북역 昆明北站과 혼동 주의), D2 열차의 실제 도착역(昆明站 vs 昆明南站)과 도착시각을 확인해 호텔 이동을 연결합니다.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">02</div>
+            <div class="tip-details">
+              <h4>다리 워란 고성점 & 쿤밍 리바이 숙소 확인 사항</h4>
+              <p>다리 워란 고성점(玉局路42号, 1박 가정)은 층수·엘리베이터 유무(플랫폼 간 정보 상충), 07시대 조기 조식/포장 가능 여부, D2 17:50 송역 전까지 짐 보관을 확인합니다. 쿤밍 리바이 호텔(官渡区永安路49号, 11/13~15 2박 변경)은 D2 야간 체크인, 애프터눈티 포함 조건, D4 체크아웃 후 짐 보관을 점검합니다.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">03</div>
+            <div class="tip-details">
+              <h4>D3 서산 단방향 연계권 B & 두 케이블카 구분</h4>
+              <p>오전 동선은 <strong>高峣游客中心 → 친환경 셔틀 → 聂耳墓广场 → 전동차 → 용문 핵심 90분 → 전동차 복귀 → 滇池索道(전지호 케이블카) 하행</strong>입니다. 산 내부 龙门索道와 호수 연결 滇池索道는 별개 시설이며, 연계권 B(110위안 참고, 당일 09:30 이후 구매 시 익일 유효 조건 주의)를 11/13까지 확인합니다.</p>
+            </div>
+          </div>
+          <div class="tip-card-item">
+            <div class="tip-num">04</div>
+            <div class="tip-details">
+              <h4>D4 두 그룹 공항 출발 & 중국 국내선 3C 보조배터리 규정</h4>
+              <p>D4 공동 일정은 이른 점심과 <strong>12:45 호텔 짐 회수</strong>로 마무리하며, <strong>17:45 국제선 직항 그룹은 13:00 호텔 출발</strong>, <strong>20:15 국내선 환승 그룹은 인근 카페/로비 휴식 후 16:00~16:15 호텔 출발</strong>을 목표로 합니다. 전원 국내선 구간이 포함되므로 보조배터리 본체의 <strong>명확한 3C(CCC) 인증 마크</strong>를 필수로 확인하세요.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p class="copyright">콘텐츠는 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 라이선스를 따릅니다.</p>
+      <p class="footer-note">본 대리·쿤밍 가이드는 2026.11.12~11.15(3인) 최신 통합 일정표(1B 기본안 & 2안 보존본)와 29장 일정 발표자료(v2)·18장 미식 발표자료(v3)를 인터렉티브 플래너로 구현한 레시피입니다.</p>
+    </div>
+  </footer>
+
+  <!-- Extensible Core SVG Registry & Planner Debug Engine -->
+  <script src="js/core/svg-sprites.js"></script>
+  <script src="js/core/planner-engine.js"></script>
+  <!-- Dynamic JS Dali-Kunming Application Script -->
+  <script src="js/dali_kunming.js"></script>
+</body>
+</html>

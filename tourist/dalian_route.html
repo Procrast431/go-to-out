@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대련 동항 베이스 스마트 일정 & 인터렉티브 지도 | 트래블 레시피</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="동항(東港) 베이스 중심 대련 3일 스마트 일정. 전체 이동 피로도 검증 평가표와 맑음/폭염/비 날씨별 인터렉티브 동선 지도 제공.">
+  <meta name="keywords" content="대련 여행 코스, 대련 동항 숙소, 대련 이동 피로도, 대련 지도, 대련 날씨별 코스, 성해광장, 연화산관경대, 헤이스자오, 시안루 파빌리온 몰">
+  <meta name="author" content="Antigravity Travel Recipe">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="대련 동항 베이스 스마트 일정 & 인터렉티브 지도 | 트래블 레시피">
+  <meta property="og:description" content="이동 피로도를 완벽히 검증한 대련 동항 숙소 연계 플랜. 실시간 인터렉티브 동선 지도와 날씨별(맑음/폭염/비) 스위칭 타임라인.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="city-dalian">
+
+  <!-- Ambient Glow Background -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <!-- Header Section -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html" class="back-to-home" title="포털 홈으로 돌아가기" aria-label="포털 홈으로 돌아가기">
+          <svg viewBox="0 0 24 24" class="back-icon" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24">
+            <use href="#icon-compass"></use>
+          </svg>
+          <span class="logo-text">TRAVEL RECIPE</span>
+        </div>
+      </div>
+      
+      <div class="header-actions-group">
+        <a href="dalian.html" class="city-btn city-btn-link">
+          <span>Classic</span>4일 정통 코스
+        </a>
+        <div class="header-title-badge">
+          <span class="badge-title badge-title-accent">동항 스마트 지도 코스</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Hero Banner -->
+    <section class="hero-section">
+      <div class="hero-card">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle">Donggang Base & Interactive Map</span>
+          <h1 class="hero-title">대련 동항 베이스 스마트 일정</h1>
+          <p class="hero-desc">
+            동항(東港) 베니스 운하 주변 숙소를 거점으로 이동 체력 소모를 최소화한 검증된 스마트 동선입니다. 맑음·폭염·비 등 날씨 조건에 맞춘 실시간 <strong>인터렉티브 동선 지도</strong>와 <strong>이동 피로도 평가표</strong>를 제공합니다.
+          </p>
+          <div class="city-meta-tags">
+            <span class="meta-tag"><span class="icon">📍</span> 동항(東港) 중심 베이스</span>
+            <span class="meta-tag"><span class="icon">🗺️</span> 인터렉티브 SVG 동선 지도</span>
+            <span class="meta-tag"><span class="icon">🟢</span> 이동 피로도 검증 완료</span>
+            <span class="meta-tag"><span class="icon">☀️</span> 맑음·폭염·우천 맞춤 스위처</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Movement Fatigue Evaluation Matrix Table -->
+    <section class="fatigue-matrix-section">
+      <div class="fatigue-matrix-card">
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">전체 이동 피로도 평가표</h2>
+            <p class="section-subtitle">Movement Fatigue Matrix Evaluation</p>
+          </div>
+          <span class="stats-badge stats-badge-accent">피로도 🟢 검증 완료</span>
+        </div>
+
+        <div class="fatigue-table-wrapper">
+          <table class="fatigue-table">
+            <thead>
+              <tr>
+                <th>일차</th>
+                <th>이동 형태 / 경로</th>
+                <th>피로도 평가</th>
+                <th>동선 특징 및 팁</th>
+              </tr>
+            </thead>
+            <tbody id="fatigueTableBody">
+              <!-- Dynamically rendered by js/dalian_route.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive SVG Map & Weather Switcher Section -->
+    <section class="interactive-map-section">
+      <div class="map-card">
+        
+        <!-- Weather Switcher (Active on Day 2) -->
+        <div class="weather-switcher-wrapper" id="weatherSwitcherContainer" hidden>
+          <div class="weather-switcher-title">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            2일차 날씨 조건 선택 (클릭 시 지도 및 동선 동시 연동):
+          </div>
+          <div class="weather-tab-group">
+            <button class="weather-btn active" data-weather="sunny">☀️ 맑음 (해안 산책)</button>
+            <button class="weather-btn" data-weather="heatwave">🔥 폭염 (실내 피서)</button>
+            <button class="weather-btn" data-weather="rainy">☔ 비/우천 (실내 수족관/몰)</button>
+          </div>
+        </div>
+
+        <div class="section-flex-between">
+          <div>
+            <h2 class="section-title">대련 실시간 인터렉티브 동선 지도</h2>
+            <p class="section-subtitle">Interactive Vector Route Map</p>
+          </div>
+          <div class="map-helper-note">
+            * 일차 선택 카드나 지도 노드를 클릭(또는 키보드 Enter/Space)하여 실시간 이동선을 확인하세요.
+          </div>
+        </div>
+
+        <!-- SVG Map Canvas Container -->
+        <div class="map-canvas-container">
+          <svg class="map-svg-element" id="dalianMapSvg" viewBox="0 0 800 450">
+            <!-- Dynamically rendered by js/dalian_route.js -->
+          </svg>
+          <div class="map-node-tooltip" id="mapNodeTooltip" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="map-legend">
+          <div class="map-legend-item">
+            <span class="legend-dot donggang"></span>
+            <span><strong>동항(東港) 베이스 캠프</strong> (숙소 원점)</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot route"></span>
+            <span><strong>활성 이동 경로선</strong> (실시간 애니메이션)</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot-node"></span>
+            <span>주요 거점 명소 노드</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Content Split Layout: Day Selector & Timeline -->
+    <div class="layout-grid">
+      
+      <!-- Left Column: Navigation Cards -->
+      <aside class="sidebar-navigation">
+        <div class="section-header">
+          <h2 class="section-title">일차 선택</h2>
+          <p class="section-subtitle">Select Day</p>
+        </div>
+        
+        <!-- Day Cards Container -->
+        <div class="day-cards-grid" id="dayCardsContainer">
+          <button class="day-card active" aria-label="1일차 일정">
+            <div class="day-card-number">Day 1 · 도착 & 야경</div>
+            <div class="day-card-title">동항 → 도심 → 싱하이</div>
+            <div class="day-card-desc">🟢 피로도: 충분히 가능</div>
+          </button>
+
+          <button class="day-card" aria-label="2일차 일정">
+            <div class="day-card-number">Day 2 · 날씨 맞춤형</div>
+            <div class="day-card-title">동항 → 연화산 → 해안/수족관</div>
+            <div class="day-card-desc">🟢 피로도: 매우 좋음/편함</div>
+          </button>
+
+          <button class="day-card" aria-label="3일차 일정">
+            <div class="day-card-number">Day 3 · 쇼핑 & 귀국</div>
+            <div class="day-card-title">동항 → 시안루 → 공항</div>
+            <div class="day-card-desc">🟡 피로도: 왕복 있지만 문제 없음</div>
+          </button>
+        </div>
+
+        <!-- Base Stay Stats Card -->
+        <div class="stats-card card-border-active">
+          <div class="stats-header">
+            <h3>동항 베이스 이점</h3>
+            <span class="stats-badge stats-badge-accent">최적의 위치</span>
+          </div>
+          <p class="stats-summary">
+            동항(東港)은 지하철 2호선 종착지로 공항 직행이 용이하고, 야경 베니스 운하 및 쾌적한 웰니스 해변 호텔들이 밀집하여 동선 피로도가 가장 낮은 베이스 캠프입니다.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right Column: Timeline Detail View -->
+      <section class="timeline-section">
+        <div class="section-header timeline-header">
+          <div>
+            <h2 class="section-title" id="timelineTitle">Day 1. 동항 베이스 입성 & 랜드마크 야경</h2>
+            <p class="section-subtitle" id="timelineSubtitle">동항 ↔ 싱하이/도심 (🟢 충분히 가능)</p>
+          </div>
+          <div class="timeline-indicator-tag" id="dayBadge">🟢 충분히 가능</div>
+        </div>
+
+        <!-- Vertically Stacked Timeline -->
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p class="copyright">콘텐츠는 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 라이선스를 따릅니다.</p>
+      <p class="footer-note">본 동항 베이스 스마트 일정은 이동 거리, 피로도 평가, 날씨별 대안(맑음/폭염/우천)을 인터렉티브 동선 지도와 결합한 고품격 가이드입니다.</p>
+    </div>
+  </footer>
+
+  <!-- Extensible Core SVG Registry & Planner Debug Engine -->
+  <script src="js/core/svg-sprites.js"></script>
+  <script src="js/core/planner-engine.js"></script>
+  <!-- Dynamic JS Dalian Smart Route Application Script -->
+  <script src="js/dalian_route.js"></script>
+</body>
+</html>
