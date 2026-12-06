@@ -106,7 +106,7 @@ const fujianPlansData = {
         route: "1호선(4정거장) 삼방칠항 → 조식·민차이 → 푸다오·서호 → 연태산 → 해방교 → 상하항 → 1호선 복귀",
         evalText: "🟢 지하철 1호선 일직선",
         evalClass: "green",
-        note: "푸저우역↔동가커우(삼방칠항)↔다다오(상하항)이 모두 지하철 1호선 단일 노선으로 연결되어 이동이 직관적"
+        note: "푸저우역↔둥제커우(삼방칠항)↔다다오(상하항)이 모두 지하철 1호선 단일 노선으로 연결되어 이동이 직관적"
       },
       {
         dayIndex: 2,
@@ -219,7 +219,7 @@ function buildDaysForBase(baseKey) {
           status: "famous",
           statusLabel: "로컬 조식",
           desc: isLucky
-            ? "지하철 1호선으로 4정거장(10분, 동가커우역 하차) 이동해 삼방칠항·다밍루(大明路) 인근 노포에서 조식을 시작합니다. 조개 육수 솥테두리 쌀국수 '궈볜후'와 바삭한 굴튀김 '하이리빙', 퉁리 러우옌·융허 위완을 맛봅니다."
+            ? "지하철 1호선으로 4정거장(10분, 둥제커우역 하차) 이동해 삼방칠항·다밍루(大明路) 인근 노포에서 조식을 시작합니다. 조개 육수 솥테두리 쌀국수 '궈볜후'와 바삭한 굴튀김 '하이리빙', 퉁리 러우옌·융허 위완을 맛봅니다."
             : "숙소에서 걸어서 삼방칠항·다밍루(大明路) 인근 로컬 골목으로 나섭니다. 뜨거운 솥 가장자리에 반죽을 둘러 긁어 내린 해산물 국수 '궈볜후(锅边糊)'와 굴튀김(海蛎饼), 퉁리 러우옌, 융허 어묵볼을 맛봅니다.",
           visualId: "draw-food-yuwan",
           location: "三坊七巷 · 大明路 일대",
@@ -230,7 +230,7 @@ function buildDaysForBase(baseKey) {
           name: "삼방칠항 (三坊七巷) 명·청 고가옥 골목 투어",
           status: "famous",
           statusLabel: "푸저우 랜드마크",
-          desc: "동가커우 북쪽 입구로 들어가 하트 모양 반얀나무(爱心树) 포토존을 지나, 메인 난허우제(南后街)에서 한 골목 안쪽인 이진팡(衣锦坊 · 수상 무대 고택)과 원루팡(文儒坊)의 고즈넉한 흰 벽·마두장(马头墙) 건축을 여유롭게 거닙니다.",
+          desc: "둥제커우 북쪽 입구로 들어가 하트 모양 반얀나무(爱心树) 포토존을 지나, 메인 난허우제(南后街)에서 한 골목 안쪽인 이진팡(衣锦坊 · 수상 무대 고택)과 원루팡(文儒坊)의 고즈넉한 흰 벽·마두장(马头墙) 건축을 여유롭게 거닙니다.",
           visualId: "draw-sanfangqixiang",
           location: "三坊七巷 (衣锦坊 · 文儒坊)",
           cost: "거리 무료 (내부 고택 입장 시 소액)"
@@ -242,7 +242,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "민차이 본고장",
           desc: "중국 8대 요리인 푸젠(민) 요리의 본산에서 겉바속촉 새콤달콤한 '리치포크(荔枝肉)', 향긋한 '취갈비(醉排骨)', 부드러운 따뜻한 '토란 페이스트(芋泥)'를 즐깁니다. 원조 '불도장(佛跳墙)'을 맛보려면 1865년 개업한 쥐춘위안 1인용 단지를 추천합니다.",
           visualId: "draw-food-dumpling",
-          location: "동가커우 聚春园 / 欣如家",
+          location: "둥제커우 聚春园 / 欣如家",
           cost: "일반 민차이 60~100위안/인 (불도장 별도)"
         },
         {
@@ -312,13 +312,99 @@ function buildDaysForBase(baseKey) {
           key: "d2-gulangyu-sunset",
           label: "⛴️ 추천 플로우 B (오전 사포웨이·해변 → 14시 구랑위 일몰 → 18시 룬두 직결)",
           routeNodes: ["fz_station", "xm_station", "xm_bashi", "shapowei", "xiagu_pier", "gulangyu", "lundu_zhongshan", "xm_station"],
-          summary: "강력 추천 동선! 18:00(동계)/19:00(하계) 이후 구랑위 복귀 페리가 중산로 바로 앞 '룬두 부두'로 직행하는 규칙을 활용해 동두 부두→중산로 이동 택시와 시간을 통째로 아낍니다."
+          summary: "강력 추천 동선! 18:00(동계)/19:00(하계) 이후 구랑위 복귀 페리가 중산로 바로 앞 '룬두 부두'로 직행하는 규칙을 활용해 둥두 부두→중산로 이동 택시와 시간을 통째로 아낍니다."
         },
         {
           key: "d2-beach-sunset",
           label: "🌅 대안 플로우 A (12시 구랑위 낮 관람 → 16시 반 바이청 해변 일몰)",
           routeNodes: ["fz_station", "xm_station", "xm_bashi", "xiagu_pier", "gulangyu", "shapowei", "lundu_zhongshan", "xm_station"],
-          summary: "구랑위 이후 바다 위 붉은 일몰('오렌지 바다')을 바이청 해변 나무 데크에서 보고 싶을 때 선택하는 순서입니다. (16시경 동두 부두로 복귀 후 디디로 사포웨이·해변 이동)"
+          summary: "구랑위 이후 바다 위 붉은 일몰('오렌지 바다')을 바이청 해변 나무 데크에서 보고 싶을 때 선택하는 순서입니다. (16시경 둥두 부두로 복귀 후 디디로 사포웨이·해변 이동)",
+          timeline: [
+            {
+              time: "07:00 ~ 07:45",
+              name: `${hotelShort} 출발 → 푸저우역(福州站) 탑승 수속`,
+              status: "famous",
+              statusLabel: "가벼운 백팩만",
+              desc: isLucky
+                ? "캐리어는 객실에 그대로 두고 가벼운 하루용 가방과 여권만 챙겨 07:15에 나와 걸어서 5분 만에 푸저우역에 진입합니다."
+                : "캐리어는 객실에 그대로 두고 하루용 가방과 여권만 챙겨 07:00에 난먼더우역 1호선(12분) 또는 디디(15분)로 푸저우역에 도착합니다.",
+              visualId: "draw-skyline",
+              location: "福州站 (Fuzhou Railway Station)",
+              cost: isLucky ? "도보 5분" : "지하철 2~3위안 / 디디 약 20위안"
+            },
+            {
+              time: "07:45 ~ 09:25",
+              name: "고속열차 푸저우역 → 샤먼역 (약 1시간 40분 · 오전 취침 타임)",
+              status: "famous",
+              statusLabel: "HSR 낮잠 #1",
+              desc: "샤먼북역이 아닌 도심 직결 '샤먼역(厦门站)'행 G/C 고속열차를 탑승해 열차 안에서 부족한 잠을 보충합니다.",
+              visualId: "draw-laoshan",
+              location: "福州站 → 厦门站 (G/C 열차)",
+              cost: "약 80~110위안 (사전 예매)"
+            },
+            {
+              time: "09:40 ~ 10:55",
+              name: "샤먼 제8시장 팔시 (厦门第八市场 / 八市) 먹방 브런치 투어",
+              status: "famous",
+              statusLabel: "샤먼 미식 성지",
+              desc: "샤먼역에서 디디 15분 거리 팔시에서 아제 우샹(阿杰五香), 주지 서우쓰지(朱记手撕鸡), 굴전, 땅콩수프, 위에화 사차몐(月华沙茶面)을 브런치로 즐깁니다.",
+              visualId: "draw-food-shacha",
+              location: "思明区 第八市场 (八市)",
+              cost: "메뉴당 10~35위안"
+            },
+            {
+              time: "11:05 ~ 11:55",
+              name: "샤구 크루즈 센터 부두(厦鼓码头) 이동 & 12:00 페리 승선",
+              status: "famous",
+              statusLabel: "출항 45분 전",
+              desc: "디디로 약 12분 이동해 둥두(샤구) 크루즈 부두에서 여권 보안검색 후 12:00 산추톈(三丘田)행 주간 페리를 탑승합니다.",
+              visualId: "draw-pearlriver",
+              location: "厦鼓码头 (东渡码头) → 三丘田码头",
+              cost: "왕복 페리 35위안"
+            },
+            {
+              time: "12:00 ~ 16:00",
+              name: "구랑위 섬 (鼓浪屿) 4시간 도보 루프 → 둥두 부두 복귀",
+              status: "famous",
+              statusLabel: "유네스코 섬",
+              desc: "산추톈 부두 → 가장 아름다운 모퉁이(最美转角) → 일광암(日光岩) → 숙장화원(菽庄花园) & 피아노 박물관 → 룽터우루(龙头路) 몐젠궈 간식 후 ~16:00 페리로 둥두 부두에 복귀합니다.",
+              visualId: "draw-gulangyu",
+              location: "三丘田 → 日光岩 → 菽庄花园 → 东渡码头",
+              cost: "일광암·숙장화원 통합권 별도"
+            },
+            {
+              time: "16:20 ~ 18:15",
+              name: "사포웨이 예술서구 (沙坡尾) & 바이청 해변 '오렌지 바다' 일몰",
+              status: "hidden",
+              statusLabel: "해변 일몰 플랜",
+              desc: "둥두 부두에서 디디(15분)로 사포웨이로 이동해 트윈타워 포구 카페를 둘러본 뒤, 바이청 해변(白城沙滩) 및 연무대교 데크에서 붉은 바다 일몰을 감상합니다.",
+              visualId: "draw-badaguan",
+              location: "沙坡尾 → 演武大桥 → 白城沙滩",
+              cost: "산책 무료 (디디 ~20위안)"
+            },
+            {
+              time: "18:30 ~ 20:35",
+              name: "중산로 (中山路) 아케이드 야경 & 장무야(姜母鸭) 저녁 만찬",
+              status: "famous",
+              statusLabel: "민난 만찬 · 야경",
+              desc: "중산로 남양식 야경을 걸으며 생강 오리찜 장무야(好德来 또는 莲欢)와 해산물 요리를 즐기고 쓰궈탕(四果汤)으로 마무리합니다.",
+              visualId: "draw-food-gingerduck",
+              location: "中山路步行街 · 局口街",
+              cost: "저녁 약 70~120위안/인"
+            },
+            {
+              time: "20:45 ~ 23:30",
+              name: `샤먼역 → 푸저우역 21:30 HSR 복귀 (낮잠 #2) & ${hotelShort} 귀환`,
+              status: "famous",
+              statusLabel: "HSR 낮잠 #2 · 귀환",
+              desc: isLucky
+                ? "20:45 디디로 샤먼역 이동 → 21:30 고속열차(백업 ~22:11)에서 휴식 후 23:10 푸저우역 도착 → 걸어서 5분 만에 바로 침대로 직행합니다!"
+                : "20:45 디디로 샤먼역 이동 → 21:30 고속열차(백업 ~22:11)에서 휴식 후 23:10 푸저우역 도착 → 심야 디디(약 18위안)로 호텔에 귀환합니다.",
+              visualId: "draw-skyline",
+              location: "厦门站 → 福州站 → 숙소",
+              cost: isLucky ? "열차 80~110위안 (도보 귀환)" : "열차 80~110위안 + 심야 디디 ~18위안"
+            }
+          ]
         }
       ],
       timeline: [
@@ -369,7 +455,7 @@ function buildDaysForBase(baseKey) {
           name: "샤구 크루즈 센터 부두(厦鼓码头) 이동 & 여권 승선 수속",
           status: "famous",
           statusLabel: "출항 45분 전",
-          desc: "디디로 약 15분 이동해 관광객 전용 '샤구(동두) 부두'에 도착합니다. 구 부두(룬두)가 아닌 점에 유의하세요! 실물 여권으로 보안검색 후 ~14:00 산추톈(三丘田)행 페리에 탑승합니다.",
+          desc: "디디로 약 15분 이동해 관광객 전용 '샤구(둥두) 부두'에 도착합니다. 구 부두(룬두)가 아닌 점에 유의하세요! 실물 여권으로 보안검색 후 ~14:00 산추톈(三丘田)행 페리에 탑승합니다.",
           visualId: "draw-pearlriver",
           location: "厦鼓码头 (东渡码头) → 三丘田码头",
           cost: "왕복 페리 35위안 (3~7일 전 예매 필수)"
@@ -389,7 +475,7 @@ function buildDaysForBase(baseKey) {
           name: "야간 룬두 부두 (轮渡码头) 직결 귀환 페리 숏컷",
           status: "hidden",
           statusLabel: "동선 마법 포인트",
-          desc: "산추톈 부두에서 동계(10~5월) 18:00 이후 / 하계(6~9월) 19:00 이후 출발하는 페리는 출발지인 동두 부두가 아닌 시내 중심 '룬두 부두'로 들어옵니다! 20분 배를 타고 내리면 길을 건너자마자 바로 중산로입니다.",
+          desc: "산추톈 부두에서 동계(10~5월) 18:00 이후 / 하계(6~9월) 19:00 이후 출발하는 페리는 출발지인 둥두 부두가 아닌 시내 중심 '룬두 부두'로 들어옵니다! 20분 배를 타고 내리면 길을 건너자마자 바로 중산로입니다.",
           visualId: "draw-pearlriver",
           location: "三丘田码头 → 厦门轮渡码头",
           cost: "왕복권에 포함 (추가 요금 없음)"
@@ -598,7 +684,7 @@ const FUJIAN_MAP_NODES = {
     lat: 24.4930,
     lng: 118.0705,
     zh: "厦鼓码头 东渡码头",
-    label: "샤구 부두 (동두)",
+    label: "샤구 부두 (둥두)",
     sub: "厦鼓码头(东渡) · 주간 구랑위행 관광객 페리 승선 (여권 지참)",
     isHub: true
   },
@@ -858,7 +944,7 @@ const fujianPlaceDictionary = [
   { cat: "xiamen", step: "D2 브런치", ko: "샤먼 제8시장 (팔시)", zh: "厦门第八市场 (八市)", py: "Xiàmén Dìbā Shìchǎng (Bāshì)" },
   { cat: "xiamen", step: "D2 오전", ko: "사포웨이 예술서구", zh: "沙坡尾艺术西区", py: "Shāpōwěi Yìshù Xīqū" },
   { cat: "xiamen", step: "D2 오전", ko: "연무대교 전망대 · 바이청 해변", zh: "演武大桥观景平台 · 白城沙滩", py: "Yǎnwǔ Dàqiáo · Báichéng Shātān" },
-  { cat: "xiamen", step: "D2 페리", ko: "샤구 크루즈 부두 (동두)", zh: "厦鼓码头 (东渡码头)", py: "Xiàgǔ Mǎtóu (Dōngdù)" },
+  { cat: "xiamen", step: "D2 페리", ko: "샤구 크루즈 부두 (둥두)", zh: "厦鼓码头 (东渡码头)", py: "Xiàgǔ Mǎtóu (Dōngdù)" },
   { cat: "xiamen", step: "D2 구랑위", ko: "산추톈 부두 · 가장 아름다운 모퉁이", zh: "三丘田码头 · 最美转角", py: "Sānqiūtián Mǎtóu · Zuìměi Zhuǎnjiǎo" },
   { cat: "xiamen", step: "D2 구랑위", ko: "일광암 · 숙장화원 · 용두로", zh: "日光岩 · 菽庄花园 · 龙头路", py: "Rìguāngyán · Shūzhuāng Huāyuán · Lóngtóulù" },
   { cat: "xiamen", step: "D2 야경", ko: "룬두 부두 · 중산로 보행가", zh: "轮渡码头 · 中山路步行街", py: "Lúndù Mǎtóu · Zhōngshānlù" },
@@ -1223,6 +1309,12 @@ document.addEventListener("DOMContentLoaded", () => {
         });
         tabGroup.querySelectorAll(".weather-btn").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
+        if (window.TravelRecipeCore) {
+          window.TravelRecipeCore.renderActiveDayTimeline({
+            ...dayData,
+            timeline: opt.timeline || dayData.timeline
+          });
+        }
         renderFujianMap(opt.routeNodes);
         highlightFatigueRow(activeDayIndex, activeOptionKey);
         updateRouteFeedback(opt.summary);
@@ -1230,6 +1322,12 @@ document.addEventListener("DOMContentLoaded", () => {
       tabGroup.appendChild(btn);
     });
 
+    if (window.TravelRecipeCore) {
+      window.TravelRecipeCore.renderActiveDayTimeline({
+        ...dayData,
+        timeline: activeOpt.timeline || dayData.timeline
+      });
+    }
     renderFujianMap(activeOpt.routeNodes);
     updateRouteFeedback(activeOpt.summary);
   }
