@@ -432,7 +432,7 @@ function buildDaysForBase(baseKey) {
         {
           key: "d3-slow",
           label: "☕ 느긋한 회복 + 빈하이 쾌선 F1 공항 직행 (권장)",
-          routeNodes: ["fz_hotel", "sanfang", "dongmen_f1", "foc_t2"],
+          routeNodes: isLucky ? ["fz_hotel", "sanfang", "fz_station", "foc_t2"] : ["fz_hotel", "sanfang", "dongmen_f1", "foc_t2"],
           summary: isLucky
             ? "08:45 느긋한 기상 후 호텔 조식 또는 1호선 가벼운 산책·차 쇼핑 → 11:20 체크아웃 후 도보 5분 거리 푸저우역 F1 시종착역에서 대역 쾌차(38분)를 타고 T2로 직행합니다."
             : "08:45 느긋한 기상 후 호텔 주변 조식(반몐+볜러우) & 삼방칠항 재스민 차 쇼핑 → 11:15 체크아웃 후 디디로 둥먼역(10분) 이동, 빈하이 쾌선 F1으로 35~40분 만에 T2에 도착합니다."
@@ -520,8 +520,8 @@ const FUJIAN_MAP_NODES = {
     id: "fz_hotel",
     x: 145,
     y: 215,
-    label: "푸저우 3연박 거점",
-    sub: "룽탕 호텔(난먼더우) 또는 럭키 호텔(푸저우역) — 짐 이동 0회 베이스",
+    label: "럭키 호텔 (확정 3연박)",
+    sub: "福州好运酒店 (华林路373号) · 푸저우역/F1 도보 5분 · 짐 이동 0회 베이스",
     isHub: true
   },
   sanfang: {
@@ -701,18 +701,18 @@ const fujianExperiencesData = [
  */
 const fujianReferenceDecks = [
   {
-    title: "숙소 최종 비교: 룽탕 호텔 vs 럭키 호텔",
-    badge: "3연박 단일 베이스 기준",
+    title: "확정 숙소(럭키 호텔) 체크포인트 & 비교 참고",
+    badge: "럭키 호텔 3연박 확정",
     items: [
       {
-        name: "룽탕 호텔 (福州榕棠酒店 · 4.9/5)",
-        zh: "鼓楼区花园路17号 · 난먼더우역",
-        sub: "삼방칠항·조식 골목 도보권, 넓은 객실·방음·셀프 세탁실 보유. Day 1·3 도심 감성과 느긋한 아침 산책이 압승. (단, Day 2 밤 23:10 역 귀환 시 디디 ~18위안, Day 3 둥먼역 디디 10분 소요; 군부대 인접으로 간혹 아침 나팔 소리)"
+        name: "[확정] 럭키 호텔 (福州好运酒店 · 4.8~4.9/5)",
+        zh: "晋安区华林路373号 · 푸저우역 K출구",
+        sub: "2024년 리뉴얼, 역 K출구 1분·기차역/F1 시종착역 도보 5분. Day 2 새벽 출발·23:10 취침과 Day 3 공항 직결 동선이 최강이며 무료 야간 죽·조식을 제공합니다. (역세권 상업가 소음 대비 고층/안쪽 객실 요청 권장, 입구 간판 위치 지도 확인)"
       },
       {
-        name: "럭키 호텔 (福州好运酒店 · 4.8~4.9/5)",
-        zh: "晋安区华林路373号 · 푸저우역",
-        sub: "2024년 리뉴얼, 역 K출구 1분·기차역/F1 시종착역 도보 5분. Day 2 새벽 출발·23:10 취침과 Day 3 공항 직결 동선이 최강. 무료 야간 죽·조식 제공. (단, 역세권 상업가라 풍경이 덜하고 도로 소음 대비 고층/안쪽방 요청 필수)"
+        name: "[비교 대안] 룽탕 호텔 (福州榕棠酒店 · 4.9/5)",
+        zh: "鼓楼区花园路17号 · 난먼더우역",
+        sub: "삼방칠항·조식 골목 도보권, 넓은 객실·방음·셀프 세탁실 보유. 도심 산책 감성은 좋으나 Day 2 밤 23:10 디디(~18위안) 및 Day 3 둥먼역 디디(10분) 이동이 추가됩니다."
       },
       {
         name: "참고: '푸저우 스프링 호텔' 주의사항",
@@ -756,9 +756,9 @@ const fujianPhrasesData = [
   },
   {
     tag: "입국 디디 · 공항 T2",
-    zh: "请送我去福州市区这个酒店，走机场高速。",
-    py: "Qǐng sòng wǒ qù Fúzhōu shìqū zhège jiǔdiàn, zǒu jīchǎng gāosù.",
-    ko: "푸저우 시내 이 호텔로 가주세요. 공항 고속도로로 가주세요. (목적지는 앱 핀으로 설정)"
+    zh: "请送我去福州好运酒店（华林路373号），走机场高速。",
+    py: "Qǐng sòng wǒ qù Fúzhōu Hǎoyùn Jiǔdiàn (Huálínlù sānbǎi qīshísān hào), zǒu jīchǎng gāosù.",
+    ko: "푸저우 럭키 호텔(화린루 373호)로 가주세요. 공항 고속도로로 가주세요. (목적지는 앱 핀으로 설정)"
   },
   {
     tag: "Day 3 공항쾌선 T2",
@@ -835,14 +835,14 @@ const fujianPlaceDictionary = [
   { cat: "transport", step: "D3 공항철", ko: "빈하이 쾌선 F1 공항역 B출구", zh: "滨海快线 机场站 B口", py: "Bīnhǎi Kuàixiàn Jīchǎng Zhàn" },
   { cat: "transport", step: "D2/D3 철도", ko: "푸저우역 · 둥먼역 (F1)", zh: "福州站 · 东门站", py: "Fúzhōu Zhàn · Dōngmén Zhàn" },
   { cat: "transport", step: "D2 도착역", ko: "샤먼 기차역 (도심)", zh: "厦门站", py: "Xiàmén Zhàn" },
-  { cat: "transport", step: "숙소 후보 1", ko: "룽탕 호텔 · 난먼더우역", zh: "福州榕棠酒店 (花园路17号)", py: "Fúzhōu Róngtáng Jiǔdiàn · Nánméndōu" },
-  { cat: "transport", step: "숙소 후보 2", ko: "럭키 호텔 · 푸저우역 화린루", zh: "福州好运酒店 (华林路373号)", py: "Fúzhōu Hǎoyùn Jiǔdiàn · Huálínlù" }
+  { cat: "transport", step: "확정 숙소", ko: "럭키 호텔 · 푸저우역 화린루", zh: "福州好运酒店 (华林路373号)", py: "Fúzhōu Hǎoyùn Jiǔdiàn · Huálínlù" },
+  { cat: "transport", step: "비교 대안", ko: "룽탕 호텔 · 난먼더우역", zh: "福州榕棠酒店 (花园路17号)", py: "Fúzhōu Róngtáng Jiǔdiàn · Nánméndōu" }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
   const esc = (v) => (window.TravelRecipeCore ? window.TravelRecipeCore.escapeHtml(v) : String(v ?? ""));
 
-  let activeBaseKey = "rongtang";
+  let activeBaseKey = "lucky";
   let activeDayIndex = 0;
   let activeOptionKey = "d0-arrive";
   let activeDictFilter = "all";
@@ -1252,5 +1252,5 @@ document.addEventListener("DOMContentLoaded", () => {
   renderReferenceDecks();
   renderPhrasebook();
   renderPlaceDictionary("all");
-  activateBase("rongtang");
+  activateBase("lucky");
 });
