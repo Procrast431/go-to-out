@@ -25,7 +25,7 @@
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="css/styles.css?v=20261206">
+  <link rel="stylesheet" href="css/styles.css?v=20261206c">
 </head>
 <body class="city-fujian">
 
@@ -153,6 +153,9 @@
             <button type="button" class="map-tool-btn" data-map-style="dark">🌙 다크 지도</button>
             <button type="button" class="map-tool-btn" data-map-style="satellite">🛰️ 위성 지도</button>
           </div>
+          <div class="map-toolbar-group" id="mapPoiGroup">
+            <button type="button" class="map-tool-btn active" id="btnToggleExtraPois" aria-pressed="true">★ 주변 주요 명소 (14곳)</button>
+          </div>
         </div>
 
         <!-- Real Geographic Map Canvas (Leaflet) -->
@@ -171,15 +174,15 @@
         <div class="map-legend">
           <div class="map-legend-item">
             <span class="legend-dot donggang"></span>
-            <span><strong>숙소·공항·철도 허브</strong> (FOC T2 / 럭키 호텔·푸저우역 / 샤먼역)</span>
+            <span><strong>번호 핀 (주황·초록)</strong>: 현재 선택한 일차 핵심 동선</span>
+          </div>
+          <div class="map-legend-item">
+            <span class="legend-dot-poi"></span>
+            <span><strong>★ 보라·골드 핀</strong>: 동선 외 주요·추천 명소 (클릭해 사진·한글 설명 보기)</span>
           </div>
           <div class="map-legend-item">
             <span class="legend-dot route"></span>
-            <span><strong>실선: 시내/지하철/도보 · 점선: 고속철·구랑위 페리</strong></span>
-          </div>
-          <div class="map-legend-item">
-            <span class="legend-dot-node"></span>
-            <span>번호 마커 클릭 시 고덕지도(Amap)·구글맵 열기</span>
+            <span><strong>실선: 시내/도보 · 점선: 고속철·페리</strong></span>
           </div>
         </div>
       </div>
@@ -376,6 +379,6 @@
   <!-- Leaflet Interactive Map Library -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <!-- Dynamic JS Fuzhou-Xiamen Application Script -->
-  <script src="js/fuzhou_xiamen.js?v=20261206"></script>
+  <script src="js/fuzhou_xiamen.js?v=20261206c"></script>
 </body>
 </html>

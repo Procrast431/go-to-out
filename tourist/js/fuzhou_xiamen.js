@@ -585,8 +585,13 @@ const FUJIAN_MAP_NODES = {
     lat: 25.9350,
     lng: 119.6633,
     zh: "福州长乐国际机场 T2",
+    py: "Fúzhōu Chánglè Guójì Jīchǎng T2",
+    badge: "국제선 입출국",
     label: "푸저우 공항 T2",
-    sub: "FOC Terminal 2 (국제선 22:25 도착 / 15:00 출발 · F1 机场站 B출구)",
+    sub: "FOC T2 (22:25 도착 · 15:00 출발)",
+    koDesc: "2026년 9월 개항한 제2터미널로 인천(ICN) 직항이 도착·출발합니다. 밤 22:25 도착 시에는 공항철도 막차(22:30) 종료로 디디/택시(45~50분)를 이용하고, 귀국일(15:00)에는 빈하이 쾌선 F1 공항역 B출구로 바로 연결됩니다.",
+    meta: "🚇 F1선 공항역 B출구 (17위안) · 🚕 심야 디디 120~180위안",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Terminal%40ZSFZ%4020180802.jpg/330px-Terminal%40ZSFZ%4020180802.jpg",
     isHub: true
   },
   dongmen_f1: {
@@ -596,8 +601,13 @@ const FUJIAN_MAP_NODES = {
     lat: 26.0865,
     lng: 119.3140,
     zh: "福州东门地铁站",
+    py: "Dōngmén Dìtiězhàn",
+    badge: "공항쾌선 환승역",
     label: "둥먼역 (F1 쾌선)",
-    sub: "滨海快线 东门站 · 룽탕에서 디디 10분 · 공항 직결 환승 거점",
+    sub: "빈하이 쾌선 F1 · 4호선 환승 거점",
+    koDesc: "푸저우 시내 동쪽의 빈하이 쾌선(F1) 및 지하철 4호선 환승 허브입니다. 룽탕 호텔이나 동제커우 인근에서 공항으로 갈 때 대역 쾌차(38분대)가 정차하는 핵심 역입니다.",
+    meta: "🚇 F1 대역 쾌차 정차 · 공항까지 약 32~35분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/202508_A_Binhai_Express_Train_Passes_Shouzhan_Station.jpg/330px-202508_A_Binhai_Express_Train_Passes_Shouzhan_Station.jpg",
     isHub: true
   },
   fz_station: {
@@ -607,8 +617,13 @@ const FUJIAN_MAP_NODES = {
     lat: 26.1095,
     lng: 119.3202,
     zh: "福州站",
+    py: "Fúzhōu Zhàn",
+    badge: "고속철 · F1 시종착",
     label: "푸저우역 (福州站)",
-    sub: "샤먼 고속열차(07:45/23:10) & 빈하이 쾌선 F1 시종착 · 럭키 호텔 도보 5분",
+    sub: "샤먼 고속철(07:45/23:10) & F1 시종착",
+    koDesc: "Day 2 샤먼 왕복 고속열차(07:45 출발 / 23:10 복귀)와 Day 3 공항 빈하이 쾌선 F1이 모두 출발하는 중심 기차역입니다. 럭키 호텔에서 걸어서 5분 거리라 환승이나 새벽·심야 이동 부담이 전혀 없습니다.",
+    meta: "🚄 샤먼역 약 1h 40m · 🚇 F1 공항 직통 38~45m",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/202102_Fuzhou_Railway_Station.jpg/330px-202102_Fuzhou_Railway_Station.jpg",
     isHub: true
   },
   fz_hotel: {
@@ -618,8 +633,13 @@ const FUJIAN_MAP_NODES = {
     lat: 26.1068,
     lng: 119.3208,
     zh: "福州好运酒店 华林路373号",
+    py: "Fúzhōu Hǎoyùn Jiǔdiàn",
+    badge: "확정 3연박 숙소",
     label: "럭키 호텔 (확정 3연박)",
-    sub: "福州好运酒店 (华林路373号) · 푸저우역/F1 도보 5분 · 짐 이동 0회 베이스",
+    sub: "푸저우역 K출구 1분 · 기차역 도보 5분",
+    koDesc: "3박 내내 캐리어를 한 번만 풀고 지내는 베이스 숙소입니다. 2024년 리뉴얼된 스마트 객실에 무료 야간 죽과 조식이 제공되며, 역과 공항철이 도보 5분이라 일정 피로도를 가장 크게 낮춰줍니다.",
+    meta: "🏨 华林路373号 · 체크인 시 고층/안쪽 객실 요청 추천",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/202102_Fuzhou_Railway_Station.jpg/330px-202102_Fuzhou_Railway_Station.jpg",
     isHub: true
   },
   sanfang: {
@@ -629,8 +649,13 @@ const FUJIAN_MAP_NODES = {
     lat: 26.0852,
     lng: 119.2965,
     zh: "三坊七巷",
+    py: "Sānfāng Qīxiàng",
+    badge: "Day 1 · 3 필수 명소",
     label: "삼방칠항",
-    sub: "三坊七巷 · 명청 고가옥·이진팡·하트나무 & 쥐춘위안/궈볜후 조식",
+    sub: "명·청 고가옥 지구 · 하트 반얀나무",
+    koDesc: "‘세 개의 방과 일곱 개의 골목’이라는 뜻의 천년 역사 거리입니다. 하트 모양 반얀나무(爱心树)와 흰 담장·말머리 지붕(马头墙)이 이어지며, 이진팡(衣锦坊) 수상 무대와 대명로(大明路) 쪽 노포 조식(궈볜후·위완·러우옌)이 바로 옆입니다.",
+    meta: "⏱️ 추천 2~2.5시간 · 🎟️ 거리 무료 · 🚇 1호선 둥제커우역",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg/330px-%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg",
     isHub: false
   },
   fudao: {
@@ -639,9 +664,14 @@ const FUJIAN_MAP_NODES = {
     y: 120,
     lat: 26.0942,
     lng: 119.2868,
-    zh: "福道3号口 西湖公园",
-    label: "푸다오 · 서호",
-    sub: "福道3号口 & 西湖公园 · 공중 철제 숲길 산책 코스",
+    zh: "福道3号口",
+    py: "Fúdào Sānhàokǒu",
+    badge: "Day 1 오후 선택",
+    label: "푸다오 3호문 (숲길)",
+    sub: "공중 강철 숲 데크 스카이워크",
+    koDesc: "도시 숲 위를 가로지르는 총연장 19km의 공중 강철 보행 데크입니다. 가장 인기 있는 3호문(메이펑산 구간)으로 올라가면 완만한 경사를 따라 숲과 도심 파노라마를 가볍게 걷고 서호공원으로 내려올 수 있습니다.",
+    meta: "⏱️ 핵심 구간 45~60분 · 🎟️ 무료 · 🚕 삼방칠항에서 10분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/20181221%E7%A6%8F%E5%B7%9E%E7%A6%8F%E9%81%93%EF%BC%88%E6%A2%85%E5%B3%B0%E5%B1%B1%E5%9C%B0%E5%85%AC%E5%9B%AD%EF%BC%89_05.jpg/330px-20181221%E7%A6%8F%E5%B7%9E%E7%A6%8F%E9%81%93%EF%BC%88%E6%A2%85%E5%B3%B0%E5%B1%B1%E5%9C%B0%E5%85%AC%E5%9B%AD%EF%BC%89_05.jpg",
     isHub: false
   },
   shangxiahang: {
@@ -651,8 +681,13 @@ const FUJIAN_MAP_NODES = {
     lat: 26.0500,
     lng: 119.3000,
     zh: "上下杭 解放桥",
+    py: "Shàngxiàháng",
+    badge: "Day 1 야경 · 저녁",
     label: "상하항 · 해방교",
-    sub: "上下杭 & 解放桥 · 운하 홍등 야경, 왕좡 아미 해산물, 얼롱보 원소",
+    sub: "붉은 홍등 운하 & 해산물 거리",
+    koDesc: "옛 푸저우 상인들의 물류·금융 중심지였던 수변 거리입니다. 해 질 무렵 붉은 등불이 켜지는 삼통교(三通桥) 운하 야경이 압권이며, 왕좡 아미 해산물 포장마차와 얼롱보 위안샤오 노포가 모여 있습니다.",
+    meta: "⏱️ 추천 2시간 · 🎟️ 무료 · 🚇 1호선 다다오역(达道站)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/%E4%B8%8A%E4%B8%8B%E6%9D%AD_%E5%85%A8%E6%99%AF%E5%9B%BE-2025.jpg/330px-%E4%B8%8A%E4%B8%8B%E6%9D%AD_%E5%85%A8%E6%99%AF%E5%9B%BE-2025.jpg",
     isHub: false
   },
   yantaishan: {
@@ -662,8 +697,13 @@ const FUJIAN_MAP_NODES = {
     lat: 26.0420,
     lng: 119.3140,
     zh: "烟台山 万春巷",
+    py: "Yāntáishān",
+    badge: "Day 1 노을 · 카페",
     label: "연태산 (烟台山)",
-    sub: "万春巷 · 乐群路 근대 붉은 벽돌 거리, 스페셜티 카페 & 민강 노을",
+    sub: "근대 영사관 언덕 & 스페셜티 카페",
+    koDesc: "민강 남쪽 언덕에 19세기 외국 영사관과 붉은 벽돌 양옥이 보존된 감성 지구입니다. ‘가장 아름다운 모퉁이’ 완춘샹(万春巷)과 러췬루를 거닐며 커피 한 잔과 함께 민강 일몰을 보기 가장 좋습니다.",
+    meta: "⏱️ 추천 1.5~2시간 · 🎟️ 무료 · 🚇 1호선 상텅역(上藤站)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/River_min_and_chongseng_hill.JPG/330px-River_min_and_chongseng_hill.JPG",
     isHub: false
   },
   xm_station: {
@@ -673,8 +713,13 @@ const FUJIAN_MAP_NODES = {
     lat: 24.4703,
     lng: 118.1111,
     zh: "厦门站",
+    py: "Xiàmén Zhàn",
+    badge: "Day 2 샤먼 관문",
     label: "샤먼역 (厦门站)",
-    sub: "도심 중심 고속철역 (09:25 도착 / 21:30 푸저우행 출발)",
+    sub: "도심 중심 고속철역 (09:25 / 21:30)",
+    koDesc: "샤먼섬 도심 한가운데 있는 고속철역입니다. 교외의 샤먼북역(厦门北站)보다 시내 관광지(팔시·중산로·사포웨이)까지 디디 15분 거리로 훨씬 가까워 11시간 당일치기 효율을 극대화해 줍니다.",
+    meta: "🚄 푸저우역 약 1h 40m · 🚕 팔시/중산로 15분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/New_Xiamen_Railway_Station_South_Square.jpg/330px-New_Xiamen_Railway_Station_South_Square.jpg",
     isHub: true
   },
   xiagu_pier: {
@@ -684,8 +729,13 @@ const FUJIAN_MAP_NODES = {
     lat: 24.4930,
     lng: 118.0705,
     zh: "厦鼓码头 东渡码头",
+    py: "Xiàgǔ Mǎtóu",
+    badge: "Day 2 구랑위 승선",
     label: "샤구 부두 (둥두)",
-    sub: "厦鼓码头(东渡) · 주간 구랑위행 관광객 페리 승선 (여권 지참)",
+    sub: "주간 관광객 구랑위 페리 출발지",
+    koDesc: "오전·오후 주간 시간대(07:00~18:00경)에 외국인·타지 관광객이 구랑위로 들어가는 공식 크루즈 터미널입니다. 출발 45분 전 도착 및 실물 여권 보안검색이 필수입니다.",
+    meta: "⛴️ 왕복 35위안 (3~7일 전 예매) · 🚇 2호선 요우룬중신역",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg/330px-%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg",
     isHub: true
   },
   xm_bashi: {
@@ -695,8 +745,13 @@ const FUJIAN_MAP_NODES = {
     lat: 24.4582,
     lng: 118.0752,
     zh: "厦门第八市场 八市",
-    label: "팔시 (第八市场)",
-    sub: "八市 · 아제 우샹, 주지 서우쓰지, 위에화 사차몐, 굴전, 땅콩탕",
+    py: "Xiàmén Bāshì",
+    badge: "Day 2 미식 성지",
+    label: "팔시 (제8시장)",
+    sub: "100년 전통 해산물·길거리 음식 시장",
+    koDesc: "샤먼 현지인의 활기찬 아침을 만나는 최고 먹방 시장입니다. 아제 우샹(오향 튀김롤), 주지 서우쓰지(손찢음 닭), 통통한 굴전(海蛎煎), 땅콩수프, 인근 위에화 사차몐(沙茶面)까지 한 번에 맛볼 수 있습니다.",
+    meta: "⏱️ 추천 1시간 · 🍜 메뉴당 10~35위안 · 🚕 샤먼역 15분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Shachamian.JPG/330px-Shachamian.JPG",
     isHub: false
   },
   gulangyu: {
@@ -705,9 +760,14 @@ const FUJIAN_MAP_NODES = {
     y: 255,
     lat: 24.4452,
     lng: 118.0673,
-    zh: "鼓浪屿 日光岩 菽庄花园",
-    label: "구랑위 (鼓浪屿)",
-    sub: "三丘田 → 最美转角 → 日光岩 → 菽庄花园 → 龙头路 3.5~4h 도보 루프",
+    zh: "鼓浪屿 日光岩",
+    py: "Gǔlàngyǔ · Rìguāngyán",
+    badge: "UNESCO 세계유산",
+    label: "구랑위 · 일광암",
+    sub: "차량 없는 붉은 지붕 & 피아노의 섬",
+    koDesc: "자동차가 다니지 않는 유네스코 세계유산 섬입니다. 산추톈 부두에서 ‘가장 아름다운 모퉁이’를 지나 섬 최고봉 일광암(日光岩)에 오르면 붉은 기와 지붕과 샤먼 바다가 360도로 펼쳐집니다.",
+    meta: "⏱️ 추천 3.5~4시간 · 🎟️ 일광암 등 통합권 별도 (도보 필수)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%E5%8E%A6%E9%97%A8%E9%BC%93%E6%B5%AA%E5%B1%BF%E8%BD%AE%E6%B8%A1%E6%9C%9B%E9%BC%93%E6%B5%AA%E5%B1%BF%E5%9C%B0%E6%A0%87_-_%E6%97%A5%E5%85%89%E5%B2%A9_-_panoramio.jpg/330px-%E5%8E%A6%E9%97%A8%E9%BC%93%E6%B5%AA%E5%B1%BF%E8%BD%AE%E6%B8%A1%E6%9C%9B%E9%BC%93%E6%B5%AA%E5%B1%BF%E5%9C%B0%E6%A0%87_-_%E6%97%A5%E5%85%89%E5%B2%A9_-_panoramio.jpg",
     isHub: false
   },
   lundu_zhongshan: {
@@ -717,8 +777,13 @@ const FUJIAN_MAP_NODES = {
     lat: 24.4515,
     lng: 118.0785,
     zh: "轮渡码头 中山路步行街",
+    py: "Lúndù Mǎtóu · Zhōngshānlù",
+    badge: "Day 2 야간 숏컷·저녁",
     label: "룬두 부두 · 중산로",
-    sub: "轮渡码头 & 中山路 · 18시 이후 구랑위 직결 하선 → 장무야·쓰궈탕 야경",
+    sub: "18시 이후 구랑위 직결 & 남양 아케이드",
+    koDesc: "동계 18:00(하계 19:00) 이후 구랑위에서 나오는 페리가 바로 도착하는 도심 부두와 그 앞 중산로 보행가입니다. 분홍빛 남양식 기둥 회랑 야경 속에서 장무야(생강 오리찜)와 쓰궈탕 빙수를 즐기세요.",
+    meta: "⛴️ 야간 복귀 직결 · 🍲 장무야 70~120위안/인 · 🚕 샤먼역 15분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zhongshan_Rd.%2C_Xiamen.jpg/330px-Zhongshan_Rd.%2C_Xiamen.jpg",
     isHub: false
   },
   shapowei: {
@@ -728,11 +793,218 @@ const FUJIAN_MAP_NODES = {
     lat: 24.4402,
     lng: 118.0825,
     zh: "沙坡尾 白城沙滩",
+    py: "Shāpōwěi · Báichéng",
+    badge: "Day 2 해안 감성",
     label: "사포웨이 · 바이청 해변",
-    sub: "沙坡尾 & 白城沙滩 · 트윈타워 포구 카페, 연무대교 해변 일몰",
+    sub: "옛 어선 포구 카페 & 연무대교 해변",
+    koDesc: "전통 어선 피난항이 감각적인 카페·편집숍 지구로 탈바꿈한 사포웨이와, 바다 위 전망대(연무대교)·모래 해변이 이어지는 바이청 해변 구간입니다. 트윈타워 뷰와 일몰 산책 명소입니다.",
+    meta: "⏱️ 추천 1.5~2시간 · 🎟️ 무료 · ☕ 포구 뷰 카페 다수",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Xiamen_coast_road_bridge_PB200054a.jpg/330px-Xiamen_coast_road_bridge_PB200054a.jpg",
     isHub: false
   }
 };
+
+/**
+ * Additional Notable Sightseeing & Culinary POIs (Clickable on Map, Outside Core Route)
+ */
+const FUJIAN_EXTRA_POIS = [
+  {
+    id: "westlake",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.0910,
+    lng: 119.2930,
+    label: "푸저우 서호공원",
+    zh: "福州西湖公园",
+    py: "Fúzhōu Xīhú Gōngyuán",
+    badge: "푸저우 추천 명소",
+    koDesc: "1,700년 역사를 간직한 푸저우 대표 호수 정원입니다. 수양버들과 고전 석교(유산교)가 어우러져 있으며 푸다오 3호문·푸젠성 박물관과 바로 이어져 가볍게 산책하기 좋습니다.",
+    meta: "⏱️ 산책 40~60분 · 🎟️ 무료 · 삼방칠항 북서쪽 도보/차량 8분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9C%92oeotwc_-_panoramio.jpg/330px-%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9C%92oeotwc_-_panoramio.jpg"
+  },
+  {
+    id: "linzexu",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.0816,
+    lng: 119.2974,
+    label: "임칙서 기념관",
+    zh: "林则徐纪念馆",
+    py: "Lín Zéxú Jìniànguǎn",
+    badge: "역사·우천 실내",
+    koDesc: "아편전쟁 당시 호문 소각으로 유명한 청대 명신 임칙서를 기리는 사당과 정원입니다. 삼방칠항 남쪽 출구 바로 근처라 붉은 담장과 전통 정원을 보며 비 오는 날 실내 대안으로도 좋습니다.",
+    meta: "⏱️ 관람 30~45분 · 🎟️ 무료 (신분증/여권 지참) · 삼방칠항 남측 도보 3분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%E6%9E%97%E6%96%87%E5%BF%A0%E5%85%AC%E7%A5%A0%E5%B1%8F%E9%97%A8.jpg/330px-%E6%9E%97%E6%96%87%E5%BF%A0%E5%85%AC%E7%A5%A0%E5%B1%8F%E9%97%A8.jpg"
+  },
+  {
+    id: "wuta",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.0793,
+    lng: 119.2966,
+    label: "오산 · 오탑 (백탑 맞은편)",
+    zh: "乌山 · 乌塔",
+    py: "Wūshān · Wūtǎ",
+    badge: "고대 석탑 · 야경",
+    koDesc: "오대십국 민나라 때 세워진 35m 높이의 검은 화강암 팔각 7층 석탑과 오산 역사 공원입니다. 길 건너 우산의 백탑(白塔)과 함께 ‘삼산양탑(三山两塔)’으로 불리는 푸저우의 상징입니다.",
+    meta: "⏱️ 산책 30~45분 · 🎟️ 무료 · 난먼더우역 인근 도보 5분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94_%E4%B8%9C%E4%BE%A7%E8%BF%9C.jpg/330px-%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94_%E4%B8%9C%E4%BE%A7%E8%BF%9C.jpg"
+  },
+  {
+    id: "zhenhailou",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.1003,
+    lng: 119.2976,
+    label: "진해루 · 핑산공원",
+    zh: "镇海楼 · 屏山公园",
+    py: "Zhènhǎilóu · Píngshān",
+    badge: "도심 전망 포인트",
+    koDesc: "명나라 때 처음 세워져 푸저우 구도심 북쪽 성곽 중심축을 지키는 웅장한 누각입니다. 핑산 언덕 위에서 푸저우 시내 전경과 삼방칠항 방향을 한눈에 내려다볼 수 있습니다.",
+    meta: "⏱️ 관람 40분 · 🎟️ 공원 무료 · 럭키 호텔에서 디디 8분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Zhenhai_tower_front.JPG/330px-Zhenhai_tower_front.JPG"
+  },
+  {
+    id: "fuzhou_museum",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.0938,
+    lng: 119.2820,
+    label: "푸젠성 박물관",
+    zh: "福建博物院",
+    py: "Fújiàn Bówùyuàn",
+    badge: "우천 실내 강력추천",
+    koDesc: "서호공원 바로 옆에 자리한 성급 종합 박물관으로 해상 실크로드 무역 도자기와 민월국(闽越国) 유물을 전시합니다. 비가 많이 오는 날 오후 실내 코스로 완벽합니다.",
+    meta: "⏱️ 관람 1~1.5시간 · 🎟️ 무료 (여권 지참, 월요일 휴관 주의)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%E7%A6%8F%E5%BB%BA%E5%8D%9A%E7%89%A9%E9%99%A2_02.jpg/330px-%E7%A6%8F%E5%BB%BA%E5%8D%9A%E7%89%A9%E9%99%A2_02.jpg"
+  },
+  {
+    id: "zhongzhou",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.0507,
+    lng: 119.3106,
+    label: "중저우다오 (유럽풍 성채섬)",
+    zh: "中洲岛",
+    py: "Zhōngzhōudǎo",
+    badge: "민강 야경 포토스팟",
+    koDesc: "연태산과 상하항을 잇는 해방교(解放桥) 한가운데 떠 있는 인공섬으로, 밤이 되면 유럽풍 돔 건축물에 조명이 켜져 ‘민강의 수상 성채’ 같은 화려한 야경을 보여줍니다.",
+    meta: "⏱️ 해방교 건너며 감상 15~20분 · 🎟️ 무료 (외관 야경 포인트)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fuzhou_zhongzhou_island.JPG/330px-Fuzhou_zhongzhou_island.JPG"
+  },
+  {
+    id: "gushan",
+    city: "fuzhou",
+    kind: "sight",
+    lat: 26.0568,
+    lng: 119.3924,
+    label: "고산 · 용천사 (케이블카)",
+    zh: "鼓山 · 涌泉寺",
+    py: "Gǔshān · Yǒngquánsì",
+    badge: "반나절 명산 코스",
+    koDesc: "푸저우 동쪽을 병풍처럼 감싼 명산과 천년 고찰 용천사입니다. 케이블카로 편하게 올라 민강과 푸저우 시내 전경을 조망할 수 있어 여유가 남거나 재방문 시 추천하는 대표 명소입니다.",
+    meta: "⏱️ 반나절(2.5~3h) · 🚇 2호선 구산역(鼓山站) · 케이블카 별도",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%E6%B6%8C%E6%B3%89%E5%AF%BA_-_Yongquan_Temple_-_2014.07_-_panoramio.jpg/330px-%E6%B6%8C%E6%B3%89%E5%AF%BA_-_Yongquan_Temple_-_2014.07_-_panoramio.jpg"
+  },
+  {
+    id: "juchunyuan",
+    city: "fuzhou",
+    kind: "food",
+    lat: 26.0866,
+    lng: 119.3027,
+    label: "쥐춘위안 (불도장 원조 본점)",
+    zh: "聚春园大酒店",
+    py: "Jùchūnyuán",
+    badge: "핵심 미식 · 1865년",
+    koDesc: "푸저우 최고급 보양식 ‘불도장(佛跳墙)’이 1865년 처음 탄생한 역사적 원조 본점입니다. Day 1 점심에 1인분 미니 항아리 불도장과 리치포크·타로 페이스트(芋泥)를 함께 맛보기 좋습니다.",
+    meta: "🍲 불도장(가격대 다양)·리치포크 · 둥제커우역 도보 3분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Buddha_soup2.jpg/330px-Buddha_soup2.jpg"
+  },
+  {
+    id: "shuzhuang",
+    city: "xiamen",
+    kind: "sight",
+    lat: 24.4417,
+    lng: 118.0645,
+    label: "숙장화원 · 피아노 박물관",
+    zh: "菽庄花园 · 钢琴博物馆",
+    py: "Shūzhuāng Huāyuán",
+    badge: "구랑위 핵심 정원",
+    koDesc: "구랑위 남쪽 해안 절벽과 바다를 정원 안으로 끌어들인 ‘장해(藏海)’ 기법의 해변 명원입니다. 정원 안 팅타오쉬안(听涛轩)에는 세계 각국 희귀 고악기가 모인 피아노 박물관이 자리해 있습니다.",
+    meta: "⏱️ 관람 45~60분 · 🎟️ 약 30위안 (일광암 통합권 포함 가능)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Shuzhuang_Garden%2C_2019-09-26_24.jpg/330px-Shuzhuang_Garden%2C_2019-09-26_24.jpg"
+  },
+  {
+    id: "nanputuo",
+    city: "xiamen",
+    kind: "sight",
+    lat: 24.4426,
+    lng: 118.0942,
+    label: "남보타사 (사찰 · 채식월병)",
+    zh: "南普陀寺",
+    py: "Nánpǔtuó Sì",
+    badge: "샤먼 3대 필수 명소",
+    koDesc: "당대에 창건되어 오로봉 바위산과 바다를 잇는 샤먼 최대의 유서 깊은 불교 사찰입니다. 대웅보전 뒤편 오로봉에 오르면 샤먼대와 바다 전경이 펼쳐지며, 사찰 명물 ‘남보타 채식 월병(素饼)’은 인기 선물입니다.",
+    meta: "⏱️ 관람 1시간 · 🎟️ 무료 (3일 전 위챗 여권 사전예약 권장)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/South_Putuo_Temple_07353-Xiamen_%2848814202432%29.jpg/330px-South_Putuo_Temple_07353-Xiamen_%2848814202432%29.jpg"
+  },
+  {
+    id: "xmu",
+    city: "xiamen",
+    kind: "sight",
+    lat: 24.4375,
+    lng: 118.1002,
+    label: "샤먼대학교 · 푸룽 터널",
+    zh: "厦门大学 · 芙蓉隧道",
+    py: "Xiàmén Dàxué",
+    badge: "캠퍼스 · 그래피티 터널",
+    koDesc: "‘중국에서 가장 아름다운 캠퍼스’로 꼽히며 남양풍 붉은 지붕 교정과 학생들의 그래피티 벽화로 가득한 1km 길이의 푸룽 터널(芙蓉隧道)이 유명합니다. 남보타사와 바이청 해변 바로 사이에 있습니다.",
+    meta: "⏱️ 방문객 사전 예약제 (시기에 따라 제한) · 외부 바이청 문에서 조망 가능",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gulangyu_at_dusk.jpg/330px-Gulangyu_at_dusk.jpg"
+  },
+  {
+    id: "hulishan",
+    city: "xiamen",
+    kind: "sight",
+    lat: 24.4292,
+    lng: 118.1066,
+    label: "호리산 포대 (바다 요새)",
+    zh: "胡里山炮台",
+    py: "Húlǐshān Pàotái",
+    badge: "해안 근대 유적",
+    koDesc: "1894년 청나라 말기에 축조된 해안 방어 요새로, 280mm 독일 크루프 대포 원형이 그대로 보존되어 있습니다. 바이청 해변에서 해안 산책로를 따라 동쪽으로 10분만 걸으면 닿습니다.",
+    meta: "⏱️ 관람 40분 · 🎟️ 약 25위안 · 바이청 해변 도보 10분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hulishan_Fort%2C_2019-09-27_01.jpg/330px-Hulishan_Fort%2C_2019-09-27_01.jpg"
+  },
+  {
+    id: "zengcuoan",
+    city: "xiamen",
+    kind: "food",
+    lat: 24.4235,
+    lng: 118.1225,
+    label: "증조안 · 환도로 해안길",
+    zh: "曾厝垵 · 环岛路",
+    py: "Zēngcuò'ān · Huándǎolù",
+    badge: "해안 먹자골목",
+    koDesc: "옛 어촌 마을 골목에 망고·굴구이·꼬치 등 길거리 음식점과 소품샵이 밀집한 활기찬 해안 마을입니다. 바로 앞 환도로(环岛路)는 야자수 해안 드라이브·자전거 코스로 유명합니다.",
+    meta: "⏱️ 산책 1시간 · 호리산 포대에서 차량 5분 (시간 여유 시 추천)",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Huandao_Rd.JPG/330px-Huandao_Rd.JPG"
+  },
+  {
+    id: "xm_north",
+    city: "xiamen",
+    kind: "transit",
+    lat: 24.6368,
+    lng: 118.0742,
+    label: "샤먼북역 (참고 · 교외역)",
+    zh: "厦门北站",
+    py: "Xiàmén Běizhàn",
+    badge: "참고: 350km/h 노선",
+    koDesc: "푸저우남역↔샤먼북역 구간은 시속 350km 신형 해협 횡단 고속열차로 약 1시간이면 연결되지만, 샤먼 도심(중산로·팔시)까지 지하철 1호선으로 40분이 더 걸립니다. 이번 일정은 도심 직결 ‘샤먼역(厦门站)’을 우선 이용합니다.",
+    meta: "🚄 푸저우남역 55~70분 · 🚇 시내까지 1호선 해상교량 구간 약 40분",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Xiamen_North_Railway_Station_South_Square.jpg/330px-Xiamen_North_Railway_Station_South_Square.jpg"
+  }
+];
 
 /**
  * Culinary Encyclopedia (Fuzhou Min + Xiamen Minnan)
@@ -979,6 +1251,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentMapFocus = "route";
   let currentMapStyle = "osm";
   let useEsriStreetFallback = false;
+  let showExtraPois = true;
 
   let realMap = null;
   let osmTileLayer = null;
@@ -987,20 +1260,31 @@ document.addEventListener("DOMContentLoaded", () => {
   let activeTileLayer = null;
   let routeLayerGroup = null;
   let markerLayerGroup = null;
+  let extraPoiLayerGroup = null;
 
   function syncHotelNodeForBase(baseKey) {
     if (baseKey === "rongtang") {
       FUJIAN_MAP_NODES.fz_hotel.lat = 26.0778;
       FUJIAN_MAP_NODES.fz_hotel.lng = 119.3022;
       FUJIAN_MAP_NODES.fz_hotel.zh = "福州榕棠酒店 花园路17号";
+      FUJIAN_MAP_NODES.fz_hotel.py = "Fúzhōu Róngtáng Jiǔdiàn";
+      FUJIAN_MAP_NODES.fz_hotel.badge = "3연박 비교 숙소";
       FUJIAN_MAP_NODES.fz_hotel.label = "룽탕 호텔 (3연박 비교)";
-      FUJIAN_MAP_NODES.fz_hotel.sub = "福州榕棠酒店 (花园路17号) · 난먼더우역 5분 · 삼방칠항 도보권";
+      FUJIAN_MAP_NODES.fz_hotel.sub = "난먼더우역 5분 · 삼방칠항 도보권";
+      FUJIAN_MAP_NODES.fz_hotel.koDesc = "구러우구 도심에 있어 삼방칠항과 전통 조식 골목을 걸어서 다니기 좋은 비교 숙소입니다. 단, Day 2 심야 역 귀환(디디 ~18위안) 및 Day 3 둥먼역 이동이 추가됩니다.";
+      FUJIAN_MAP_NODES.fz_hotel.meta = "🏨 花园路17号 · 난먼더우역 5분";
+      FUJIAN_MAP_NODES.fz_hotel.img = FUJIAN_MAP_NODES.sanfang.img;
     } else {
       FUJIAN_MAP_NODES.fz_hotel.lat = 26.1068;
       FUJIAN_MAP_NODES.fz_hotel.lng = 119.3208;
       FUJIAN_MAP_NODES.fz_hotel.zh = "福州好运酒店 华林路373号";
+      FUJIAN_MAP_NODES.fz_hotel.py = "Fúzhōu Hǎoyùn Jiǔdiàn";
+      FUJIAN_MAP_NODES.fz_hotel.badge = "확정 3연박 숙소";
       FUJIAN_MAP_NODES.fz_hotel.label = "럭키 호텔 (확정 3연박)";
-      FUJIAN_MAP_NODES.fz_hotel.sub = "福州好运酒店 (华林路373号) · 푸저우역/F1 도보 5분 · 짐 이동 0회 베이스";
+      FUJIAN_MAP_NODES.fz_hotel.sub = "푸저우역 K출구 1분 · 기차역 도보 5분";
+      FUJIAN_MAP_NODES.fz_hotel.koDesc = "3박 내내 캐리어를 한 번만 풀고 지내는 베이스 숙소입니다. 2024년 리뉴얼된 스마트 객실에 무료 야간 죽과 조식이 제공되며, 역과 공항철이 도보 5분이라 일정 피로도를 가장 크게 낮춰줍니다.";
+      FUJIAN_MAP_NODES.fz_hotel.meta = "🏨 华林路373号 · 체크인 시 고층/안쪽 객실 요청 추천";
+      FUJIAN_MAP_NODES.fz_hotel.img = FUJIAN_MAP_NODES.fz_station.img;
     }
   }
 
@@ -1052,7 +1336,75 @@ document.addEventListener("DOMContentLoaded", () => {
     activeTileLayer.addTo(realMap);
     routeLayerGroup = L.layerGroup().addTo(realMap);
     markerLayerGroup = L.layerGroup().addTo(realMap);
+    extraPoiLayerGroup = L.layerGroup().addTo(realMap);
     return true;
+  }
+
+  function buildPoiPopupHtml(node, stepPrefix = "", isExtraPoi = false) {
+    const amapUrl = `https://uri.amap.com/search?keyword=${encodeURIComponent(node.zh)}`;
+    const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${node.lat},${node.lng}`)}`;
+    const safeImg = node.img ? esc(node.img) : "";
+    const photoHtml = safeImg
+      ? `<div class="fujian-popup-photo-wrap"><img class="fujian-popup-photo" src="${safeImg}" alt="${esc(node.label)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.style.display='none'"></div>`
+      : "";
+    const badgeText = node.badge || (isExtraPoi ? "주변 추천 명소" : "핵심 동선");
+    const badgeClass = isExtraPoi ? "fujian-popup-badge poi" : "fujian-popup-badge";
+    const zhLine = node.py ? `${node.zh} · ${node.py}` : node.zh;
+    const descText = node.koDesc || node.sub || "";
+    const metaHtml = node.meta ? `<div class="fujian-popup-meta">${esc(node.meta)}</div>` : "";
+
+    return `
+      <div class="fujian-popup-body">
+        ${photoHtml}
+        <div class="fujian-popup-top">
+          <div class="fujian-popup-title">${esc(stepPrefix + node.label)}</div>
+          <span class="${badgeClass}">${esc(badgeText)}</span>
+        </div>
+        <div class="fujian-popup-zh">${esc(zhLine)}</div>
+        <p class="fujian-popup-desc">${esc(descText)}</p>
+        ${metaHtml}
+        <div class="fujian-popup-links">
+          <a class="fujian-popup-link" href="${amapUrl}" target="_blank" rel="noopener noreferrer">🧭 고덕지도(Amap)</a>
+          <a class="fujian-popup-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer">🗺️ Google Maps</a>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderExtraPois() {
+    if (!extraPoiLayerGroup || typeof L === "undefined") return;
+    extraPoiLayerGroup.clearLayers();
+    if (!showExtraPois) return;
+
+    FUJIAN_EXTRA_POIS.forEach((poi) => {
+      const iconClass = poi.kind === "food"
+        ? "fujian-pin poi-food"
+        : (poi.kind === "transit" ? "fujian-pin poi-transit" : "fujian-pin poi");
+      const iconText = poi.kind === "food" ? "🍲" : (poi.kind === "transit" ? "🚄" : "★");
+
+      const icon = L.divIcon({
+        className: "fujian-pin-wrap",
+        html: `<div class="${iconClass}">${iconText}</div>`,
+        iconSize: [24, 24],
+        iconAnchor: [12, 12]
+      });
+
+      const marker = L.marker([poi.lat, poi.lng], {
+        icon,
+        zIndexOffset: 220
+      });
+
+      marker.bindPopup(buildPoiPopupHtml(poi, "★ ", true), {
+        className: "fujian-map-popup",
+        maxWidth: 300
+      });
+      marker.bindTooltip(`★ ${poi.label} (${poi.zh})`, {
+        direction: "top",
+        offset: [0, -12],
+        className: "fujian-pin-poi-label"
+      });
+      marker.addTo(extraPoiLayerGroup);
+    });
   }
 
   function applyMapStyle(styleKey) {
@@ -1145,27 +1497,16 @@ document.addEventListener("DOMContentLoaded", () => {
         iconAnchor: isInRoute ? [14, 14] : [7, 7]
       });
 
-      const amapUrl = `https://uri.amap.com/search?keyword=${encodeURIComponent(node.zh)}`;
-      const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${node.lat},${node.lng}`)}`;
-
-      const popupHtml = `
-        <div class="fujian-popup-body">
-          <div class="fujian-popup-title">${isInRoute ? `[${stepOrder + 1}] ` : ""}${esc(node.label)}</div>
-          <div class="fujian-popup-zh">${esc(node.zh)}</div>
-          <p class="fujian-popup-desc">${esc(node.sub)}</p>
-          <div class="fujian-popup-links">
-            <a class="fujian-popup-link" href="${amapUrl}" target="_blank" rel="noopener noreferrer">🧭 고덕지도(Amap)</a>
-            <a class="fujian-popup-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer">🗺️ Google Maps</a>
-          </div>
-        </div>
-      `;
-
       const marker = L.marker([node.lat, node.lng], {
         icon,
         zIndexOffset: isInRoute ? 500 + stepOrder : 0
       });
 
-      marker.bindPopup(popupHtml, { className: "fujian-map-popup", maxWidth: 270 });
+      const prefix = isInRoute ? `[${stepOrder + 1}] ` : "";
+      marker.bindPopup(buildPoiPopupHtml(node, prefix, false), {
+        className: "fujian-map-popup",
+        maxWidth: 300
+      });
       if (isInRoute) {
         marker.bindTooltip(`${stepOrder + 1}. ${node.label}`, {
           permanent: true,
@@ -1173,10 +1514,17 @@ document.addEventListener("DOMContentLoaded", () => {
           offset: [0, -14],
           className: "fujian-pin-label"
         });
+      } else {
+        marker.bindTooltip(`${node.label} (${node.zh})`, {
+          direction: "top",
+          offset: [0, -8],
+          className: "fujian-pin-label"
+        });
       }
       marker.addTo(markerLayerGroup);
     });
 
+    renderExtraPois();
     focusRealMap(currentMapFocus, routeNodeIds);
   }
 
@@ -1615,6 +1963,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const schematicEl = document.getElementById("fujianSchematicContainer");
   const focusGroup = document.getElementById("mapFocusGroup");
   const styleGroup = document.getElementById("mapStyleGroup");
+  const poiGroup = document.getElementById("mapPoiGroup");
+  const btnToggleExtraPois = document.getElementById("btnToggleExtraPois");
 
   if (btnMapReal && btnMapSchematic && realMapEl && schematicEl) {
     btnMapReal.addEventListener("click", () => {
@@ -1627,6 +1977,7 @@ document.addEventListener("DOMContentLoaded", () => {
       schematicEl.hidden = true;
       if (focusGroup) focusGroup.hidden = false;
       if (styleGroup) styleGroup.hidden = false;
+      if (poiGroup) poiGroup.hidden = false;
       if (realMap) {
         setTimeout(() => {
           realMap.invalidateSize();
@@ -1645,6 +1996,16 @@ document.addEventListener("DOMContentLoaded", () => {
       schematicEl.hidden = false;
       if (focusGroup) focusGroup.hidden = true;
       if (styleGroup) styleGroup.hidden = true;
+      if (poiGroup) poiGroup.hidden = true;
+    });
+  }
+
+  if (btnToggleExtraPois) {
+    btnToggleExtraPois.addEventListener("click", () => {
+      showExtraPois = !showExtraPois;
+      btnToggleExtraPois.classList.toggle("active", showExtraPois);
+      btnToggleExtraPois.setAttribute("aria-pressed", String(showExtraPois));
+      renderExtraPois();
     });
   }
 
