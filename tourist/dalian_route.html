@@ -23,8 +23,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Custom Stylesheet & Leaflet Map -->
+  <link rel="stylesheet" href="css/styles.css?v=20261206e">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body class="city-dalian">
 
@@ -137,8 +138,11 @@
           </div>
         </div>
 
-        <!-- SVG Map Canvas Container -->
-        <div class="map-canvas-container">
+        <!-- Real Geographic Map Mount -->
+        <div id="dalianRouteRealMapMount"></div>
+
+        <!-- SVG Map Canvas Container (Toggleable Schematic) -->
+        <div id="dalianSchematicContainer" class="map-canvas-container" hidden>
           <svg class="map-svg-element" id="dalianMapSvg" viewBox="0 0 800 450">
             <!-- Dynamically rendered by js/dalian_route.js -->
           </svg>
@@ -148,15 +152,15 @@
         <div class="map-legend">
           <div class="map-legend-item">
             <span class="legend-dot donggang"></span>
-            <span><strong>동항(東港) 베이스 캠프</strong> (숙소 원점)</span>
+            <span><strong>둥강(東港) 베이스 캠프</strong> (숙소 원점 · 번호 핀)</span>
           </div>
           <div class="map-legend-item">
             <span class="legend-dot route"></span>
-            <span><strong>활성 이동 경로선</strong> (실시간 애니메이션)</span>
+            <span><strong>활성 이동 경로선</strong> (날씨·일차 실시간 연동)</span>
           </div>
           <div class="map-legend-item">
-            <span class="legend-dot-node"></span>
-            <span>주요 거점 명소 노드</span>
+            <span class="legend-dot-poi"></span>
+            <span><strong>★ 보라(명소) · 🍲 골드(미식) · 🛍️ 핑크(쇼핑)</strong>: 주변 추천 스팟</span>
           </div>
         </div>
       </div>
@@ -223,6 +227,9 @@
 
     </div>
 
+    <!-- Foods, Local Culture, Shopping & Dictionary Bundle -->
+    <div id="cultureShoppingMount"></div>
+
   </main>
 
   <footer class="app-footer">
@@ -233,9 +240,12 @@
   </footer>
 
   <!-- Extensible Core SVG Registry & Planner Debug Engine -->
-  <script src="js/core/svg-sprites.js"></script>
-  <script src="js/core/planner-engine.js"></script>
+  <script src="js/core/svg-sprites.js?v=20261206e"></script>
+  <script src="js/core/planner-engine.js?v=20261206e"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/core/travel-map-engine.js?v=20261206e"></script>
+  <script src="js/core/destination-packs.js?v=20261206e"></script>
   <!-- Dynamic JS Dalian Smart Route Application Script -->
-  <script src="js/dalian_route.js"></script>
+  <script src="js/dalian_route.js?v=20261206e"></script>
 </body>
 </html>

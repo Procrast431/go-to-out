@@ -225,12 +225,46 @@ const nanjingTravelData = {
       badge: "길거리 만두의 대표",
       memo: "카레가 들어간 노란 만두피에 달콤하고 고소한 소고기 속을 듬뿍 채운 뒤, 커다란 철판에 납작하고 바삭하게 구워내어 고소함이 일품인 대표 간식.",
       visualId: "draw-food-dumpling"
+    },
+    {
+      name: "회양식 조차 · 미령죽 · 진회팔절 (烫干丝 · 桂花糖芋苗)",
+      badge: "난징 아침·디저트 노트",
+      memo: "광저우 딤섬과 다른 회양식 조차(두부채 '탕간쓰'·삼정보자·비취소매)와 오리기름 사오빙, 두유·마 죽 '미령죽', 계화향 달콤한 토란탕 '계화당우묘'·'매화고'가 난징 미식의 정수입니다.",
+      visualId: "draw-food-flowerpie"
+    },
+    {
+      name: "우화차 · 양허 바이주 & 운금 공예 (雨花茶 · 南京云锦)",
+      badge: "기념품 · 비구매 공예",
+      memo: "소나무 잎 모양 난징 녹차 '우화차(50~100g)', 장쑤 '양허 텐즈란/멍즈란', 셴펑서점 굿즈가 선물 1순위! 황실 금사 비단 '운금(云锦)'은 감상용, 진공 염수압은 검역 반입 금지입니다.",
+      visualId: "draw-food-sandaocha"
     }
   ]
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  const pack = window.DESTINATION_PACKS ? window.DESTINATION_PACKS.nanjing : null;
+  let mapCtrl = null;
+  if (window.TravelMapEngine && pack) {
+    mapCtrl = window.TravelMapEngine.mountInteractiveMap({
+      mountEl: document.getElementById("realMapMount"),
+      uid: "nj",
+      pack
+    });
+    window.TravelMapEngine.renderExtrasBundle(
+      document.getElementById("cultureShoppingMount"),
+      pack
+    );
+  }
+
   if (window.TravelRecipeCore) {
-    window.TravelRecipeCore.initStandardPlanner(nanjingTravelData);
+    window.TravelRecipeCore.initStandardPlanner(nanjingTravelData, {
+      onDaySelect: (day, idx) => {
+        if (mapCtrl && pack) {
+          const route = (pack.dayRoutes && pack.dayRoutes[idx]) || pack.defaultRoute;
+          const summary = (pack.daySummaries && pack.daySummaries[idx]) || day.title;
+          mapCtrl.setRoute(route, summary);
+        }
+      }
+    });
   }
 });

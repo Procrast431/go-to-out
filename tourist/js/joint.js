@@ -369,16 +369,47 @@ const jointTravelData = {
       badge: "산둥성 공통",
       memo: "산둥 지방 고유의 전통 과자와 영양가 높은 견과류, 바삭하게 건조한 해산물 말린 스낵. 온 가족 선물 세트로 제격입니다.",
       visualId: "draw-food-menzi"
+    },
+    {
+      name: "하이창라오판 · 펑라이 샤오몐 (海肠捞饭 · 蓬莱小面)",
+      badge: "산둥 해안 식문화",
+      memo: "개불의 쫄깃한 식감과 진한 간장 소스를 밥에 비벼 먹는 하이창라오판과, 새벽에 멸치·도미 육수로 가늘게 뽑아내는 펑라이 전통 국수입니다.",
+      visualId: "draw-hotpot"
+    },
+    {
+      name: "쒀청리 종이공예(剪纸) & 옌타이 생과일 주의",
+      badge: "비구매 · 검역 안내",
+      memo: "옌타이 종이오리기(剪纸)와 독일 조계지 건축은 눈으로 감상하고, 달콤한 옌타이 생사과·대앵두 체리와 육포는 검역 반입이 불가하니 현지에서만 즐기세요.",
+      visualId: "draw-food-bagbeer"
     }
   ]
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  const pack = window.DESTINATION_PACKS ? window.DESTINATION_PACKS.joint : null;
+  let mapCtrl = null;
+  if (window.TravelMapEngine && pack) {
+    mapCtrl = window.TravelMapEngine.mountInteractiveMap({
+      mountEl: document.getElementById("realMapMount"),
+      uid: "jt",
+      pack
+    });
+    window.TravelMapEngine.renderExtrasBundle(
+      document.getElementById("cultureShoppingMount"),
+      pack
+    );
+  }
+
   if (window.TravelRecipeCore) {
     window.TravelRecipeCore.initStandardPlanner(jointTravelData, {
-      onDaySelect: (day) => {
+      onDaySelect: (day, idx) => {
         const isYantaiDay = day.location && day.location.includes("옌타이");
         document.body.classList.toggle("city-yantai", Boolean(isYantaiDay));
+        if (mapCtrl && pack) {
+          const route = (pack.dayRoutes && pack.dayRoutes[idx]) || pack.defaultRoute;
+          const summary = (pack.daySummaries && pack.daySummaries[idx]) || day.title;
+          mapCtrl.setRoute(route, summary);
+        }
       }
     });
   }

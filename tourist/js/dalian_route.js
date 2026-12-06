@@ -292,12 +292,28 @@ const timelineConfigs = {
 // Global App State
 let activeDayIndex = 0; // 0 = Day 1, 1 = Day 2, 2 = Day 3
 let activeWeatherMode = "sunny"; // 'sunny' | 'heatwave' | 'rainy'
+let dalianRealMapCtrl = null;
 
 document.addEventListener("DOMContentLoaded", () => {
   initSmartRouteApp();
 });
 
 function initSmartRouteApp() {
+  const dlPack = window.DESTINATION_PACKS ? window.DESTINATION_PACKS.dalian_route : null;
+  if (window.TravelMapEngine && dlPack) {
+    dalianRealMapCtrl = window.TravelMapEngine.mountInteractiveMap({
+      mountEl: document.getElementById("dalianRouteRealMapMount"),
+      schematicEl: document.getElementById("dalianSchematicContainer"),
+      omitHeader: true,
+      uid: "dlr",
+      pack: dlPack
+    });
+    window.TravelMapEngine.renderExtrasBundle(
+      document.getElementById("cultureShoppingMount"),
+      dlPack
+    );
+  }
+
   // 1. Render Fatigue Table
   renderFatigueTable();
 
@@ -586,8 +602,11 @@ function renderSVGMap() {
   });
 }
 
-// Draw Active Animated Route Lines on SVG Canvas
+// Draw Active Animated Route Lines on SVG + Real Map Canvas
 function drawSVGRoute(routeObj) {
+  if (dalianRealMapCtrl && routeObj) {
+    dalianRealMapCtrl.setRoute(routeObj.sequence, routeObj.desc);
+  }
   const lineGroup = document.getElementById("activeRouteLineGroup");
   if (!lineGroup) return;
 

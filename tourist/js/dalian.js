@@ -215,12 +215,45 @@ const dalianTravelData = {
       badge: "고급 해산물 미식",
       memo: "달콤하고 녹진한 대련 특산 성게알(Sea Urchin)을 부드러운 푸딩 질감의 계란찜 위에 얹어 쪄낸 영양 만점의 고품격 미식.",
       visualId: "draw-food-menzi"
+    },
+    {
+      name: "하이창라오판 & 대련 건미역/조미 오징어 (海肠捞饭)",
+      badge: "식문화 · 반입 가능",
+      memo: "오독한 개불 볶음소스를 얹은 밥 요리 '하이창라오판'은 현지 필수 메뉴! 완전 밀봉 조미 오징어채와 건미역·러시아 초콜릿은 귀국 선물로 좋습니다.",
+      visualId: "draw-hotpot"
+    },
+    {
+      name: "201번 백년 목재 전차 & 다롄 조개공예 (贝雕)",
+      badge: "비구매 문화 체험",
+      memo: "사 오지 않더라도 1909년부터 운행 중인 녹색 201번 전차, 중산광장 10대 근대 건축, 얇은 조개 껍질을 깎아 만든 조개공예(大连贝雕)를 꼭 감상하세요.",
+      visualId: "draw-food-bagbeer"
     }
   ]
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  const pack = window.DESTINATION_PACKS ? window.DESTINATION_PACKS.dalian : null;
+  let mapCtrl = null;
+  if (window.TravelMapEngine && pack) {
+    mapCtrl = window.TravelMapEngine.mountInteractiveMap({
+      mountEl: document.getElementById("realMapMount"),
+      uid: "dl",
+      pack
+    });
+    window.TravelMapEngine.renderExtrasBundle(
+      document.getElementById("cultureShoppingMount"),
+      pack
+    );
+  }
+
   if (window.TravelRecipeCore) {
-    window.TravelRecipeCore.initStandardPlanner(dalianTravelData);
+    window.TravelRecipeCore.initStandardPlanner(dalianTravelData, {
+      onDaySelect: (day, idx) => {
+        if (mapCtrl && pack) {
+          const route = (pack.dayRoutes && pack.dayRoutes[idx]) || pack.defaultRoute;
+          mapCtrl.setRoute(route, `${day.dayNum}: ${day.title}`);
+        }
+      }
+    });
   }
 });

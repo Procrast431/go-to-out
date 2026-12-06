@@ -23,8 +23,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Custom Stylesheet & Leaflet Map -->
+  <link rel="stylesheet" href="css/styles.css?v=20261206e">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
 
@@ -75,6 +76,9 @@
         </div>
       </div>
     </section>
+
+    <!-- Interactive Real Geographic Map -->
+    <section class="interactive-map-section" id="realMapMount"></section>
 
     <!-- Content Split Layout -->
     <div class="layout-grid">
@@ -155,6 +159,9 @@
       </div>
     </section>
 
+    <!-- Culture, Crafts, Shopping & Dictionary Bundle -->
+    <div id="cultureShoppingMount"></div>
+
   </main>
 
   <footer class="app-footer">
@@ -165,9 +172,12 @@
   </footer>
 
   <!-- Extensible Core SVG Registry & Planner Debug Engine -->
-  <script src="js/core/svg-sprites.js"></script>
-  <script src="js/core/planner-engine.js"></script>
+  <script src="js/core/svg-sprites.js?v=20261206e"></script>
+  <script src="js/core/planner-engine.js?v=20261206e"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/core/travel-map-engine.js?v=20261206e"></script>
+  <script src="js/core/destination-packs.js?v=20261206e"></script>
   <!-- Dynamic JS Application Script -->
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=20261206e"></script>
 </body>
 </html>

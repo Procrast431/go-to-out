@@ -23,8 +23,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Custom Stylesheet & Leaflet Map -->
+  <link rel="stylesheet" href="css/styles.css?v=20261206e">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body class="city-yunnan">
 
@@ -135,8 +136,11 @@
           </div>
         </div>
 
-        <!-- SVG Map Canvas Container -->
-        <div class="map-canvas-container">
+        <!-- Real Geographic Map Mount -->
+        <div id="yunnanRealMapMount"></div>
+
+        <!-- SVG Map Canvas Container (Toggleable Schematic) -->
+        <div id="yunnanSchematicContainer" class="map-canvas-container" hidden>
           <svg class="map-svg-element" id="yunnanMapSvg" viewBox="0 0 840 440">
             <!-- Dynamically rendered by js/dali_kunming.js -->
           </svg>
@@ -146,15 +150,15 @@
         <div class="map-legend">
           <div class="map-legend-item">
             <span class="legend-dot donggang"></span>
-            <span><strong>숙소·교통 허브 거점</strong> (워란 고성점 / 쿤밍 리바이 / 쿤밍역·다리역)</span>
+            <span><strong>숙소·교통 허브 거점</strong> (서위 고성 남문점 / 쿤밍 리바이 / 쿤밍역·다리역)</span>
           </div>
           <div class="map-legend-item">
             <span class="legend-dot route"></span>
-            <span><strong>활성 일차 이동 경로선</strong> (고속열차·디디·케이블카)</span>
+            <span><strong>활성 일차 이동 경로선</strong> (실선: 시내/차량 · 파란 점선: 고속열차)</span>
           </div>
           <div class="map-legend-item">
-            <span class="legend-dot-node"></span>
-            <span>주요 관광·미식·쇼핑 거점 노드</span>
+            <span class="legend-dot-poi"></span>
+            <span><strong>★ 보라(명소) · 🍲 골드(미식) · 🛍️ 핑크(쇼핑)</strong>: 주변 추천 스팟</span>
           </div>
         </div>
       </div>
@@ -255,10 +259,11 @@
             <p class="section-subtitle">Ordering Phrasebook & Bilingual Place Directory (한글 · 간체 · 병음)</p>
           </div>
           <div class="dict-filter-bar" role="group" aria-label="장소 사전 권역 필터">
-            <button class="weather-btn active" data-dict-filter="all">전체 보기 (27)</button>
+            <button class="weather-btn active" data-dict-filter="all">전체 보기 (32)</button>
             <button class="weather-btn" data-dict-filter="dali">다리·얼하이</button>
             <button class="weather-btn" data-dict-filter="xishan">서산·전지호</button>
-            <button class="weather-btn" data-dict-filter="kunming">쿤밍 시내·쇼핑</button>
+            <button class="weather-btn" data-dict-filter="kunming">쿤밍 시내·노가</button>
+            <button class="weather-btn" data-dict-filter="shop">쇼핑·기념품</button>
             <button class="weather-btn" data-dict-filter="transport">공항·역·숙소</button>
           </div>
         </div>
@@ -346,9 +351,12 @@
   </footer>
 
   <!-- Extensible Core SVG Registry & Planner Debug Engine -->
-  <script src="js/core/svg-sprites.js"></script>
-  <script src="js/core/planner-engine.js"></script>
+  <script src="js/core/svg-sprites.js?v=20261206e"></script>
+  <script src="js/core/planner-engine.js?v=20261206e"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/core/travel-map-engine.js?v=20261206e"></script>
+  <script src="js/core/destination-packs.js?v=20261206e"></script>
   <!-- Dynamic JS Dali-Kunming Application Script -->
-  <script src="js/dali_kunming.js"></script>
+  <script src="js/dali_kunming.js?v=20261206e"></script>
 </body>
 </html>

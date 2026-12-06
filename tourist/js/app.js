@@ -182,6 +182,18 @@ const travelData = {
         badge: "든든한 식사",
         memo: "칭다오식 만두는 속 재료가 이색적입니다. 통통한 삼치살을 으깨어 넣은 삼치만두나 싱싱한 부추와 새우가 꽉 들어찬 만두피가 깃털처럼 가볍고 쫄깃한 로컬 정통 만두입니다.",
         visualId: "draw-food-dumpling"
+      },
+      {
+        name: "해창라오판 & 라오산 녹차 (海肠捞饭 · 崂山绿茶)",
+        badge: "루차이 · 기념품 1위",
+        memo: "오독한 개불 볶음소스를 흰 쌀밥에 비빈 산둥 해안 별미 '해창라오판'과, 서리 맞기 전 두꺼운 찻잎으로 구수한 맛이 일품인 '라오산 녹차(소포장 한국 반입 OK)'를 추천합니다.",
+        visualId: "draw-food-sandaocha"
+      },
+      {
+        name: "황페이훙 땅콩 & 독일 조계지 건축 감상 (黄飞红花生)",
+        badge: "선물 · 비구매 건축",
+        memo: "매콤 알싸한 '황페이훙 마라 땅콩'은 가벼운 상온 선물로 최고이고, 소어산에서 내려다보는 붉은 기와·초록 나무(红瓦绿树) 조계지 풍경은 현지에서 눈으로 감상하세요.",
+        visualId: "draw-food-bagbeer"
       }
     ],
     experiences: [
@@ -389,6 +401,18 @@ const travelData = {
         badge: "명품 Souvenir",
         memo: "옌타이 최고의 특산품. 세계 유수의 주류 품평회에서 수상한 장위 와이너리의 화이트 와인이나 오크통 향이 아주 깊고 그윽한 장위 브랜디는 현지 마트나 박물관에서 훌륭한 가격대로 구매할 수 있는 필수 소장 기념품입니다.",
         visualId: "draw-food-wine"
+      },
+      {
+        name: "자오둥 대만두·사과 & 옌타이 젠즈 공예 (烟台剪纸)",
+        badge: "식문화 · 비구매 공예",
+        memo: "꽃과 복숭아 모양으로 정교하게 쪄내는 전통 '자오둥 다보보(胶东大饽饽)', 쒀청리 고성 골목에서 감상하는 붉은 종이공예 '옌타이 젠즈(烟台剪纸)'는 사 오지 않아도 꼭 볼 문화입니다.",
+        visualId: "draw-hotpot"
+      },
+      {
+        name: "옌타이 사과·대앵두 체리 (烟台苹果 · 大樱桃)",
+        badge: "현지 소비 전용 (반입 금지)",
+        memo: "바닷바람을 맞고 자라 당도가 극강인 옌타이 사과와 초여름 대앵두 체리는 식물검역상 한국 반입이 금지되어 있으므로 현지 시장·다웨청 마트에서 신선할 때 드세요.",
+        visualId: "draw-food-flowerpie"
       }
     ],
     experiences: [
@@ -427,6 +451,7 @@ const travelData = {
  */
 let currentCity = "qingdao";
 let currentDayIndex = 0;
+let sandongMapCtrl = null;
 
 /**
  * ==========================================================================
@@ -500,8 +525,42 @@ function updateUI() {
   document.getElementById("statDays").innerText = cityData.stats.duration;
   document.getElementById("statStyle").innerText = cityData.stats.style;
 
-  // 3. Render Day Cards, Active Timeline, Foods, and Experiences via shared engine
+  // 3. Render Day Cards, Active Timeline, Foods, Experiences & Live Map via shared engine
+  const pack = window.DESTINATION_PACKS
+    ? window.DESTINATION_PACKS[currentCity === "yantai" ? "sandong_yantai" : "sandong_qingdao"]
+    : null;
+
+  if (window.TravelMapEngine && pack) {
+    const mapMount = document.getElementById("realMapMount");
+    if (!sandongMapCtrl && mapMount) {
+      sandongMapCtrl = window.TravelMapEngine.mountInteractiveMap({
+        mountEl: mapMount,
+        uid: "sd",
+        pack
+      });
+    } else if (sandongMapCtrl) {
+      sandongMapCtrl.setDataset(pack);
+    }
+    window.TravelMapEngine.renderExtrasBundle(
+      document.getElementById("cultureShoppingMount"),
+      pack
+    );
+  }
+
   if (window.TravelRecipeCore) {
-    window.TravelRecipeCore.initStandardPlanner(cityData);
+    window.TravelRecipeCore.initStandardPlanner(cityData, {
+      onDaySelect: (day, idx) => {
+        currentDayIndex = idx;
+        if (sandongMapCtrl && pack) {
+          const route = (pack.dayRoutes && pack.dayRoutes[idx]) || pack.defaultRoute;
+          const summary = (pack.daySummaries && pack.daySummaries[idx]) || day.title;
+          sandongMapCtrl.setRoute(route, summary);
+        }
+      }
+    });
+  }
+
+  if (sandongMapCtrl && pack) {
+    sandongMapCtrl.invalidate();
   }
 }

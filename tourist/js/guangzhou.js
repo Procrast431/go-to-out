@@ -265,12 +265,46 @@ const guangzhouTravelData = {
       badge: "웰빙 샤브샤브",
       memo: "미음을 가늘게 쑨 부드럽고 맑은 백죽 국물을 끓여, 거기에 살아있는 싱싱한 생선살, 신선한 소고기, 조개를 살짝 데쳐 먹습니다. 쌀의 단맛이 해산물에 배어 기막힌 건강식 훠궈가 완성됩니다.",
       visualId: "draw-food-menzi"
+    },
+    {
+      name: "솽피나이 · 량차 & 광둥 탕 문화 (双皮奶 · 凉茶)",
+      badge: "광둥 디저트·식문화",
+      memo: "물소 우유 막을 두 번 굳혀 부드러운 상하구 '솽피나이(남신)', 약재를 몇 시간 달여 마시는 보양 국물 '라오훠량탕'과 한방차 '량차'가 식재광저우 문화를 완성합니다.",
+      visualId: "draw-food-sandaocha"
+    },
+    {
+      name: "펑황단충 · 진피 보이차 & 광차이 공예 (凤凰单丛 · 广彩)",
+      badge: "기념품 · 비구매 공예",
+      memo: "진가사·영경방에서 금칠 도자기(广彩)·광저우 자수(广绣)·사자춤·월극은 눈으로 감상하고, 찻잎(펑황단충/진피보이)과 비육류 아몬드쿠키만 고르세요. (광둥 소시지 腊肠은 반입 불가)",
+      visualId: "draw-hotpot"
     }
   ]
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  const pack = window.DESTINATION_PACKS ? window.DESTINATION_PACKS.guangzhou : null;
+  let mapCtrl = null;
+  if (window.TravelMapEngine && pack) {
+    mapCtrl = window.TravelMapEngine.mountInteractiveMap({
+      mountEl: document.getElementById("realMapMount"),
+      uid: "gz",
+      pack
+    });
+    window.TravelMapEngine.renderExtrasBundle(
+      document.getElementById("cultureShoppingMount"),
+      pack
+    );
+  }
+
   if (window.TravelRecipeCore) {
-    window.TravelRecipeCore.initStandardPlanner(guangzhouTravelData);
+    window.TravelRecipeCore.initStandardPlanner(guangzhouTravelData, {
+      onDaySelect: (day, idx) => {
+        if (mapCtrl && pack) {
+          const route = (pack.dayRoutes && pack.dayRoutes[idx]) || pack.defaultRoute;
+          const summary = (pack.daySummaries && pack.daySummaries[idx]) || day.title;
+          mapCtrl.setRoute(route, summary);
+        }
+      }
+    });
   }
 });

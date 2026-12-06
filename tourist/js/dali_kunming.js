@@ -765,6 +765,18 @@ const yunnanFoodsData = [
     badge: "순청 허마 쇼핑 & 음료",
     memo: "황금빛 싹이 많아 꿀·코코아 단맛이 나는 윈난 홍차 뎬홍(보이차와 구별!), 바오산 아라비카 드립백·원두(비둔 카페/허마), 새콤달콤한 타마린드 산자오 주스·산자오가오(酸角糕), 순한 대리 펑화쉐위에 맥주(风花雪月) & 바왕차지(霸王茶姬).",
     visualId: "draw-food-sandaocha"
+  },
+  {
+    name: "얼바오 매실 · 양비 호두 · 양린페이주 (大理·昆明 특산)",
+    badge: "근방 특산 · 주류",
+    memo: "얼위안 명물 꿀매실(洱宝雕梅/话梅)과 양비 호두사탕·호두장 쥐안펀, 숭밍 초록 약재 소곡백주 '양린페이주(杨林肥酒)', 허칭 보리 백주 '허칭첸주(鹤庆乾酒)', 마트 인기 캔음료(왕라오지·류거허타오·예수 코코넛)를 고성과 허마에서 즐겨보세요.",
+    visualId: "draw-food-wine"
+  },
+  {
+    name: "윈난 공예 감상 (白族扎染 · 乌铜走银 · 瓦猫 · 锔瓷)",
+    badge: "비구매 문화 감상",
+    memo: "사 오지 않더라도 백족 쪽빛 홀치기염색(扎染), 관도고진의 검은 구리·은 상감 '우동주은(乌铜走银)', 지붕 수호수 도자기 '와마오(瓦猫)', 도자기 수리 공예 '쥐츠(锔瓷)', 밤 8시 반 두난 꽃시장 도매 현장은 눈으로 꼭 감상할 포인트입니다.",
+    visualId: "draw-hotpot"
   }
 ];
 
@@ -945,7 +957,7 @@ const yunnanPlaceDictionary = [
   { cat: "kunming", step: "D4 골목 후보 2", ko: "문림가 · 문화항", zh: "文林街 / 文化巷", py: "Wenlin Jie / Wenhua Xiang" },
   { cat: "transport", step: "공항 출발·도착", ko: "쿤밍 창수이국제공항", zh: "昆明长水国际机场", py: "Kunming Changshui Guoji Jichang" },
   { cat: "transport", step: "철도역 (구별 필수)", ko: "쿤밍역 / 쿤밍남역 / 다리역", zh: "昆明站 / 昆明南站 / 大理站", py: "Kunming Zhan / Kunming Nan Zhan / Dali Zhan" },
-  { cat: "transport", step: "다리 1박 · 쿤밍 2박 숙소", ko: "워란 고성점 / 쿤밍 리바이 호텔", zh: "卧岚(玉局路42号) / 昆明·丽柏(官渡区永安路49号)", py: "Wolan (Yuju Lu 42) / Kunming Libai (Yong'an Lu 49)" }
+  { cat: "transport", step: "다리 1박 · 쿤밍 2박 숙소", ko: "다리 서위 객잔(남문) / 쿤밍 리바이 호텔", zh: "大理舍予隐秘花园客栈(南门新村66号) / 昆明丽柏(永安路49号)", py: "Dali Sheyu Kezhan / Kunming Libai" }
 ];
 
 /**
@@ -966,8 +978,8 @@ const YUNNAN_MAP_NODES = {
     id: "dali_oldtown",
     x: 135,
     y: 195,
-    label: "다리 고성·워란",
-    sub: "大理古城·玉局路42号 · D1 숙박/저녁",
+    label: "다리 고성·서위",
+    sub: "大理舍予隐秘花园客栈(南门新村66号) · D1 숙박",
     isHub: true
   },
   erhai_longkan: {
@@ -1070,10 +1082,33 @@ document.addEventListener("DOMContentLoaded", () => {
   let activeOptionKey = "d1-base";
   let activeDictFilter = "all";
 
+  const yunnanPack = window.DESTINATION_PACKS ? window.DESTINATION_PACKS.dali_kunming : null;
+  if (yunnanPack) {
+    if (Array.isArray(yunnanPack.extraDecks)) {
+      yunnanReferenceDecks.push(...yunnanPack.extraDecks);
+    }
+    if (Array.isArray(yunnanPack.extraShopDict)) {
+      yunnanPlaceDictionary.push(...yunnanPack.extraShopDict);
+    }
+  }
+
+  const yunnanRealMapCtrl = (window.TravelMapEngine && yunnanPack)
+    ? window.TravelMapEngine.mountInteractiveMap({
+        mountEl: document.getElementById("yunnanRealMapMount"),
+        schematicEl: document.getElementById("yunnanSchematicContainer"),
+        omitHeader: true,
+        uid: "yn",
+        pack: yunnanPack
+      })
+    : null;
+
   /**
-   * 1. Render Interactive Yunnan SVG Map
+   * 1. Render Interactive Yunnan SVG + Real Leaflet Map
    */
-  function renderYunnanMap(routeNodeIds = []) {
+  function renderYunnanMap(routeNodeIds = [], summaryText = "") {
+    if (yunnanRealMapCtrl) {
+      yunnanRealMapCtrl.setRoute(routeNodeIds, summaryText);
+    }
     const svg = document.getElementById("yunnanMapSvg");
     const tooltip = document.getElementById("mapNodeTooltip");
     if (!svg) return;
@@ -1215,7 +1250,7 @@ document.addEventListener("DOMContentLoaded", () => {
         activeOptionKey = opt.key;
         tabGroup.querySelectorAll(".weather-btn").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
-        renderYunnanMap(opt.routeNodes);
+        renderYunnanMap(opt.routeNodes, opt.summary);
         highlightFatigueRow(activeDayIndex, activeOptionKey);
         if (tooltip && opt.summary) {
           tooltip.textContent = `💡 ${opt.summary}`;
@@ -1225,7 +1260,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tabGroup.appendChild(btn);
     });
 
-    renderYunnanMap(activeOpt.routeNodes);
+    renderYunnanMap(activeOpt.routeNodes, activeOpt.summary);
     if (tooltip && activeOpt.summary) {
       tooltip.textContent = `💡 ${activeOpt.summary}`;
       tooltip.classList.add("visible");
