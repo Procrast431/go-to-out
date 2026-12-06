@@ -496,6 +496,9 @@ const FUJIAN_MAP_NODES = {
     id: "foc_t2",
     x: 295,
     y: 375,
+    lat: 25.9350,
+    lng: 119.6633,
+    zh: "福州长乐国际机场 T2",
     label: "푸저우 공항 T2",
     sub: "FOC Terminal 2 (국제선 22:25 도착 / 15:00 출발 · F1 机场站 B출구)",
     isHub: true
@@ -504,6 +507,9 @@ const FUJIAN_MAP_NODES = {
     id: "dongmen_f1",
     x: 245,
     y: 280,
+    lat: 26.0865,
+    lng: 119.3140,
+    zh: "福州东门地铁站",
     label: "둥먼역 (F1 쾌선)",
     sub: "滨海快线 东门站 · 룽탕에서 디디 10분 · 공항 직결 환승 거점",
     isHub: true
@@ -512,6 +518,9 @@ const FUJIAN_MAP_NODES = {
     id: "fz_station",
     x: 170,
     y: 112,
+    lat: 26.1095,
+    lng: 119.3202,
+    zh: "福州站",
     label: "푸저우역 (福州站)",
     sub: "샤먼 고속열차(07:45/23:10) & 빈하이 쾌선 F1 시종착 · 럭키 호텔 도보 5분",
     isHub: true
@@ -520,6 +529,9 @@ const FUJIAN_MAP_NODES = {
     id: "fz_hotel",
     x: 145,
     y: 215,
+    lat: 26.1068,
+    lng: 119.3208,
+    zh: "福州好运酒店 华林路373号",
     label: "럭키 호텔 (확정 3연박)",
     sub: "福州好运酒店 (华林路373号) · 푸저우역/F1 도보 5분 · 짐 이동 0회 베이스",
     isHub: true
@@ -528,6 +540,9 @@ const FUJIAN_MAP_NODES = {
     id: "sanfang",
     x: 78,
     y: 195,
+    lat: 26.0852,
+    lng: 119.2965,
+    zh: "三坊七巷",
     label: "삼방칠항",
     sub: "三坊七巷 · 명청 고가옥·이진팡·하트나무 & 쥐춘위안/궈볜후 조식",
     isHub: false
@@ -536,6 +551,9 @@ const FUJIAN_MAP_NODES = {
     id: "fudao",
     x: 75,
     y: 120,
+    lat: 26.0942,
+    lng: 119.2868,
+    zh: "福道3号口 西湖公园",
     label: "푸다오 · 서호",
     sub: "福道3号口 & 西湖公园 · 공중 철제 숲길 산책 코스",
     isHub: false
@@ -544,6 +562,9 @@ const FUJIAN_MAP_NODES = {
     id: "shangxiahang",
     x: 110,
     y: 290,
+    lat: 26.0500,
+    lng: 119.3000,
+    zh: "上下杭 解放桥",
     label: "상하항 · 해방교",
     sub: "上下杭 & 解放桥 · 운하 홍등 야경, 왕좡 아미 해산물, 얼롱보 원소",
     isHub: false
@@ -552,6 +573,9 @@ const FUJIAN_MAP_NODES = {
     id: "yantaishan",
     x: 135,
     y: 365,
+    lat: 26.0420,
+    lng: 119.3140,
+    zh: "烟台山 万春巷",
     label: "연태산 (烟台山)",
     sub: "万春巷 · 乐群路 근대 붉은 벽돌 거리, 스페셜티 카페 & 민강 노을",
     isHub: false
@@ -560,6 +584,9 @@ const FUJIAN_MAP_NODES = {
     id: "xm_station",
     x: 745,
     y: 120,
+    lat: 24.4703,
+    lng: 118.1111,
+    zh: "厦门站",
     label: "샤먼역 (厦门站)",
     sub: "도심 중심 고속철역 (09:25 도착 / 21:30 푸저우행 출발)",
     isHub: true
@@ -568,6 +595,9 @@ const FUJIAN_MAP_NODES = {
     id: "xiagu_pier",
     x: 545,
     y: 130,
+    lat: 24.4930,
+    lng: 118.0705,
+    zh: "厦鼓码头 东渡码头",
     label: "샤구 부두 (동두)",
     sub: "厦鼓码头(东渡) · 주간 구랑위행 관광객 페리 승선 (여권 지참)",
     isHub: true
@@ -576,6 +606,9 @@ const FUJIAN_MAP_NODES = {
     id: "xm_bashi",
     x: 615,
     y: 205,
+    lat: 24.4582,
+    lng: 118.0752,
+    zh: "厦门第八市场 八市",
     label: "팔시 (第八市场)",
     sub: "八市 · 아제 우샹, 주지 서우쓰지, 위에화 사차몐, 굴전, 땅콩탕",
     isHub: false
@@ -584,6 +617,9 @@ const FUJIAN_MAP_NODES = {
     id: "gulangyu",
     x: 470,
     y: 255,
+    lat: 24.4452,
+    lng: 118.0673,
+    zh: "鼓浪屿 日光岩 菽庄花园",
     label: "구랑위 (鼓浪屿)",
     sub: "三丘田 → 最美转角 → 日光岩 → 菽庄花园 → 龙头路 3.5~4h 도보 루프",
     isHub: false
@@ -592,6 +628,9 @@ const FUJIAN_MAP_NODES = {
     id: "lundu_zhongshan",
     x: 585,
     y: 295,
+    lat: 24.4515,
+    lng: 118.0785,
+    zh: "轮渡码头 中山路步行街",
     label: "룬두 부두 · 중산로",
     sub: "轮渡码头 & 中山路 · 18시 이후 구랑위 직결 하선 → 장무야·쓰궈탕 야경",
     isHub: false
@@ -600,6 +639,9 @@ const FUJIAN_MAP_NODES = {
     id: "shapowei",
     x: 710,
     y: 350,
+    lat: 24.4402,
+    lng: 118.0825,
+    zh: "沙坡尾 白城沙滩",
     label: "사포웨이 · 바이청 해변",
     sub: "沙坡尾 & 白城沙滩 · 트윈타워 포구 카페, 연무대교 해변 일몰",
     isHub: false
@@ -846,11 +888,182 @@ document.addEventListener("DOMContentLoaded", () => {
   let activeDayIndex = 0;
   let activeOptionKey = "d0-arrive";
   let activeDictFilter = "all";
+  let currentRouteNodes = [];
+  let currentMapMode = "real";
+  let currentMapFocus = "route";
+  let isDarkMapTheme = false;
+
+  let realMap = null;
+  let lightTileLayer = null;
+  let darkTileLayer = null;
+  let routeLayerGroup = null;
+  let markerLayerGroup = null;
+
+  function syncHotelNodeForBase(baseKey) {
+    if (baseKey === "rongtang") {
+      FUJIAN_MAP_NODES.fz_hotel.lat = 26.0778;
+      FUJIAN_MAP_NODES.fz_hotel.lng = 119.3022;
+      FUJIAN_MAP_NODES.fz_hotel.zh = "福州榕棠酒店 花园路17号";
+      FUJIAN_MAP_NODES.fz_hotel.label = "룽탕 호텔 (3연박 비교)";
+      FUJIAN_MAP_NODES.fz_hotel.sub = "福州榕棠酒店 (花园路17号) · 난먼더우역 5분 · 삼방칠항 도보권";
+    } else {
+      FUJIAN_MAP_NODES.fz_hotel.lat = 26.1068;
+      FUJIAN_MAP_NODES.fz_hotel.lng = 119.3208;
+      FUJIAN_MAP_NODES.fz_hotel.zh = "福州好运酒店 华林路373号";
+      FUJIAN_MAP_NODES.fz_hotel.label = "럭키 호텔 (확정 3연박)";
+      FUJIAN_MAP_NODES.fz_hotel.sub = "福州好运酒店 (华林路373号) · 푸저우역/F1 도보 5분 · 짐 이동 0회 베이스";
+    }
+  }
+
+  function initRealMap() {
+    const mapContainer = document.getElementById("fujianRealMap");
+    if (!mapContainer) return false;
+    if (typeof L === "undefined") {
+      mapContainer.hidden = true;
+      const schematic = document.getElementById("fujianSchematicContainer");
+      if (schematic) schematic.hidden = false;
+      currentMapMode = "schematic";
+      return false;
+    }
+    if (realMap) return true;
+
+    realMap = L.map(mapContainer, {
+      center: [26.085, 119.305],
+      zoom: 12,
+      scrollWheelZoom: true
+    });
+
+    lightTileLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+      attribution: "&copy; OpenStreetMap &copy; CARTO",
+      subdomains: "abcd",
+      maxZoom: 19
+    });
+
+    darkTileLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+      attribution: "&copy; OpenStreetMap &copy; CARTO",
+      subdomains: "abcd",
+      maxZoom: 19
+    });
+
+    lightTileLayer.addTo(realMap);
+    routeLayerGroup = L.layerGroup().addTo(realMap);
+    markerLayerGroup = L.layerGroup().addTo(realMap);
+    return true;
+  }
+
+  function isDashedSegment(idA, idB) {
+    const railPair = (idA === "fz_station" && idB === "xm_station") || (idA === "xm_station" && idB === "fz_station");
+    const ferryNodes = ["xiagu_pier", "gulangyu", "lundu_zhongshan"];
+    const ferryPair = ferryNodes.includes(idA) && ferryNodes.includes(idB) && idA !== idB;
+    return railPair || ferryPair;
+  }
+
+  function focusRealMap(focusKey, routeNodeIds = currentRouteNodes) {
+    if (!realMap || typeof L === "undefined") return;
+
+    let targetIds = [];
+    if (focusKey === "fuzhou") {
+      targetIds = ["fz_station", "fz_hotel", "sanfang", "fudao", "dongmen_f1", "shangxiahang", "yantaishan", "foc_t2"];
+    } else if (focusKey === "xiamen") {
+      targetIds = ["xm_station", "xiagu_pier", "xm_bashi", "gulangyu", "lundu_zhongshan", "shapowei"];
+    } else if (focusKey === "all") {
+      targetIds = Object.keys(FUJIAN_MAP_NODES);
+    } else {
+      const hasXiamen = routeNodeIds.some((id) => ["xm_station", "xm_bashi", "xiagu_pier", "gulangyu", "lundu_zhongshan", "shapowei"].includes(id));
+      targetIds = hasXiamen
+        ? routeNodeIds.filter((id) => id !== "fz_station" && id !== "fz_hotel")
+        : routeNodeIds;
+      if (targetIds.length === 0) targetIds = routeNodeIds;
+    }
+
+    const latLngs = targetIds
+      .map((id) => FUJIAN_MAP_NODES[id])
+      .filter(Boolean)
+      .map((n) => [n.lat, n.lng]);
+
+    if (latLngs.length >= 2) {
+      realMap.fitBounds(L.latLngBounds(latLngs), { padding: [46, 46], maxZoom: 14 });
+    } else if (latLngs.length === 1) {
+      realMap.setView(latLngs[0], 13);
+    }
+  }
+
+  function renderRealMap(routeNodeIds = []) {
+    if (!initRealMap()) return;
+
+    routeLayerGroup.clearLayers();
+    markerLayerGroup.clearLayers();
+
+    for (let i = 0; i < routeNodeIds.length - 1; i++) {
+      const a = FUJIAN_MAP_NODES[routeNodeIds[i]];
+      const b = FUJIAN_MAP_NODES[routeNodeIds[i + 1]];
+      if (!a || !b) continue;
+      const dashed = isDashedSegment(a.id, b.id);
+      L.polyline([[a.lat, a.lng], [b.lat, b.lng]], {
+        color: dashed ? "#38bdf8" : "#f26a36",
+        weight: dashed ? 3.5 : 4.5,
+        opacity: 0.9,
+        dashArray: dashed ? "8, 8" : null
+      }).addTo(routeLayerGroup);
+    }
+
+    Object.values(FUJIAN_MAP_NODES).forEach((node) => {
+      const stepOrder = routeNodeIds.indexOf(node.id);
+      const isInRoute = stepOrder >= 0;
+      const pinClass = isInRoute
+        ? `fujian-pin ${node.isHub ? "hub" : "active"}`
+        : "fujian-pin dimmed";
+      const pinText = isInRoute ? String(stepOrder + 1) : "";
+
+      const icon = L.divIcon({
+        className: "fujian-pin-wrap",
+        html: `<div class="${pinClass}">${esc(pinText)}</div>`,
+        iconSize: isInRoute ? [28, 28] : [14, 14],
+        iconAnchor: isInRoute ? [14, 14] : [7, 7]
+      });
+
+      const amapUrl = `https://uri.amap.com/search?keyword=${encodeURIComponent(node.zh)}`;
+      const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${node.lat},${node.lng}`)}`;
+
+      const popupHtml = `
+        <div class="fujian-popup-body">
+          <div class="fujian-popup-title">${isInRoute ? `[${stepOrder + 1}] ` : ""}${esc(node.label)}</div>
+          <div class="fujian-popup-zh">${esc(node.zh)}</div>
+          <p class="fujian-popup-desc">${esc(node.sub)}</p>
+          <div class="fujian-popup-links">
+            <a class="fujian-popup-link" href="${amapUrl}" target="_blank" rel="noopener noreferrer">🧭 고덕지도(Amap)</a>
+            <a class="fujian-popup-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer">🗺️ Google Maps</a>
+          </div>
+        </div>
+      `;
+
+      const marker = L.marker([node.lat, node.lng], {
+        icon,
+        zIndexOffset: isInRoute ? 500 + stepOrder : 0
+      });
+
+      marker.bindPopup(popupHtml, { className: "fujian-map-popup", maxWidth: 270 });
+      if (isInRoute) {
+        marker.bindTooltip(`${stepOrder + 1}. ${node.label}`, {
+          permanent: true,
+          direction: "top",
+          offset: [0, -14],
+          className: "fujian-pin-label"
+        });
+      }
+      marker.addTo(markerLayerGroup);
+    });
+
+    focusRealMap(currentMapFocus, routeNodeIds);
+  }
 
   /**
-   * 1. Render Interactive Fujian (Fuzhou-Xiamen) Vector Route Map
+   * 1. Render Interactive Fujian (Fuzhou-Xiamen) Maps (Real Leaflet + SVG Schematic)
    */
   function renderFujianMap(routeNodeIds = []) {
+    currentRouteNodes = routeNodeIds;
+    renderRealMap(routeNodeIds);
+
     const svg = document.getElementById("fujianMapSvg");
     const tooltip = document.getElementById("mapNodeTooltip");
     if (!svg) return;
@@ -971,6 +1184,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const tabGroup = document.getElementById("optionTabGroup");
     const labelEl = document.getElementById("optionSwitcherLabel");
     const tooltip = document.getElementById("mapNodeTooltip");
+    const summaryBar = document.getElementById("mapRouteSummary");
     if (!wrapper || !tabGroup || !dayData) return;
 
     const options = dayData.options || [];
@@ -986,6 +1200,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const activeOpt = options.find((o) => o.key === activeOptionKey) || options[0];
     activeOptionKey = activeOpt.key;
 
+    const updateRouteFeedback = (summaryText) => {
+      if (tooltip && summaryText) {
+        tooltip.textContent = `💡 ${summaryText}`;
+        tooltip.classList.add("visible");
+      }
+      if (summaryBar && summaryText) {
+        summaryBar.textContent = `💡 ${summaryText}`;
+      }
+    };
+
     options.forEach((opt) => {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -993,23 +1217,21 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.textContent = opt.label;
       btn.addEventListener("click", () => {
         activeOptionKey = opt.key;
+        currentMapFocus = "route";
+        document.querySelectorAll("[data-map-focus]").forEach((b) => {
+          b.classList.toggle("active", b.getAttribute("data-map-focus") === "route");
+        });
         tabGroup.querySelectorAll(".weather-btn").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         renderFujianMap(opt.routeNodes);
         highlightFatigueRow(activeDayIndex, activeOptionKey);
-        if (tooltip && opt.summary) {
-          tooltip.textContent = `💡 ${opt.summary}`;
-          tooltip.classList.add("visible");
-        }
+        updateRouteFeedback(opt.summary);
       });
       tabGroup.appendChild(btn);
     });
 
     renderFujianMap(activeOpt.routeNodes);
-    if (tooltip && activeOpt.summary) {
-      tooltip.textContent = `💡 ${activeOpt.summary}`;
-      tooltip.classList.add("visible");
-    }
+    updateRouteFeedback(activeOpt.summary);
   }
 
   /**
@@ -1054,6 +1276,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const activateRow = () => {
         activeDayIndex = row.dayIndex;
         activeOptionKey = row.optionKey;
+        currentMapFocus = "route";
+        document.querySelectorAll("[data-map-focus]").forEach((b) => {
+          b.classList.toggle("active", b.getAttribute("data-map-focus") === "route");
+        });
         const dayCards = document.querySelectorAll("#dayCardsContainer .day-card");
         dayCards.forEach((c, idx) => c.classList.toggle("active", idx === activeDayIndex));
         const targetDay = planData.days[activeDayIndex];
@@ -1169,6 +1395,11 @@ document.addEventListener("DOMContentLoaded", () => {
     activeBaseKey = baseKey;
     activeDayIndex = 0;
     activeOptionKey = planData.days[0]?.routeKey || "";
+    currentMapFocus = "route";
+    document.querySelectorAll("[data-map-focus]").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-map-focus") === "route");
+    });
+    syncHotelNodeForBase(baseKey);
 
     const heroSubtitle = document.getElementById("heroSubtitle");
     const heroTitle = document.getElementById("heroTitle");
@@ -1207,6 +1438,10 @@ document.addEventListener("DOMContentLoaded", () => {
         onDaySelect: (day, idx) => {
           activeDayIndex = idx;
           activeOptionKey = day.routeKey || (day.options && day.options[0]?.key) || "";
+          currentMapFocus = "route";
+          document.querySelectorAll("[data-map-focus]").forEach((b) => {
+            b.classList.toggle("active", b.getAttribute("data-map-focus") === "route");
+          });
           renderDayOptionSwitcher(day);
           highlightFatigueRow(activeDayIndex, activeOptionKey);
         }
@@ -1235,6 +1470,75 @@ document.addEventListener("DOMContentLoaded", () => {
       btnBaseRongtang.classList.remove("active");
       btnBaseRongtang.setAttribute("aria-selected", "false");
       activateBase("lucky");
+    });
+  }
+
+  // Bind Map Toolbar Controls (Real Map vs Schematic, Focus, Dark/Light Theme)
+  const btnMapReal = document.getElementById("btnMapReal");
+  const btnMapSchematic = document.getElementById("btnMapSchematic");
+  const realMapEl = document.getElementById("fujianRealMap");
+  const schematicEl = document.getElementById("fujianSchematicContainer");
+  const focusGroup = document.getElementById("mapFocusGroup");
+  const btnMapThemeToggle = document.getElementById("btnMapThemeToggle");
+
+  if (btnMapReal && btnMapSchematic && realMapEl && schematicEl) {
+    btnMapReal.addEventListener("click", () => {
+      currentMapMode = "real";
+      btnMapReal.classList.add("active");
+      btnMapReal.setAttribute("aria-pressed", "true");
+      btnMapSchematic.classList.remove("active");
+      btnMapSchematic.setAttribute("aria-pressed", "false");
+      realMapEl.hidden = false;
+      schematicEl.hidden = true;
+      if (focusGroup) focusGroup.hidden = false;
+      if (btnMapThemeToggle) btnMapThemeToggle.hidden = false;
+      if (realMap) {
+        setTimeout(() => {
+          realMap.invalidateSize();
+          focusRealMap(currentMapFocus, currentRouteNodes);
+        }, 40);
+      }
+    });
+
+    btnMapSchematic.addEventListener("click", () => {
+      currentMapMode = "schematic";
+      btnMapSchematic.classList.add("active");
+      btnMapSchematic.setAttribute("aria-pressed", "true");
+      btnMapReal.classList.remove("active");
+      btnMapReal.setAttribute("aria-pressed", "false");
+      realMapEl.hidden = true;
+      schematicEl.hidden = false;
+      if (focusGroup) focusGroup.hidden = true;
+      if (btnMapThemeToggle) btnMapThemeToggle.hidden = true;
+    });
+  }
+
+  document.querySelectorAll("[data-map-focus]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentMapFocus = btn.getAttribute("data-map-focus") || "route";
+      document.querySelectorAll("[data-map-focus]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      focusRealMap(currentMapFocus, currentRouteNodes);
+    });
+  });
+
+  if (btnMapThemeToggle) {
+    btnMapThemeToggle.addEventListener("click", () => {
+      if (!realMap || !lightTileLayer || !darkTileLayer) return;
+      isDarkMapTheme = !isDarkMapTheme;
+      if (isDarkMapTheme) {
+        realMap.removeLayer(lightTileLayer);
+        darkTileLayer.addTo(realMap);
+        btnMapThemeToggle.textContent = "☀️ 밝은 지도";
+        btnMapThemeToggle.classList.add("active");
+        btnMapThemeToggle.setAttribute("aria-pressed", "true");
+      } else {
+        realMap.removeLayer(darkTileLayer);
+        lightTileLayer.addTo(realMap);
+        btnMapThemeToggle.textContent = "🌙 다크 지도";
+        btnMapThemeToggle.classList.remove("active");
+        btnMapThemeToggle.setAttribute("aria-pressed", "false");
+      }
     });
   }
 

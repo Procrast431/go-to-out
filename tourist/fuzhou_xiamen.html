@@ -24,6 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="city-fujian">
@@ -131,17 +132,39 @@
             <p class="section-subtitle">Interactive Fuzhou City, Binhai Express F1 & Xiamen HSR Route Map</p>
           </div>
           <div class="map-helper-note">
-            * 일차 카드, 피로도 표 행, 또는 지도 노드를 클릭(Enter/Space)하면 해당 구간의 실시간 동선이 활성화됩니다.
+            * 지도를 확대·드래그하거나 번호 마커를 클릭하면 상세 설명과 고덕지도/구글맵 바로가기가 열립니다.
           </div>
         </div>
 
-        <!-- SVG Map Canvas Container -->
-        <div class="map-canvas-container">
+        <!-- Real Map vs Schematic Toolbar -->
+        <div class="map-toolbar" role="toolbar" aria-label="지도 보기 및 권역 이동 도구">
+          <div class="map-toolbar-group" role="group" aria-label="지도 표시 방식">
+            <button type="button" class="map-tool-btn active" id="btnMapReal" aria-pressed="true">🗺️ 실제 지도</button>
+            <button type="button" class="map-tool-btn" id="btnMapSchematic" aria-pressed="false">📐 노선 모식도</button>
+          </div>
+          <div class="map-toolbar-group" id="mapFocusGroup" role="group" aria-label="지도 영역 바로가기">
+            <button type="button" class="map-tool-btn active" data-map-focus="route">🎯 현재 일정 맞춤</button>
+            <button type="button" class="map-tool-btn" data-map-focus="fuzhou">🌿 푸저우 상세</button>
+            <button type="button" class="map-tool-btn" data-map-focus="xiamen">🌊 샤먼·구랑위 상세</button>
+            <button type="button" class="map-tool-btn" data-map-focus="all">🚄 푸저우↔샤먼 전체</button>
+          </div>
+          <div class="map-toolbar-group">
+            <button type="button" class="map-tool-btn" id="btnMapThemeToggle" aria-pressed="false">🌙 다크 지도</button>
+          </div>
+        </div>
+
+        <!-- Real Geographic Map Canvas (Leaflet) -->
+        <div class="real-map-canvas" id="fujianRealMap" aria-label="푸저우·샤먼 실제 인터렉티브 지도"></div>
+
+        <!-- SVG Schematic Map Canvas Container (Toggleable Fallback) -->
+        <div class="map-canvas-container" id="fujianSchematicContainer" hidden>
           <svg class="map-svg-element" id="fujianMapSvg" viewBox="0 0 840 440">
             <!-- Dynamically rendered by js/fuzhou_xiamen.js -->
           </svg>
           <div class="map-node-tooltip" id="mapNodeTooltip" role="status" aria-live="polite"></div>
         </div>
+
+        <div class="map-route-summary" id="mapRouteSummary" role="status" aria-live="polite"></div>
 
         <div class="map-legend">
           <div class="map-legend-item">
@@ -150,11 +173,11 @@
           </div>
           <div class="map-legend-item">
             <span class="legend-dot route"></span>
-            <span><strong>활성 일차 이동 경로선</strong> (고속철도·빈하이 쾌선 F1·구랑위 페리·도보)</span>
+            <span><strong>실선: 시내/지하철/도보 · 점선: 고속철·구랑위 페리</strong></span>
           </div>
           <div class="map-legend-item">
             <span class="legend-dot-node"></span>
-            <span>주요 명소·미식 시장 거점 노드</span>
+            <span>번호 마커 클릭 시 고덕지도(Amap)·구글맵 열기</span>
           </div>
         </div>
       </div>
@@ -348,6 +371,8 @@
   <!-- Extensible Core SVG Registry & Planner Debug Engine -->
   <script src="js/core/svg-sprites.js"></script>
   <script src="js/core/planner-engine.js"></script>
+  <!-- Leaflet Interactive Map Library -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <!-- Dynamic JS Fuzhou-Xiamen Application Script -->
   <script src="js/fuzhou_xiamen.js"></script>
 </body>
