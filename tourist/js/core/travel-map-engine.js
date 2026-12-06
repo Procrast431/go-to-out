@@ -280,7 +280,9 @@
         });
         marker.bindPopup(buildPoiPopupHtml(poi, prefix, true), {
           className: "fujian-map-popup",
-          maxWidth: 300
+          maxWidth: 300,
+          autoPanPaddingTopLeft: [16, 48],
+          autoPanPaddingBottomRight: [16, 20]
         });
         marker.bindTooltip(`${prefix}${poi.label}${poi.zh ? ` (${poi.zh})` : ""}`, {
           direction: "top",
@@ -339,7 +341,9 @@
         const prefix = isInRoute ? `[${stepOrder + 1}] ` : "";
         marker.bindPopup(buildPoiPopupHtml(node, prefix, false), {
           className: "fujian-map-popup",
-          maxWidth: 300
+          maxWidth: 300,
+          autoPanPaddingTopLeft: [16, 48],
+          autoPanPaddingBottomRight: [16, 20]
         });
 
         if (isInRoute) {
@@ -438,6 +442,9 @@
         const subEl = document.getElementById(`${uid}Sub`);
         if (titleEl && nextPack.mapTitle) titleEl.textContent = nextPack.mapTitle;
         if (subEl && nextPack.mapSubtitle) subEl.textContent = nextPack.mapSubtitle;
+        if (realMapEl && nextPack.mapTitle) {
+          realMapEl.setAttribute("aria-label", nextPack.mapTitle);
+        }
         if (btnExtra) {
           btnExtra.textContent = `★ 주변 명소·쇼핑 (${(nextPack.extraPois || []).length}곳)`;
         }

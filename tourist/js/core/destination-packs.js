@@ -85,7 +85,8 @@
     nj_zhonghuamen: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/20240604_Zhonghua_Men.jpg/330px-20240604_Zhonghua_Men.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     nj_deji: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E5%BE%B7%E5%9F%BA%E5%A4%96%E8%A7%82%E4%BF%AE%E6%AD%A3.jpg/330px-%E5%BE%B7%E5%9F%BA%E5%A4%96%E8%A7%82%E4%BF%AE%E6%AD%A3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     nj_avantgarde: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_Libraire_Avant-Garde%28Wutai_Mountain_branch%29.jpg/330px-Facade_of_Libraire_Avant-Garde%28Wutai_Mountain_branch%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    nj_yunjin: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nanjing_Brocade_Research_Institute.jpg/330px-Nanjing_Brocade_Research_Institute.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    nj_yunjin: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nanjing_Brocade_Research_Institute.jpg/330px-Nanjing_Brocade_Research_Institute.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    nj_sixdynasties: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%E5%8D%97%E4%BA%AC%E5%85%AD%E6%9C%9D%E5%8D%9A%E7%89%A9%E9%A6%86.jpg/330px-%E5%8D%97%E4%BA%AC%E5%85%AD%E6%9C%9D%E5%8D%9A%E7%89%A9%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   };
 
   /* ------------------------------------------------------------------------
@@ -1407,7 +1408,7 @@
         img: IMG.nj_jiming
       },
       nj_xinjiekou: {
-        id: "xinjiekou", lat: 32.0418, lng: 118.7842, isHub: true,
+        id: "nj_xinjiekou", lat: 32.0418, lng: 118.7842, isHub: true,
         label: "신지에커우 (지하 쇼핑천국·베이스)", zh: "新街口商圈", py: "Xīnjiēkǒu",
         badge: "교통·숙소·쇼핑 중심",
         koDesc: "지하철 1·2호선이 교차하고 20개가 넘는 출구로 백화점·지하상가가 거미줄처럼 연결된 난징 최고 심장부입니다. 더지 플라자·완샹톈디·난타이샹이 모두 도보권입니다.",
@@ -1427,10 +1428,10 @@
       {
         id: "nj_sixdynasties", kind: "sight", lat: 32.0422, lng: 118.8012,
         label: "육조박물관 (건업·건강의 시간)", zh: "六朝博物馆 (长江路302号)", py: "Liùcháo Bówùguǎn",
-        badge: "★ 건축가 I.M. 페이 · 비추천 1순위",
+        badge: "★ 건축가 I.M. 페이 · 우천 추천 1순위",
         koDesc: "동오 건업(建业)과 육조 건강(建康)의 실제 성벽 유적 위에 지어진 박물관입니다. 총통부와 도보 3분 거리라 비가 강하게 오는 날 실내 2시간 대안으로 완벽합니다.",
         meta: "🚶 총통부 옆 도보 3분 · 🌧️ 폭우 시 오전 관람 추천",
-        img: IMG.nj_museum
+        img: IMG.nj_sixdynasties
       },
       {
         id: "nj_meiling", kind: "sight", lat: 32.0492, lng: 118.8422,
