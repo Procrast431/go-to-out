@@ -1003,6 +1003,76 @@ const FUJIAN_EXTRA_POIS = [
     koDesc: "푸저우남역↔샤먼북역 구간은 시속 350km 신형 해협 횡단 고속열차로 약 1시간이면 연결되지만, 샤먼 도심(중산로·팔시)까지 지하철 1호선으로 40분이 더 걸립니다. 이번 일정은 도심 직결 ‘샤먼역(厦门站)’을 우선 이용합니다.",
     meta: "🚄 푸저우남역 55~70분 · 🚇 시내까지 1호선 해상교량 구간 약 40분",
     img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Xiamen_North_Railway_Station_South_Square.jpg/330px-Xiamen_North_Railway_Station_South_Square.jpg"
+  },
+  {
+    id: "dongbai",
+    city: "fuzhou",
+    kind: "shop",
+    lat: 26.0867,
+    lng: 119.2974,
+    label: "둥바이 센터 (三坊七巷 전망·백화점)",
+    zh: "东百中心",
+    py: "Dōngbǎi Zhōngxīn",
+    badge: "🛍️ 푸저우 핵심 쇼핑",
+    koDesc: "삼방칠항 난허우제 북쪽 입구(둥제커우역 1·4호선 직결) 바로 앞에 붙어 있어 동선 추가 이동 없이 들르기 좋습니다. 10층 무료 야외 전망대에서 삼방칠항의 검은 기와 지붕(马鞍墙) 파노라마를 내려다볼 수 있고, 지하 식품관과 로컬 브랜드 매장이 잘 갖춰져 있습니다.",
+    meta: "🚇 둥제커우역(东街口站) 직결 · 📷 10F 무료 삼방칠항 루프탑 전망대",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg/330px-%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg"
+  },
+  {
+    id: "fz_mixc",
+    city: "fuzhou",
+    kind: "shop",
+    lat: 26.0772,
+    lng: 119.2775,
+    label: "푸저우 완샹청 (푸다오 연계 쇼핑몰)",
+    zh: "福州万象城",
+    py: "Fúzhōu Wànxiàngchéng",
+    badge: "🛍️ 푸저우 프리미엄 몰",
+    koDesc: "푸다오 3·5번 출구와 서선강(西禅寺) 인근에 자리한 푸저우 최신 대형 복합쇼핑몰입니다. 푸다오 트레킹 후 시원하게 쉬며 식사하거나, 깔끔한 마트(Ole'/블리스 등)·재스민 차 브랜드·디저트 매장에서 선물용 패키지를 고르기 좋습니다.",
+    meta: "🚶 푸다오·시찬쓰 택시 5~10분 · 🛒 마트·카페·차 선물샵 완비",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/201904_Fuzhou_Metro_Line_2_Train_Arriving_at_Jinshan_Station.jpg/330px-201904_Fuzhou_Metro_Line_2_Train_Arriving_at_Jinshan_Station.jpg"
+  },
+  {
+    id: "xm_mixc",
+    city: "xiamen",
+    kind: "shop",
+    lat: 24.4743,
+    lng: 118.1116,
+    label: "샤먼 완샹청 (샤먼역 옆 쇼핑몰)",
+    zh: "厦门万象城",
+    py: "Xiàmén Wànxiàngchéng",
+    badge: "🛍️ 샤먼역 직결급 몰",
+    koDesc: "샤먼역(厦门站)에서 도보·지하철 1정거장(후빈둥루역) 거리라 당일치기 열차 탑승 전후 40~60분 남는 시간에 최적입니다. 푸젠 대표 차 브랜드(바마·화샹위안 등)와 고급 수제 과자·뷰티/패션 매장을 쾌적하게 둘러볼 수 있습니다.",
+    meta: "🚇 샤먼역/후빈둥루역 바로 옆 · 🚄 귀환 열차 타기 전 라스트 쇼핑",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Amoy_Skyscrapers_2018.jpg/330px-Amoy_Skyscrapers_2018.jpg"
+  },
+  {
+    id: "zhonghua_city",
+    city: "xiamen",
+    kind: "shop",
+    lat: 24.4552,
+    lng: 118.0815,
+    label: "중화청 (중산로 실내 복합몰)",
+    zh: "中华城",
+    py: "Zhōnghuáchéng",
+    badge: "🛍️ 중산로 우천·휴식 스팟",
+    koDesc: "샤먼 중산로 보행거리 남쪽 끝에 붙어 있는 대형 쇼핑몰로, 밤늦게까지 열려 있어 저녁 야경 산책이나 비 오는 날 피신처로 좋습니다. 지하 1층 기념품·티숍(茶庄)과 로컬 디저트·식당가 선택지가 풍부합니다.",
+    meta: "🚶 중산로 보행거리 남단 직결 · 🌙 22:00까지 영업·우천 시 최적",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zhongshan_Rd.%2C_Xiamen.jpg/330px-Zhongshan_Rd.%2C_Xiamen.jpg"
+  },
+  {
+    id: "ajizai",
+    city: "xiamen",
+    kind: "shop",
+    lat: 24.4573,
+    lng: 118.0757,
+    label: "아지자이 노포 (샤먼 셴빙 본점)",
+    zh: "阿吉仔 (大元路店)",
+    py: "Ājízǎi (Dàyuánlù Diàn)",
+    badge: "🍪 샤먼 현지인 줄서는 빵집",
+    koDesc: "팔시(八市)와 중산로 사이 골목 다위안루에 있는 샤먼 최고 인기 노포 제과점입니다. 관광객용 비싼 상자 대신, 고소하고 담백한 코코넛 파이(椰子饼)·마티수(马蹄酥)·타로 페이스트 파이를 현지 가격으로 소량씩 맛보고 챙기기 좋습니다.",
+    meta: "🚶 팔시(八市) 도보 3분 · 🎁 코코넛파이(椰子饼) 한국 반입 OK",
+    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Wifecake.jpg/330px-Wifecake.jpg"
   }
 ];
 
@@ -1056,6 +1126,18 @@ const fujianFoodsData = [
     name: "푸저우 재스민 차 (福州茉莉花茶)",
     badge: "기념품 · 다도",
     memo: "녹차 찻잎과 신선한 밤 재스민 꽃봉오리를 여러 차례 겹쳐 향을 입힌 푸저우 대표 특산품. Day 1 오후 휴식이나 Day 3 오전 기념품 쇼핑 리스트 1순위입니다.",
+    visualId: "draw-food-sandaocha"
+  },
+  {
+    name: "푸저우 훙자오·위니 (荔枝肉·红糟鳗·芋泥)",
+    badge: "민차이 시그니처",
+    memo: "붉은 홍국주 찌개미(红糟)로 잡내 없이 은은한 발효 풍미를 내는 푸저우 요리와, 돼지기름·타로를 부드럽게 갈아 올린 디저트 '타이바오위니(太保芋泥)'는 현지 식당에서만 즐길 수 있는 별미입니다.",
+    visualId: "draw-hotpot"
+  },
+  {
+    name: "푸젠 4대 명차 & 청감람 (乌龙茶·白茶·青橄榄)",
+    badge: "다도 · 식후 문화",
+    memo: "푸젠은 쿵푸차(工夫茶)의 본고장입니다. 우이산 대홍포(岩茶), 안시 철관음(铁观音), 푸딩 백차(白茶), 푸저우 재스민차를 시음하고, 씹을수록 단맛이 도는 푸저우 '청감람(青橄榄)'과 여름 용안·겨울 비파 같은 계절 과일도 현지에서 꼭 맛보세요.",
     visualId: "draw-food-sandaocha"
   }
 ];
@@ -1139,6 +1221,56 @@ const fujianReferenceDecks = [
         name: "구랑위 페리 & 18:00 룬두 직결 규칙",
         zh: "厦鼓码头→三丘田 / 야간→轮渡码头",
         sub: "출발 3~7일 전 Trip.com 또는 위챗 '屿见厦门'에서 여권으로 왕복권(35위안) 예매 필수. 동계(10~5월) 18:00 이후·하계(6~9월) 19:00 이후 복귀선은 중산로 앞 '룬두 부두'로 들어옵니다."
+      }
+    ]
+  },
+  {
+    id: "min_culture",
+    tabLabel: "식문화 · 특산품 · 공예",
+    badge: "비구매 포함",
+    badgeTone: "warm",
+    title: "푸저우 vs 샤먼 식문화 · 비구매 전통 공예 감상",
+    desc: "기념품으로 사 오지 않더라도 현지에서 반드시 맛보고 눈으로 감상할 푸젠 고유 미식과 공예입니다.",
+    items: [
+      {
+        name: "푸저우 민차이(闽菜) vs 샤먼 민난(闽南) 식탁",
+        zh: "红糟·虾油·汤鲜 / 沙茶·海鲜·甜辣酱",
+        sub: "푸저우는 새우젓 육수(虾油)·홍국 발효(红糟)·맑고 깊은 국물이 중심이고(불도장·어완·리쯔러우·위니), 샤먼은 동남아 화교 영향이 섞인 사차장(沙茶酱)·굴전(海蛎煎)·스선(土笋冻)·달콤매콤한 민난 소스(甜辣酱)가 핵심입니다."
+      },
+      {
+        name: "푸저우 삼보(福州三宝) · 전통 공예 감상",
+        zh: "脱胎漆器 · 寿山石雕 · 软木画 · 油纸伞",
+        sub: "무게가 깃털처럼 가벼운 탈태칠기(脱胎漆器), 중국 국석 수산석(寿山石) 인장, 나무 껍질을 깎아 만든 연목화(软木画), 수제 기름종이 우산(油纸伞)은 삼방칠항·푸저우 박물관·주쯔팡 쇼룸에서 구매 없이 예술품으로만 감상해도 충분히 가치 있습니다."
+      },
+      {
+        name: "푸젠 쿵푸차(工夫茶) 다도 & 지역 과일·간식",
+        zh: "大红袍 · 铁观音 · 白茶 · 青橄榄 · 佛手柑",
+        sub: "삼방칠항·중산로 차집에 들어가면 작은 개완(盖碗)으로 우이산 암차(大红袍), 안시 철관음, 푸딩 백차, 푸저우 재스민차를 무료 시음하게 해줍니다. 입가심용 '청감람(青橄榄)'과 바닷가 생과일(용안·리치·비파·석가)도 현지 소비 추천 품목입니다."
+      }
+    ]
+  },
+  {
+    id: "shopping_customs",
+    tabLabel: "쇼핑 스팟 · 검역 가이드",
+    badge: "한국 반입 주의",
+    badgeTone: "sea",
+    title: "동선 연계 쇼핑 스팟 & 한국 세관 반입 기준",
+    desc: "동선을 깨지 않고 들를 쇼핑 거점과, 한국 귀국 시 검역에 걸리지 않는 기념품 선택 기준입니다.",
+    items: [
+      {
+        name: "푸저우 거점: 둥바이 센터(三坊七巷) · 푸저우 완샹청(福道)",
+        zh: "东百中心 (10F免费观景台) · 福州万象城",
+        sub: "Day 1 삼방칠항에서 둥바이 센터 10층 무료 전망대(기와 지붕 뷰)와 지하 식품관·로컬 편집숍을 보고, Day 1·3 카페 타임이나 마트 장보기는 푸다오 근처 푸저우 완샹청이 가장 깔끔합니다."
+      },
+      {
+        name: "샤먼 거점: 중화청(중산로) · 아지자이(팔시) · 샤먼 완샹청(역)",
+        zh: "中华城 · 阿吉仔(椰子饼) · 厦门万象城",
+        sub: "중산로 밤 산책 중 비를 피하거나 티숍을 보기 좋은 중화청, 팔시 골목에서 코코넛 파이·마티수를 낱개로 살 수 있는 아지자이, 샤먼역 기차 타기 전 들르기 좋은 샤먼 완샹청으로 쪼개 활용하세요."
+      },
+      {
+        name: "한국 반입 가능(OK) vs 검역 금지(NO) 완벽 구분",
+        zh: "⭕ 茶·素饼·漆筷 / ❌ 肉脯·姜母鸭·鱼丸·鲜果",
+        sub: "⭕ 반입 가능: 건조 찻잎(재스민차·백차·암차), 고기·소시지 성분이 없는 순수 견과·코코넛·타로 파이(椰子饼/馅饼), 칠기 젓가락·도자기 다기. ❌ 반입 불가(몰수·과태료): 말린 육포(肉脯/肉松), 진공포장 생강오리(姜母鸭), 고기 들어간 옌피/어완(肉燕·鱼丸), 생과일·생청감람."
       }
     ]
   }
@@ -1235,6 +1367,11 @@ const fujianPlaceDictionary = [
   { cat: "transport", step: "D3 공항철", ko: "빈하이 쾌선 F1 공항역 B출구", zh: "滨海快线 机场站 B口", py: "Bīnhǎi Kuàixiàn Jīchǎng Zhàn" },
   { cat: "transport", step: "D2/D3 철도", ko: "푸저우역 · 둥먼역 (F1)", zh: "福州站 · 东门站", py: "Fúzhōu Zhàn · Dōngmén Zhàn" },
   { cat: "transport", step: "D2 도착역", ko: "샤먼 기차역 (도심)", zh: "厦门站", py: "Xiàmén Zhàn" },
+  { cat: "shop", step: "Day 1 쇼핑", ko: "둥바이 센터 (삼방칠항 전망대)", zh: "东百中心", py: "Dōngbǎi Zhōngxīn" },
+  { cat: "shop", step: "Day 1·3 몰", ko: "푸저우 완샹청 (푸다오 인근)", zh: "福州万象城", py: "Fúzhōu Wànxiàngchéng" },
+  { cat: "shop", step: "Day 2 기차역", ko: "샤먼 완샹청 (샤먼역 옆)", zh: "厦门万象城", py: "Xiàmén Wànxiàngchéng" },
+  { cat: "shop", step: "Day 2 중산로", ko: "중화청 (중산로 실내몰)", zh: "中华城", py: "Zhōnghuáchéng" },
+  { cat: "shop", step: "Day 2 간식", ko: "아지자이 노포 (코코넛파이)", zh: "阿吉仔 (大元路店)", py: "Ājízǎi (Dàyuánlù Diàn)" },
   { cat: "transport", step: "확정 숙소", ko: "럭키 호텔 · 푸저우역 화린루", zh: "福州好运酒店 (华林路373号)", py: "Fúzhōu Hǎoyùn Jiǔdiàn · Huálínlù" },
   { cat: "transport", step: "비교 대안", ko: "룽탕 호텔 · 난먼더우역", zh: "福州榕棠酒店 (花园路17号)", py: "Fúzhōu Róngtáng Jiǔdiàn · Nánméndōu" }
 ];
@@ -1379,8 +1516,13 @@ document.addEventListener("DOMContentLoaded", () => {
     FUJIAN_EXTRA_POIS.forEach((poi) => {
       const iconClass = poi.kind === "food"
         ? "fujian-pin poi-food"
-        : (poi.kind === "transit" ? "fujian-pin poi-transit" : "fujian-pin poi");
-      const iconText = poi.kind === "food" ? "🍲" : (poi.kind === "transit" ? "🚄" : "★");
+        : (poi.kind === "transit"
+          ? "fujian-pin poi-transit"
+          : (poi.kind === "shop" ? "fujian-pin poi-shop" : "fujian-pin poi"));
+      const iconText = poi.kind === "food"
+        ? "🍲"
+        : (poi.kind === "transit" ? "🚄" : (poi.kind === "shop" ? "🛍️" : "★"));
+      const tooltipPrefix = poi.kind === "shop" ? "🛍️ " : (poi.kind === "food" ? "🍲 " : "★ ");
 
       const icon = L.divIcon({
         className: "fujian-pin-wrap",
@@ -1394,11 +1536,11 @@ document.addEventListener("DOMContentLoaded", () => {
         zIndexOffset: 220
       });
 
-      marker.bindPopup(buildPoiPopupHtml(poi, "★ ", true), {
+      marker.bindPopup(buildPoiPopupHtml(poi, tooltipPrefix, true), {
         className: "fujian-map-popup",
         maxWidth: 300
       });
-      marker.bindTooltip(`★ ${poi.label} (${poi.zh})`, {
+      marker.bindTooltip(`${tooltipPrefix}${poi.label} (${poi.zh})`, {
         direction: "top",
         offset: [0, -12],
         className: "fujian-pin-poi-label"

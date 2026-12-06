@@ -25,7 +25,7 @@
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="css/styles.css?v=20261206c">
+  <link rel="stylesheet" href="css/styles.css?v=20261206d">
 </head>
 <body class="city-fujian">
 
@@ -154,7 +154,7 @@
             <button type="button" class="map-tool-btn" data-map-style="satellite">🛰️ 위성 지도</button>
           </div>
           <div class="map-toolbar-group" id="mapPoiGroup">
-            <button type="button" class="map-tool-btn active" id="btnToggleExtraPois" aria-pressed="true">★ 주변 주요 명소 (14곳)</button>
+            <button type="button" class="map-tool-btn active" id="btnToggleExtraPois" aria-pressed="true">★ 주변 명소·쇼핑 (19곳)</button>
           </div>
         </div>
 
@@ -178,7 +178,7 @@
           </div>
           <div class="map-legend-item">
             <span class="legend-dot-poi"></span>
-            <span><strong>★ 보라·골드 핀</strong>: 동선 외 주요·추천 명소 (클릭해 사진·한글 설명 보기)</span>
+            <span><strong>★ 보라(명소) · 🍲 골드(미식) · 🛍️ 핑크(쇼핑)</strong>: 동선 외 추천 스팟 (클릭해 사진·설명 보기)</span>
           </div>
           <div class="map-legend-item">
             <span class="legend-dot route"></span>
@@ -283,10 +283,11 @@
             <p class="section-subtitle">Ordering Phrasebook & Bilingual Place Directory (한글 · 간체 · 병음)</p>
           </div>
           <div class="dict-filter-bar" role="group" aria-label="장소 사전 권역 필터">
-            <button class="weather-btn active" data-dict-filter="all">전체 보기 (28)</button>
+            <button class="weather-btn active" data-dict-filter="all">전체 보기 (33)</button>
             <button class="weather-btn" data-dict-filter="fuzhou">푸저우 명소</button>
             <button class="weather-btn" data-dict-filter="xiamen">샤먼·구랑위</button>
             <button class="weather-btn" data-dict-filter="food">대표 식당·미식</button>
+            <button class="weather-btn" data-dict-filter="shop">쇼핑·기념품</button>
             <button class="weather-btn" data-dict-filter="transport">공항·역·숙소</button>
           </div>
         </div>
@@ -379,6 +380,6 @@
   <!-- Leaflet Interactive Map Library -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <!-- Dynamic JS Fuzhou-Xiamen Application Script -->
-  <script src="js/fuzhou_xiamen.js?v=20261206c"></script>
+  <script src="js/fuzhou_xiamen.js?v=20261206d"></script>
 </body>
 </html>

@@ -2832,6 +2832,14 @@ body.city-yantai .stats-badge {
   border: 2px solid #ffffff;
 }
 
+.fujian-pin.poi-shop {
+  width: 24px;
+  height: 24px;
+  font-size: 0.72rem;
+  background: hsl(332, 74%, 52%);
+  border: 2px solid #ffffff;
+}
+
 .fujian-pin-poi-label {
   background: hsla(262, 42%, 16%, 0.94);
   color: #f5f3ff;
