@@ -2750,6 +2750,10 @@ body.city-yantai .stats-badge {
   z-index: 1;
 }
 
+.real-map-canvas.map-dark-tiles .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(85%);
+}
+
 .real-map-canvas[hidden],
 .map-canvas-container[hidden] {
   display: none !important;

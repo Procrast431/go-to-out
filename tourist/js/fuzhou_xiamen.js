@@ -977,11 +977,14 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentRouteNodes = [];
   let currentMapMode = "real";
   let currentMapFocus = "route";
-  let isDarkMapTheme = false;
+  let currentMapStyle = "osm";
+  let useEsriStreetFallback = false;
 
   let realMap = null;
-  let lightTileLayer = null;
-  let darkTileLayer = null;
+  let osmTileLayer = null;
+  let esriStreetLayer = null;
+  let satelliteTileLayer = null;
+  let activeTileLayer = null;
   let routeLayerGroup = null;
   let markerLayerGroup = null;
 
@@ -1019,22 +1022,56 @@ document.addEventListener("DOMContentLoaded", () => {
       scrollWheelZoom: true
     });
 
-    lightTileLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
+    osmTileLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
       maxZoom: 19
     });
 
-    darkTileLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
+    esriStreetLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Tiles &copy; Esri",
       maxZoom: 19
     });
 
-    lightTileLayer.addTo(realMap);
+    satelliteTileLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Tiles &copy; Esri",
+      maxZoom: 19
+    });
+
+    let osmErrorCount = 0;
+    osmTileLayer.on("tileerror", () => {
+      osmErrorCount += 1;
+      if (osmErrorCount >= 3 && !useEsriStreetFallback) {
+        useEsriStreetFallback = true;
+        if (currentMapStyle !== "satellite") {
+          applyMapStyle(currentMapStyle);
+        }
+      }
+    });
+
+    activeTileLayer = osmTileLayer;
+    activeTileLayer.addTo(realMap);
     routeLayerGroup = L.layerGroup().addTo(realMap);
     markerLayerGroup = L.layerGroup().addTo(realMap);
     return true;
+  }
+
+  function applyMapStyle(styleKey) {
+    currentMapStyle = styleKey;
+    const mapContainer = document.getElementById("fujianRealMap");
+    if (!realMap || !mapContainer) return;
+
+    const targetLayer = styleKey === "satellite"
+      ? satelliteTileLayer
+      : (useEsriStreetFallback ? esriStreetLayer : osmTileLayer);
+
+    if (activeTileLayer && activeTileLayer !== targetLayer && realMap.hasLayer(activeTileLayer)) {
+      realMap.removeLayer(activeTileLayer);
+    }
+    if (targetLayer && !realMap.hasLayer(targetLayer)) {
+      targetLayer.addTo(realMap);
+    }
+    activeTileLayer = targetLayer;
+    mapContainer.classList.toggle("map-dark-tiles", styleKey === "dark");
   }
 
   function isDashedSegment(idA, idB) {
@@ -1571,13 +1608,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Bind Map Toolbar Controls (Real Map vs Schematic, Focus, Dark/Light Theme)
+  // Bind Map Toolbar Controls (Real Map vs Schematic, Focus, Keyless Map Style)
   const btnMapReal = document.getElementById("btnMapReal");
   const btnMapSchematic = document.getElementById("btnMapSchematic");
   const realMapEl = document.getElementById("fujianRealMap");
   const schematicEl = document.getElementById("fujianSchematicContainer");
   const focusGroup = document.getElementById("mapFocusGroup");
-  const btnMapThemeToggle = document.getElementById("btnMapThemeToggle");
+  const styleGroup = document.getElementById("mapStyleGroup");
 
   if (btnMapReal && btnMapSchematic && realMapEl && schematicEl) {
     btnMapReal.addEventListener("click", () => {
@@ -1589,7 +1626,7 @@ document.addEventListener("DOMContentLoaded", () => {
       realMapEl.hidden = false;
       schematicEl.hidden = true;
       if (focusGroup) focusGroup.hidden = false;
-      if (btnMapThemeToggle) btnMapThemeToggle.hidden = false;
+      if (styleGroup) styleGroup.hidden = false;
       if (realMap) {
         setTimeout(() => {
           realMap.invalidateSize();
@@ -1607,7 +1644,7 @@ document.addEventListener("DOMContentLoaded", () => {
       realMapEl.hidden = true;
       schematicEl.hidden = false;
       if (focusGroup) focusGroup.hidden = true;
-      if (btnMapThemeToggle) btnMapThemeToggle.hidden = true;
+      if (styleGroup) styleGroup.hidden = true;
     });
   }
 
@@ -1620,25 +1657,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  if (btnMapThemeToggle) {
-    btnMapThemeToggle.addEventListener("click", () => {
-      if (!realMap || !lightTileLayer || !darkTileLayer) return;
-      isDarkMapTheme = !isDarkMapTheme;
-      if (isDarkMapTheme) {
-        realMap.removeLayer(lightTileLayer);
-        darkTileLayer.addTo(realMap);
-        btnMapThemeToggle.textContent = "☀️ 밝은 지도";
-        btnMapThemeToggle.classList.add("active");
-        btnMapThemeToggle.setAttribute("aria-pressed", "true");
-      } else {
-        realMap.removeLayer(darkTileLayer);
-        lightTileLayer.addTo(realMap);
-        btnMapThemeToggle.textContent = "🌙 다크 지도";
-        btnMapThemeToggle.classList.remove("active");
-        btnMapThemeToggle.setAttribute("aria-pressed", "false");
-      }
+  document.querySelectorAll("[data-map-style]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const styleKey = btn.getAttribute("data-map-style") || "osm";
+      document.querySelectorAll("[data-map-style]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      applyMapStyle(styleKey);
     });
-  }
+  });
 
   // Bind Place Dictionary Filter Buttons
   document.querySelectorAll("[data-dict-filter]").forEach((btn) => {
