@@ -313,6 +313,17 @@
   /**
    * 4. Shared XSS-Safe UI Renderers (Used across all city JS modules)
    */
+  function attachPhotoFallback(containerEl, visualId, viewBox = "0 0 100 100") {
+    if (!containerEl || !visualId) return;
+    const imgEl = containerEl.querySelector("img.card-real-photo");
+    if (!imgEl) return;
+    imgEl.addEventListener("error", () => {
+      containerEl.classList.remove("has-photo");
+      containerEl.setAttribute("aria-hidden", "true");
+      containerEl.innerHTML = `<svg viewBox="${escapeHtml(viewBox)}"><use href="#${escapeHtml(visualId)}"></use></svg>`;
+    });
+  }
+
   function renderActiveDayTimeline(dayData) {
     if (!dayData) return;
     const titleLabel = dayData.theme || dayData.title || "";
@@ -336,6 +347,13 @@
       pointEl.className = "timeline-point";
       const badgeClass = point.status === "famous" ? "badge-famous" : "badge-hidden";
       const safeVisualId = escapeHtml(point.visualId);
+      const visualMarkup = point.img
+        ? `<div class="timeline-visual has-photo"><img class="card-real-photo" src="${escapeHtml(point.img)}" alt="${escapeHtml(point.imgAlt || point.name)}" loading="lazy" referrerpolicy="no-referrer" /></div>`
+        : `<div class="timeline-visual" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <use href="#${safeVisualId}"></use>
+          </svg>
+        </div>`;
 
       pointEl.innerHTML = `
         <div class="timeline-bullet">${index + 1}</div>
@@ -357,12 +375,11 @@
             </span>
           </div>
         </div>
-        <div class="timeline-visual" aria-hidden="true">
-          <svg viewBox="0 0 100 100">
-            <use href="#${safeVisualId}"></use>
-          </svg>
-        </div>
+        ${visualMarkup}
       `;
+      if (point.img) {
+        attachPhotoFallback(pointEl.querySelector(".timeline-visual"), point.visualId, "0 0 100 100");
+      }
       container.appendChild(pointEl);
     });
 
@@ -440,13 +457,16 @@
       const card = document.createElement("article");
       card.className = "food-card";
       const safeVisualId = escapeHtml(food.visualId);
-
-      card.innerHTML = `
-        <div class="food-visual-wrapper" aria-hidden="true">
+      const foodVisualMarkup = food.img
+        ? `<div class="food-visual-wrapper has-photo"><img class="card-real-photo" src="${escapeHtml(food.img)}" alt="${escapeHtml(food.imgAlt || food.name)}" loading="lazy" referrerpolicy="no-referrer" /></div>`
+        : `<div class="food-visual-wrapper" aria-hidden="true">
           <svg viewBox="0 0 100 100">
             <use href="#${safeVisualId}"></use>
           </svg>
-        </div>
+        </div>`;
+
+      card.innerHTML = `
+        ${foodVisualMarkup}
         <div class="food-info">
           <div class="food-header">
             <h3 class="food-name">${escapeHtml(food.name)}</h3>
@@ -455,6 +475,9 @@
           <p class="food-memo">${escapeHtml(food.memo)}</p>
         </div>
       `;
+      if (food.img) {
+        attachPhotoFallback(card.querySelector(".food-visual-wrapper"), food.visualId, "0 0 100 100");
+      }
       container.appendChild(card);
     });
   }
@@ -468,13 +491,16 @@
       const card = document.createElement("article");
       card.className = "experience-card";
       const safeVisualId = escapeHtml(exp.visualId);
-
-      card.innerHTML = `
-        <div class="exp-icon-container" aria-hidden="true">
+      const expVisualMarkup = exp.img
+        ? `<div class="exp-icon-container has-photo"><img class="card-real-photo" src="${escapeHtml(exp.img)}" alt="${escapeHtml(exp.imgAlt || exp.title)}" loading="lazy" referrerpolicy="no-referrer" /></div>`
+        : `<div class="exp-icon-container" aria-hidden="true">
           <svg viewBox="0 0 24 24">
             <use href="#${safeVisualId}"></use>
           </svg>
-        </div>
+        </div>`;
+
+      card.innerHTML = `
+        ${expVisualMarkup}
         <div class="exp-details">
           <h3 class="exp-title">${escapeHtml(exp.title)}</h3>
           <span class="exp-city">${escapeHtml(exp.city)}</span>
@@ -490,6 +516,9 @@
           </div>
         </div>
       `;
+      if (exp.img) {
+        attachPhotoFallback(card.querySelector(".exp-icon-container"), exp.visualId, "0 0 24 24");
+      }
       container.appendChild(card);
     });
   }

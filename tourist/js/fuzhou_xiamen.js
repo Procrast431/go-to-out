@@ -12,6 +12,38 @@
  * ==========================================================================
  */
 
+const FUJIAN_PHOTOS = {
+  foc_t2: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Terminal%40ZSFZ%4020180802.jpg/330px-Terminal%40ZSFZ%4020180802.jpg",
+  fuzhou_skyline: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Fuzhou_Taixi_CBD.jpg/330px-Fuzhou_Taixi_CBD.jpg",
+  fz_station: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/202102_Fuzhou_Railway_Station.jpg/330px-202102_Fuzhou_Railway_Station.jpg",
+  fuxia_hsr: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E7%A6%8F%E5%8E%A6%E9%93%81%E8%B7%AF%E7%A6%8F%E5%8E%A6%E9%AB%98%E9%93%81%E8%B7%A8%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E6%9C%A8%E5%85%B0%E6%BA%AA.jpg/330px-%E7%A6%8F%E5%8E%A6%E9%93%81%E8%B7%AF%E7%A6%8F%E5%8E%A6%E9%AB%98%E9%93%81%E8%B7%A8%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E6%9C%A8%E5%85%B0%E6%BA%AA.jpg",
+  xm_station: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/New_Xiamen_Railway_Station_South_Square.jpg/330px-New_Xiamen_Railway_Station_South_Square.jpg",
+  binhai_f1: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/202508_A_Binhai_Express_Train_Passes_Shouzhan_Station.jpg/330px-202508_A_Binhai_Express_Train_Passes_Shouzhan_Station.jpg",
+  fuzhou_metro1: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/FZMTR_Line_1_Train_at_Xindian_Rail_Yard.jpg/330px-FZMTR_Line_1_Train_at_Xindian_Rail_Yard.jpg",
+  sanfang_roof: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg/330px-%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg",
+  sanfang_street: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Three_lanes_%26_seven_alleys.JPG/330px-Three_lanes_%26_seven_alleys.JPG",
+  fudao: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/20181221%E7%A6%8F%E5%B7%9E%E7%A6%8F%E9%81%93%EF%BC%88%E6%A2%85%E5%B3%B0%E5%B1%B1%E5%9C%B0%E5%85%AC%E5%9B%AD%EF%BC%89_05.jpg/330px-20181221%E7%A6%8F%E5%B7%9E%E7%A6%8F%E9%81%93%EF%BC%88%E6%A2%85%E5%B3%B0%E5%B1%B1%E5%9C%B0%E5%85%AC%E5%9B%AD%EF%BC%89_05.jpg",
+  yantaishan: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%E8%90%AC%E6%98%A5%E5%B7%B7%E5%85%B1%E7%AB%8B%E6%96%B0%E8%B7%AF%E5%80%9B%E4%BA%A4%E5%8C%AF%E5%9C%B0%E6%96%B9-202406.jpg/330px-%E8%90%AC%E6%98%A5%E5%B7%B7%E5%85%B1%E7%AB%8B%E6%96%B0%E8%B7%AF%E5%80%9B%E4%BA%A4%E5%8C%AF%E5%9C%B0%E6%96%B9-202406.jpg",
+  zhongzhou: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fuzhou_zhongzhou_island.JPG/330px-Fuzhou_zhongzhou_island.JPG",
+  shangxiahang: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/%E4%B8%8A%E4%B8%8B%E6%9D%AD_%E5%85%A8%E6%99%AF%E5%9B%BE-2025.jpg/330px-%E4%B8%8A%E4%B8%8B%E6%9D%AD_%E5%85%A8%E6%99%AF%E5%9B%BE-2025.jpg",
+  xiagu_ferry: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg/330px-%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg",
+  gulangyu: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%E5%8E%A6%E9%97%A8%E9%BC%93%E6%B5%AA%E5%B1%BF%E8%BD%AE%E6%B8%A1%E6%9C%9B%E9%BC%93%E6%B5%AA%E5%B1%BF%E5%9C%B0%E6%A0%87_-_%E6%97%A5%E5%85%89%E5%B2%A9_-_panoramio.jpg/330px-%E5%8E%A6%E9%97%A8%E9%BC%93%E6%B5%AA%E5%B1%BF%E8%BD%AE%E6%B8%A1%E6%9C%9B%E9%BC%93%E6%B5%AA%E5%B1%BF%E5%9C%B0%E6%A0%87_-_%E6%97%A5%E5%85%89%E5%B2%A9_-_panoramio.jpg",
+  gulangyu_dusk: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gulangyu_at_dusk.jpg/330px-Gulangyu_at_dusk.jpg",
+  zhongshan_rd: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zhongshan_Rd.%2C_Xiamen.jpg/330px-Zhongshan_Rd.%2C_Xiamen.jpg",
+  shapowei: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Xiamen_coast_road_bridge_PB200054a.jpg/330px-Xiamen_coast_road_bridge_PB200054a.jpg",
+  guobianhu: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Di%C4%81ng-bi%C4%95ng-g%C3%B9_with_seafood_in_Fuzhou_%2820200927131715%29.jpg/330px-Di%C4%81ng-bi%C4%95ng-g%C3%B9_with_seafood_in_Fuzhou_%2820200927131715%29.jpg",
+  rouyan: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rouyan.jpg/330px-Rouyan.jpg",
+  buddha_wall: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Buddha_soup2.jpg/330px-Buddha_soup2.jpg",
+  lychee_pork: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Litchi_Pork.jpg/330px-Litchi_Pork.jpg",
+  shachamian: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Shachamian.JPG/330px-Shachamian.JPG",
+  oyster_omelet: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Billyfoodoysteromelette.jpg/330px-Billyfoodoysteromelette.jpg",
+  ginger_duck: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Quanzhou-style_Kiu%E2%81%BF-b%C3%B3-ah_%28Ginger_Duck%29_at_Yipin_Xiangqing_Restaurant%2C_Beijing_%2820240908174515%29.jpg/330px-Quanzhou-style_Kiu%E2%81%BF-b%C3%B3-ah_%28Ginger_Duck%29_at_Yipin_Xiangqing_Restaurant%2C_Beijing_%2820240908174515%29.jpg",
+  siguotang: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Siguotang1.jpg/330px-Siguotang1.jpg",
+  jasmine_tea: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Jasmine_tea.jpg/330px-Jasmine_tea.jpg",
+  gongfu_tea: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gong_fu_cha.jpg/330px-Gong_fu_cha.jpg",
+  banmian: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lo_mein_for_three_food_in_Fang_Yuen_Noodle_Shop.jpg/330px-Lo_mein_for_three_food_in_Fang_Yuen_Noodle_Shop.jpg"
+};
+
 const fujianPlansData = {
   rongtang: {
     id: "fujian-rongtang",
@@ -163,6 +195,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "2026 신규 T2",
           desc: "2026년 9월 개항한 T2 국제선 구역으로 입국합니다. 입국 심사, 지문 등록, 수하물 수취까지 약 40~50분 소요되며, 유심/이심 및 알리페이(Alipay) 데이터 연결을 확인합니다.",
           visualId: "draw-gzairport",
+          img: FUJIAN_PHOTOS.foc_t2,
           location: "福州长乐国际机场 T2",
           cost: "직항 입국"
         },
@@ -173,6 +206,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "심야 이동",
           desc: "공항 공항철도(F1선)는 22:30에 운행이 종료됩니다. 호객꾼(사설 흑차)은 피하고 알리페이 내 Didi 미니앱 호출 또는 터미널 공식 택시 승강장을 이용하세요. 야간 도로가 한산해 45~55분이면 도착합니다.",
           visualId: "draw-skyline",
+          img: FUJIAN_PHOTOS.fuzhou_skyline,
           location: isLucky ? "FOC T2 → 华林路373号 (푸저우역)" : "FOC T2 → 花园路17号 (난먼더우)",
           cost: "약 120~180위안 (23시 이후 야간할증 20% + 통행료 포함)"
         },
@@ -183,6 +217,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "짐 분리 0회",
           desc: "3일 내내 짐을 다시 싸거나 옮길 필요 없이 캐리어를 편하게 펼쳐둡니다. 내일 Day 1(12/18 금) 샤먼행 가방(여권 원본·보조배터리·물)만 따로 빼두면 09:16 열차 전 08:15까지 8시간 가까이 푹 잘 수 있습니다.",
           visualId: "draw-badaguan",
+          img: isLucky ? FUJIAN_PHOTOS.fz_station : FUJIAN_PHOTOS.sanfang_street,
           location: isLucky ? "푸저우역 도보 5분" : "난먼더우역 도보 5~8분",
           cost: "3연박 통합 숙박"
         }
@@ -220,6 +255,7 @@ function buildDaysForBase(baseKey) {
                 ? "전날 늦게 자도 08:15까지 충분히 잔 뒤 08:45경 걸어서 1~5분 거리 푸저우역에 도착합니다(역 내 빵·커피 간단 요기, 여권 원본 필수 지참)."
                 : "캐리어는 객실에 두고 백팩·여권만 챙겨 08:30경 난먼더우역 1호선(12분) 또는 디디(15분)로 푸저우역에 도착합니다.",
               visualId: "draw-skyline",
+              img: FUJIAN_PHOTOS.fz_station,
               location: "福州站 (09:16 출발 30분 전 도착)",
               cost: isLucky ? "도보 1~5분" : "지하철 2~3위안 / 디디 약 20위안"
             },
@@ -230,6 +266,7 @@ function buildDaysForBase(baseKey) {
               statusLabel: "09:16 확정 · HSR 휴식",
               desc: "도심 직결 '샤먼역(厦门站)'까지 1시간 40분대 직통 고속열차입니다. 실제 도착 시각은 발권표 기준 확인하세요.",
               visualId: "draw-laoshan",
+              img: FUJIAN_PHOTOS.fuxia_hsr,
               location: "福州站(09:16) → 厦门站(~11:00)",
               cost: "예매 완료 (약 80~110위안)"
             },
@@ -240,6 +277,7 @@ function buildDaysForBase(baseKey) {
               statusLabel: "감성 브런치 · 팔시 생략",
               desc: "샤먼역에서 디디 15분 거리 사포웨이로 바로 이동해 옛 어항을 개조한 카페거리·트윈타워 뷰에서 깔끔한 브런치 또는 간단한 점심과 커피를 즐깁니다.",
               visualId: "draw-badaguan",
+              img: FUJIAN_PHOTOS.shapowei,
               location: "沙坡尾艺术西区",
               cost: "브런치·커피 약 50~90위안"
             },
@@ -250,6 +288,7 @@ function buildDaysForBase(baseKey) {
               statusLabel: "출항 45분 전 도착",
               desc: "12:35경 디디로 둥두 샤구 부두에 출발해 13:30(또는 13:50) 산추톈행 페리에 탑승합니다. 알리페이 '屿见厦门' 여권 사전 예매(¥35~)와 실물 여권 필수.",
               visualId: "draw-pearlriver",
+              img: FUJIAN_PHOTOS.xiagu_ferry,
               location: "东渡客运码头(厦鼓码头) → 三丘田码头",
               cost: "왕복 페리 ¥35부터"
             },
@@ -260,6 +299,7 @@ function buildDaysForBase(baseKey) {
               statusLabel: "유네스코 섬 · 일몰",
               desc: "17:30 유료 명소 마감 전 일광암(日光岩)·숙장화원·피아노박물관·골목 카페를 4시간 동안 알차게 돌고, 17:20~17:30 노을 후 부두로 내려옵니다.",
               visualId: "draw-gulangyu",
+              img: FUJIAN_PHOTOS.gulangyu,
               location: "三丘田 → 日光岩 → 菽庄花园 → 龙头路",
               cost: "일광암·숙장화원 통합권 사전 확인"
             },
@@ -270,6 +310,7 @@ function buildDaysForBase(baseKey) {
               statusLabel: "동선 마법 포인트",
               desc: "18:00 이후 싼추톈 출발 귀환선은 도심 '룬두 부두(2号厅)'로 바로 들어와 길만 건너면 중산로입니다.",
               visualId: "draw-pearlriver",
+              img: FUJIAN_PHOTOS.gulangyu_dusk,
               location: "三丘田码头 → 轮渡码头 (2号厅)",
               cost: "왕복권 포함"
             },
@@ -280,6 +321,7 @@ function buildDaysForBase(baseKey) {
               statusLabel: "여유로운 저녁 · 쇼핑",
               desc: "중산로 치러우 회랑 야경과 장무야(好德来·莲欢) 또는 모던 민난 정찬(临家·宴遇), 쓰궈탕, 중화청·아지자이 코코넛파이를 여유롭게 즐깁니다.",
               visualId: "draw-food-gingerduck",
+              img: FUJIAN_PHOTOS.zhongshan_rd,
               location: "中山路步行街 · 中华城 · 局口街",
               cost: "저녁 약 70~120위안/인"
             },
@@ -292,6 +334,7 @@ function buildDaysForBase(baseKey) {
                 ? "발권된 厦门站 막차 출발 50분 전 중산로에서 디디(약 15분)로 이동해 직행 막차 탑승 후, 푸저우역에서 걸어서 5분 만에 럭키 호텔로 귀환합니다."
                 : "발권된 厦门站 막차 출발 50분 전 중산로에서 디디로 이동해 직행 막차 탑승 후, 푸저우역에서 심야 디디(~18위안)로 룽탕 호텔에 귀환합니다.",
               visualId: "draw-skyline",
+              img: FUJIAN_PHOTOS.xm_station,
               location: "厦门站 → 福州站 (직행 막차) → 숙소",
               cost: isLucky ? "푸저우역 도착 시 도보 5분 직행" : "열차 + 심야 디디 ~18위안"
             }
@@ -314,6 +357,7 @@ function buildDaysForBase(baseKey) {
             ? "전날 늦게 자도 08:15까지 충분히 잔 뒤 08:45경 걸어서 1~5분 거리 푸저우역에 도착합니다(무료 호텔 조식 또는 역 내 빵·커피 간단 요기, 여권 원본 필수 지참)."
             : "캐리어는 객실에 두고 백팩·여권만 챙겨 08:30경 난먼더우역 1호선(12분) 또는 디디(15분)로 푸저우역에 도착합니다.",
           visualId: "draw-skyline",
+          img: FUJIAN_PHOTOS.fz_station,
           location: "福州站 (09:16 출발 30분 전 도착)",
           cost: isLucky ? "도보 1~5분" : "지하철 2~3위안 / 디디 약 20위안"
         },
@@ -324,6 +368,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "09:16 확정 · HSR 휴식",
           desc: "도심 직결 '샤먼역(厦门站)'까지 1시간 40분대 직통 고속열차입니다. 창밖으로 푸젠 산악·터널 풍경을 보며 편히 휴식하세요(실제 도착 시각은 발권표 기준 확인).",
           visualId: "draw-laoshan",
+          img: FUJIAN_PHOTOS.fuxia_hsr,
           location: "福州站(09:16) → 厦门站(~11:00)",
           cost: "예매 완료 (약 80~110위안)"
         },
@@ -334,6 +379,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "위생·동선 최상 · 팔시 선택",
           desc: "샤먼역에서 디디 15분 거리 중산로·국구제 일대에서 깔끔하게 앉아 사차몐(月华沙茶面), 굴전(海蛎煎), 땅콩수프(黄则和)로 점심을 먹습니다. 해산물 재래시장이 궁금할 경우 식후 도보권인 팔시(八市) 입구만 15분 가볍게 스치거나 바로 생략합니다.",
           visualId: "draw-food-shacha",
+          img: FUJIAN_PHOTOS.shachamian,
           location: "思明区 中山路 · 局口街 (선택: 八市 입구)",
           cost: "점심 약 35~60위안/인"
         },
@@ -344,6 +390,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "출항 45분 전 도착 · 13:10 승선",
           desc: "중산로에서 디디 15분 거리 둥두 샤구 부두에 12:35경 도착해 여유롭게 보안검색을 통과하고 13:10(매진 시 13:30) 산추톈행 페리에 승선합니다. 알리페이 '屿见厦门' 여권 사전 예매(¥35~) 및 실물 여권 필수.",
           visualId: "draw-pearlriver",
+          img: FUJIAN_PHOTOS.xiagu_ferry,
           location: "东渡客运码头(厦鼓码头) → 三丘田码头",
           cost: "왕복 페리 ¥35부터 (여권 원본 필수)"
         },
@@ -354,6 +401,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "유네스코 섬 · 낮빛+일몰 여유",
           desc: "동계 일몰(17:20~17:30)과 유료 명소 폐장(17:30) 전까지 4시간 25분을 넉넉히 씁니다! 싼추톈 부두 → 가장 아름다운 모퉁이(最美转角) → 일광암(日光岩 60분) → 숙장화원·피아노박물관(60분) → 골목 카페·몐젠궈 간식 → 17:25 노을 감상 후 부두로 내려옵니다.",
           visualId: "draw-gulangyu",
+          img: FUJIAN_PHOTOS.gulangyu,
           location: "三丘田 → 日光岩 → 菽庄花园 → 龙头路",
           cost: "일광암·숙장화원 통합권 사전 확인"
         },
@@ -364,6 +412,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "동선 마법 포인트",
           desc: "동계(10~5월) 18:00 이후 싼추톈에서 출발하는 귀환선은 도심 '룬두 부두(2号厅)'로 바로 들어옵니다. 지하도/횡단보도만 건너면 중산로라 택시 없이 즉시 저녁으로 이어집니다.",
           visualId: "draw-pearlriver",
+          img: FUJIAN_PHOTOS.gulangyu_dusk,
           location: "三丘田码头 → 轮渡码头 (2号厅)",
           cost: "왕복권 포함"
         },
@@ -374,6 +423,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "여유로운 저녁 · 쇼핑",
           desc: "남양식 기둥 회랑 야경을 걸으며 샤먼 명물 장무야(好德来·莲欢) 또는 모던 민난 정찬(临家·宴遇), 쓰궈탕(四果汤)을 즐기고 중화청(中华城)·아지자이(阿吉仔)에서 코코넛파이를 챙깁니다. 막차 탑승이므로 밤 시간대가 넉넉합니다.",
           visualId: "draw-food-gingerduck",
+          img: FUJIAN_PHOTOS.zhongshan_rd,
           location: "中山路步行街 · 中华城 · 局口街",
           cost: "저녁 약 70~120위안/인"
         },
@@ -386,6 +436,7 @@ function buildDaysForBase(baseKey) {
             ? "발권된 厦门站 막차 출발 50분 전 중산로에서 디디(약 15분)로 이동해 厦门站→福州站 직행 막차에 탑승합니다. 푸저우역 하차 후 심야 택시를 잡을 필요 없이 걸어서 5분 만에 럭키 호텔로 직행합니다!"
             : "발권된 厦门站 막차 출발 50분 전 중산로에서 디디로 이동해 厦门站→福州站 직행 막차에 탑승 후, 푸저우역에서 심야 디디(~18위안)로 룽탕 호텔에 귀환합니다.",
           visualId: "draw-skyline",
+          img: FUJIAN_PHOTOS.xm_station,
           location: "厦门站 → 福州站 (직행 막차) → 숙소",
           cost: isLucky ? "푸저우역 도착 시 도보 5분 직행" : "열차 + 심야 디디 ~18위안"
         }
@@ -423,6 +474,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "푸저우 아침시장",
           desc: "디디로 구러우구 샤오류 농무시장(柳河路8号)을 30분 둘러본 뒤 바이마허를 건너 삼방칠항 골목에서 러우옌(肉燕)·위완(鱼丸)으로 아침을 먹습니다. 일찍 일어나 먹거리 노점을 보고 싶다면 잔진루 '08:00 셴펑시장(先锋市场)'과 택일하세요.",
           visualId: "draw-food-yuwan",
+          img: FUJIAN_PHOTOS.guobianhu,
           location: "小柳农贸市场(柳河路8号) / 先锋市场",
           cost: "1인 약 15~30위안"
         },
@@ -433,6 +485,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "토요일 정상 개관",
           desc: "서쪽 진입 → 하트 반얀나무(爱心树) → 이진팡(수상무대) → 원루팡(文儒坊)으로 걸어 메인 난허우제보다 한적한 고택 분위기를 감상합니다. 토요일 정상 개관하므로 임칙서기념관이나 린줴민·빙신 고택도 선택 관람할 수 있습니다.",
           visualId: "draw-sanfangqixiang",
+          img: FUJIAN_PHOTOS.sanfang_street,
           location: "三坊七巷 (衣锦坊 · 文儒坊)",
           cost: "거리 무료 (고택 내부 입장 별도)"
         },
@@ -443,6 +496,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "민차이 본고장",
           desc: "리치포크(荔枝肉)·쭈이파이구(醉排骨)·따뜻한 토란 디저트 위니(芋泥)와 함께 1865년 원조 쥐춘위안의 1인용 항아리 불도장(佛跳墙)을 맛봅니다.",
           visualId: "draw-food-dumpling",
+          img: FUJIAN_PHOTOS.buddha_wall,
           location: "둥제커우 聚春园 / 欣如家",
           cost: "60~100위안/인 (불도장 별도)"
         },
@@ -453,6 +507,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "권장 회복 타임",
           desc: "[권장] 전날 피로가 남았으면 삼방칠항 주변 재스민차 다관에서 쉬거나 숙소 인근 도심 온천(源脉温泉园)을 즐깁니다. [액티브] 체력이 넉넉하면 디디로 푸다오 3호문(福道3号口)에 올라 45분 산책 후 서호공원으로 하산합니다.",
           visualId: "draw-fudao",
+          img: FUJIAN_PHOTOS.jasmine_tea,
           location: "三坊七巷 찻집 / 源脉温泉园 (또는 福道 3号口)",
           cost: "무료~60위안 (온천 별도)"
         },
@@ -463,6 +518,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "민강 노을 · 카페",
           desc: "1호선 상텅역(上藤站 Exit B) 또는 디디(15~20분)로 도착해 완춘샹(万春巷) → 리신루·러췬루(乐群路) 붉은 벽돌 영사관 거리와 민강 노을을 감상합니다.",
           visualId: "draw-yantaishan",
+          img: FUJIAN_PHOTOS.yantaishan,
           location: "仓山区 烟台山 (万春巷 · 乐群路)",
           cost: "무료 산책 (커피 약 30~45위안)"
         },
@@ -473,6 +529,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "매직아워 뷰",
           desc: "해방교를 걸어 민강을 건너며 강 위 유럽식 성채처럼 불빛이 들어오는 중저우다오(中洲岛) 야경을 감상하고 북쪽 상하항 권역으로 내려갑니다.",
           visualId: "draw-pearlriver",
+          img: FUJIAN_PHOTOS.zhongzhou,
           location: "解放桥 → 台江区",
           cost: "무료"
         },
@@ -483,6 +540,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "토요일 이른 식사 추천",
           desc: "붉은 홍등과 싼퉁교 야경을 즐긴 뒤 왕좡아미 대패당(맛조개·홍조 요리)과 얼롱보 위안샤오로 저녁을 먹습니다. 토요일 저녁 웨이팅이 있을 수 있어 18:15경 이른 식사 또는 고덕지도 대기 확인을 추천합니다.",
           visualId: "draw-food-clams",
+          img: FUJIAN_PHOTOS.shangxiahang,
           location: "上下杭 (三通桥) → 达道站",
           cost: "저녁 약 80~120위안/인"
         },
@@ -495,6 +553,7 @@ function buildDaysForBase(baseKey) {
             ? "다다오역에서 지하철 1호선 6정거장(~15분)만 타면 환승 없이 푸저우역 숙소 코앞으로 도착합니다. 내일은 15:00 출국이라 느긋하게 쉽니다."
             : "다다오역에서 1호선을 타면 난먼더우역 룽탕 호텔로 바로 복귀합니다.",
           visualId: "draw-chinesepagoda",
+          img: FUJIAN_PHOTOS.fuzhou_metro1,
           location: "地铁1号线 达道站 → 福州火车站",
           cost: "지하철 2~4위안"
         }
@@ -528,6 +587,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "슬로우 모닝",
           desc: "전날 토요일(Day 2) 푸저우 산책 후 일요일 아침엔 궈볜후·반몐으로 느긋하게 회복하고, 11:15 체크아웃 후 빈하이 쾌선 F1으로 T2 공항까지 안전하게 출국합니다.",
           visualId: "draw-food-yuwan",
+          img: FUJIAN_PHOTOS.banmian,
           location: isLucky ? "호텔 조식 / 역세권 로컬점" : "삼방칠항·난먼더우 인근 골목",
           cost: "1인 약 15~25위안"
         },
@@ -538,6 +598,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "기념품 쇼핑",
           desc: "아침 햇살이 비추는 한적한 시간대에 푸저우 특산품인 재스민차(茉莉花茶) 틴 케이스나 전통 파이 리빙(礼饼)을 구입하고, 숙소에 돌아와 3일치 짐을 단 한 번만 깔끔하게 챙깁니다.",
           visualId: "draw-food-sandaocha",
+          img: FUJIAN_PHOTOS.jasmine_tea,
           location: "东街口 · 三坊七巷",
           cost: "기념품 실비"
         },
@@ -550,6 +611,7 @@ function buildDaysForBase(baseKey) {
             ? "11:20 체크아웃 후 도보 5분 거리인 푸저우역 F1 승강장에서 빈하이 쾌선을 탑승합니다. 매시 정각대 대역 쾌차(大站快车)는 38분, 일반 열차는 7.5분 간격 약 45분 소요(요금 17위안). 공항역(机场站) B출구로 나와 T2로 이동합니다."
             : "11:15 체크아웃 후 디디로 10분 거리인 '둥먼역(东门站)'(또는 1호선→산차제역)에서 빈하이 쾌선 F1에 탑승합니다. 정체가 없는 철도망으로 약 35~45분 만에 공항역(机场站) B출구로 나와 T2로 연결됩니다.",
           visualId: "draw-skyline",
+          img: FUJIAN_PHOTOS.binhai_f1,
           location: isLucky ? "福州站(F1) → 机场站 B口(T2)" : "东门站(F1) → 机场站 B口(T2)",
           cost: "F1선 17위안 (알리페이 지하철 QR)"
         },
@@ -560,6 +622,7 @@ function buildDaysForBase(baseKey) {
           statusLabel: "2h 35m 여유",
           desc: "국제선 출발 2시간 35분 전에 T2에 도착하여 면세점·식사·출국 심사를 여유롭게 마치고 15:00 인천행 비행기에 탑승합니다. (국내 환승이 없는 직항이므로 3C 보조배터리 규정도 기내 반입 기준으로만 깔끔히 챙기면 됩니다.)",
           visualId: "draw-gzairport",
+          img: FUJIAN_PHOTOS.foc_t2,
           location: "福州长乐国际机场 T2 → ICN",
           cost: "여정 종료"
         }
@@ -699,7 +762,7 @@ const FUJIAN_MAP_NODES = {
     sub: "근대 영사관 언덕 & 스페셜티 카페",
     koDesc: "민강 남쪽 언덕에 19세기 외국 영사관과 붉은 벽돌 양옥이 보존된 감성 지구입니다. ‘가장 아름다운 모퉁이’ 완춘샹(万春巷)과 러췬루를 거닐며 커피 한 잔과 함께 민강 일몰을 보기 가장 좋습니다.",
     meta: "⏱️ 추천 1.5~2시간 · 🎟️ 무료 · 🚇 1호선 상텅역(上藤站)",
-    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/River_min_and_chongseng_hill.JPG/330px-River_min_and_chongseng_hill.JPG",
+    img: FUJIAN_PHOTOS.yantaishan,
     isHub: false
   },
   xm_station: {
@@ -1080,61 +1143,71 @@ const fujianFoodsData = [
     name: "궈볜후 & 굴튀김 (锅边糊 · 海蛎饼)",
     badge: "푸저우 대표 조식",
     memo: "뜨거운 대형 가마솥 테두리에 쌀 반죽을 빙 둘러 얇게 익힌 뒤 바지락·새우 육수 속으로 긁어 내리는 푸저우 소울 브런치. 바삭한 굴튀김(하이리빙)을 곁들이면 완벽합니다.",
-    visualId: "draw-food-yuwan"
+    visualId: "draw-food-yuwan",
+    img: FUJIAN_PHOTOS.guobianhu
   },
   {
     name: "퉁리 러우옌 & 융허 위완 (肉燕 · 鱼丸)",
     badge: "백년 완탕·어묵",
     memo: "돼지 살코기를 나무 망치로 천 번 두드려 만든 얇고 쫄깃한 만두피 '러우옌(고기 제비)'과 상어/장어 살 속에 육즙 가득한 고기를 채운 푸저우식 어묵볼 '위완'.",
-    visualId: "draw-food-dumpling"
+    visualId: "draw-food-dumpling",
+    img: FUJIAN_PHOTOS.rouyan
   },
   {
     name: "불도장 & 리치포크 (佛跳墙 · 荔枝肉)",
     badge: "민차이 정통 요리",
     memo: "전복·해삼·소흥주를 며칠간 고아낸 궁극의 보양식 불도장(쥐춘위안 본점)과 리치 열매처럼 튀겨 새콤달콤 소스에 볶은 리치포크, 따뜻한 디저트 타로 페이스트(芋泥).",
-    visualId: "draw-food-clams"
+    visualId: "draw-food-clams",
+    img: FUJIAN_PHOTOS.buddha_wall
   },
   {
     name: "사차몐 (沙茶面 · 月华/四里)",
     badge: "샤먼 1순위 국수",
     memo: "볶은 땅콩과 건새우, 향신료를 갈아 만든 진하고 고소한 사테 육수에 새우·오징어·두부피·소시지 등 원하는 토핑을 직접 골라 넣어 먹는 샤먼의 절대 대표 면 요리.",
-    visualId: "draw-food-shacha"
+    visualId: "draw-food-shacha",
+    img: FUJIAN_PHOTOS.shachamian
   },
   {
     name: "팔시 스트리트 스낵 (五香卷 · 海蛎煎 · 土笋冻)",
     badge: "제8시장 먹방",
     memo: "두부피에 다진 돼지고기와 마름을 말아 튀긴 바삭한 '아제 우샹', 탱글한 굴과 고구마 전분의 '굴전', 용기가 있다면 마늘·식초 소스를 얹은 차가운 갯벌 지렁이 젤리 '투순둥'까지!",
-    visualId: "draw-food-menzi"
+    visualId: "draw-food-menzi",
+    img: FUJIAN_PHOTOS.oyster_omelet
   },
   {
     name: "장무야 (姜母鸭 · 好德来/莲欢)",
     badge: "샤먼 생강 오리찜",
     memo: "무거운 뚝배기에 노생강을 얇게 깔고 오리고기와 흑참기름, 황주를 넣고 물 없이 천천히 졸여낸 보양식. 잡내 없이 짭조름하고 진한 생강 풍미가 일품입니다.",
-    visualId: "draw-food-gingerduck"
+    visualId: "draw-food-gingerduck",
+    img: FUJIAN_PHOTOS.ginger_duck
   },
   {
     name: "땅콩수프 & 몐젠궈·쓰궈탕 (花生汤 · 四果汤)",
     badge: "민난 디저트",
     memo: "껍질 벗긴 땅콩이 입안에서 사르르 녹을 때까지 푹 끓인 달콤한 '화성탕(황쩌허)', 흑설탕 땅콩을 넣은 구랑위 팬케이크 '몐젠궈', 밤 산책에 딱인 시원한 빙수 '쓰궈탕'.",
-    visualId: "draw-food-flowerpie"
+    visualId: "draw-food-flowerpie",
+    img: FUJIAN_PHOTOS.siguotang
   },
   {
     name: "푸저우 재스민 차 (福州茉莉花茶)",
     badge: "기념품 · 다도",
     memo: "녹차 찻잎과 신선한 밤 재스민 꽃봉오리를 여러 차례 겹쳐 향을 입힌 푸저우 대표 특산품. Day 2 오후 찻집 휴식이나 Day 3 오전 기념품 쇼핑 리스트 1순위입니다.",
-    visualId: "draw-food-sandaocha"
+    visualId: "draw-food-sandaocha",
+    img: FUJIAN_PHOTOS.jasmine_tea
   },
   {
     name: "푸저우 훙자오·위니 (荔枝肉·红糟鳗·芋泥)",
     badge: "민차이 시그니처",
     memo: "붉은 홍국주 찌개미(红糟)로 잡내 없이 은은한 발효 풍미를 내는 푸저우 요리와, 돼지기름·타로를 부드럽게 갈아 올린 디저트 '타이바오위니(太保芋泥)'는 현지 식당에서만 즐길 수 있는 별미입니다.",
-    visualId: "draw-hotpot"
+    visualId: "draw-hotpot",
+    img: FUJIAN_PHOTOS.lychee_pork
   },
   {
     name: "푸젠 4대 명차 & 청감람 (乌龙茶·白茶·青橄榄)",
     badge: "다도 · 식후 문화",
     memo: "푸젠은 쿵푸차(工夫茶)의 본고장입니다. 우이산 대홍포(岩茶), 안시 철관음(铁观音), 푸딩 백차(白茶), 푸저우 재스민차를 시음하고, 씹을수록 단맛이 도는 푸저우 '청감람(青橄榄)'과 여름 용안·겨울 비파 같은 계절 과일도 현지에서 꼭 맛보세요.",
-    visualId: "draw-food-sandaocha"
+    visualId: "draw-food-sandaocha",
+    img: FUJIAN_PHOTOS.gongfu_tea
   }
 ];
 
@@ -1146,31 +1219,36 @@ const fujianExperiencesData = [
     title: "구랑위(鼓浪屿) 무자동차 4시간 루프 & 18시 룬두 직결 페리",
     city: "샤먼 Day 1 (금)",
     rating: "★★★★★ (5.0)",
-    visualId: "draw-gulangyu"
+    visualId: "draw-gulangyu",
+    img: FUJIAN_PHOTOS.gulangyu
   },
   {
     title: "삼방칠항(三坊七巷) 명·청 고가옥 & 하트 반얀나무 아침 산책",
     city: "푸저우 Day 2 (토) 오전",
     rating: "★★★★★ (4.9)",
-    visualId: "draw-sanfangqixiang"
+    visualId: "draw-sanfangqixiang",
+    img: FUJIAN_PHOTOS.sanfang_roof
   },
   {
     title: "연태산 노을 → 해방교 도보 → 상하항 홍등 운하 나이트워크",
     city: "푸저우 Day 2 (토) 저녁",
     rating: "★★★★★ (4.9)",
-    visualId: "draw-yantaishan"
+    visualId: "draw-yantaishan",
+    img: FUJIAN_PHOTOS.shangxiahang
   },
   {
     title: "중산로·국구제(中山路·局口街) 민난 미식 점심 & 선택형 팔시 입구 스치기",
     city: "샤먼 Day 1 (금) 오전 · 선택",
     rating: "★★★★☆ (4.8)",
-    visualId: "draw-food-shacha"
+    visualId: "draw-food-shacha",
+    img: FUJIAN_PHOTOS.zhongshan_rd
   },
   {
     title: "푸다오(福道) 공중 강철 숲길 & 서호공원 (또는 재스민 차관)",
     city: "푸저우 Day 2 (토) 오후",
     rating: "★★★★☆ (4.7)",
-    visualId: "draw-fudao"
+    visualId: "draw-fudao",
+    img: FUJIAN_PHOTOS.fudao
   }
 ];
 
